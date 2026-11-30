@@ -40,10 +40,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1252'
-ht-degree: 81%
+source-wordcount: '1222'
+ht-degree: 80%
 ---
 # Campaign 實施方針{#gs-implementation}
 
@@ -71,11 +71,11 @@ Adobe Campaign提供流程和設定，允許您根據適用的資料隱私法和
 
 * **資料取得**：Adobe Campaign 可讓您收集資料，包括個人和敏感資訊。 因此，您必須接收並管理收件者的同意。
 
-  在 [Campaign Classic v7 文件](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=zh-Hant#data-acquisition){target="_blank"} 中深入瞭解
+  深入瞭解[資料贏取](../config/security.md#data-acquisition)
 
 * **使用者同意與資料保留**：您必須取得使用者同意、設定雙重選擇加入訂閱機制、加速選擇退出並設定資料保留。
 
-  進一步瞭解[Campaign Classic v7隱私權檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=zh-Hant#consent){target="_blank"}
+  進一步瞭解[同意、保留和角色](../config/security.md#consent)
 
 * **隱私權與資料保護法規**：請參閱[在Campaign中管理隱私權要求](privacy.md)，以取得隱私權要求的相關資訊，以及這些法規對貴組織和Adobe Campaign的影響。
 
@@ -195,7 +195,7 @@ Adobe Campaign提供流程和設定，允許您根據適用的資料隱私法和
 
 您只能使用單一登入 (SSO) 來連線至 Campaign。 深入瞭解[連線至Campaign v8](connect.md)。
 
-在此頁面[&#128279;](../connect/integration.md)中探索可與Adobe 整合的Adobe Campaign解決方案完整清單。
+在此頁面](../connect/integration.md)中探索可與Adobe [整合的Adobe Campaign解決方案完整清單。
 
 ### 連接器{#implementation-connectors}
 

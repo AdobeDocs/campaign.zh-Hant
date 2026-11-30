@@ -38,9 +38,9 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1218'
+source-wordcount: '1204'
 ht-degree: 1%
 ---
 # 設定自訂實施的事件 {#events}
@@ -248,7 +248,7 @@ triggerType欄位會識別觸發資料來源的來源。
 
 >[!NOTE]
 >
->管道事件節點不是內建的，需要新增，並且需要在Campaign中建立相關表單。 這些操作僅限專家使用者執行。 如需詳細資訊，請參閱[正在編輯表單](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}。
+>管道事件節點不是內建的，需要新增，並且需要在Campaign中建立相關表單。 這些操作僅限專家使用者執行。 如需詳細資訊，請參閱[編輯表單](../configuration/editing-forms.md)。
 
 ![](assets/triggers_7.png)
 

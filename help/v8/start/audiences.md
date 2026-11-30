@@ -29,16 +29,16 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '541'
-ht-degree: 18%
+source-wordcount: '528'
+ht-degree: 16%
 ---
 # 在Campaign中配合對象{#gs-ac-audiences}
 
 設定檔代表儲存在Adobe Campaign資料庫中的聯絡人。 依預設，**收件者**&#x200B;是傳送電子郵件、簡訊或直接郵件等傳遞時使用的主要設定檔。 儲存在資料庫中的收件者資料可讓您定義和篩選目標對象，以及個人化傳送內容。 除了收件者之外，還有其他用於特定目的的設定檔型別。 例如，種子設定檔可讓您在傳送給實際對象之前測試傳送。
 
-在本節[&#128279;](../audiences/gs-audiences.md)中瞭解如何匯入、更新及管理設定檔與對象。
+在本節](../audiences/gs-audiences.md)中瞭解如何匯入、更新及管理設定檔與對象[。
 
 ## 建立清單{#create-lists}
 
@@ -65,7 +65,7 @@ ht-degree: 18%
 
 根據您的合約，您的每個 Campaign 執行個體都已佈建特定數量的活躍輪廓，而且會計算這些輪廓數量以結算費用。 請參閱您的最新合約，以參考已購買活躍輪廓數目。 深入瞭解[Adobe Campaign產品說明](https://helpx.adobe.com/tw/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"}。
 
-您可以直接從Campaign「控制面板」監視執行個體上的作用中設定檔數目。 如需詳細資訊，請參閱[控制面板檔案](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/active-profiles-monitoring.html?lang=zh-Hant){target="_blank"}。
+您可以直接從Campaign「控制面板」監視執行個體上的作用中設定檔數目。 如需詳細資訊，請參閱[控制面板檔案](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/active-profiles-monitoring.html){target="_blank"}。
 
 
 以下護欄和限制在此適用：
@@ -78,5 +78,5 @@ ht-degree: 18%
 
 Adobe Campaign是一款強大的工具，用於收集和處理包括個人資訊及敏感資料在內的大量資料。 Adobe Campaign 可讓您收集資料，包括個人和敏感資訊。 因此，您必須接收並監控收件者的同意。
 
-在[Adobe Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=zh-Hant){target="_blank"}中瞭解如何管理隱私權和同意。
+瞭解如何在[Campaign安全性最佳實務](../config/security.md#privacy-management)中管理隱私權和同意。
 
