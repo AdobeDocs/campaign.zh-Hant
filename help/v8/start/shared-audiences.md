@@ -24,23 +24,25 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: edaf625cfe93558dcbfa8570646633ab1bbf3adc
+source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
 workflow-type: tm+mt
-source-wordcount: '255'
-ht-degree: 61%
+source-wordcount: '346'
+ht-degree: 40%
 ---
 # 與[!DNL Adobe CX Enterprise]解決方案共用對象{#shared-audiences}
 
 
-選項 1：AEP 來源和目的地
+>[!CAUTION]
+>
+>若要與Adobe CX Enterprise解決方案共用閱聽眾，您必須實作Adobe Identity Management系統(IMS)。 [進一步瞭解如何連線至Adobe ID](connect.md)。
 
-選項 2：Adobe 人員/AAM
+透過Adobe Campaign，您可以與Adobe CX Enterprise服務共用受眾和區段。 有兩個可用選項：
 
-您可以整合 **Adobe Campaign** 與&#x200B;**人員核心服務**&#x200B;或 Adobe Audience Manager。 之後，您將能夠：
+* **選項1： Adobe Experience Platform來源和目的地。** 將Adobe Experience Platform區段資料傳送至Adobe Campaign。 若要實作此整合，您需要將Real-Time Customer Data Platform (RTCDP)連結至Campaign。 [在本節了解更多資訊](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html){target="_blank"}
+* **選項2： Adobe People核心服務或Adobe Audience Manager。** 將&#x200B;**Adobe Campaign**&#x200B;與&#x200B;**People核心服務**&#x200B;或Adobe Audience Manager整合。 之後，您將能夠：
 
-* 從不同的[!DNL CX Enterprise]解決方案匯入共用的對象/區段至Adobe Campaign。 您可以透過 Adobe Campaign 中的清單匯入客群。
-
-* 以[!DNL CX Enterprise]個共用對象的形式匯出清單。 這些對象可用於您所使用的不同[!DNL CX Enterprise]解決方案。 在工作流程中目標定位後，可使用專用的 **[!UICONTROL Update shared audience]** 活動匯出客群。
+  * 從不同的[!DNL CX Enterprise]解決方案匯入共用的對象/區段至Adobe Campaign。 您可以透過 Adobe Campaign 中的清單匯入客群。
+  * 以[!DNL CX Enterprise]個共用對象的形式匯出清單。 這些對象可用於您所使用的不同[!DNL CX Enterprise]解決方案。 在工作流程中目標定位後，可使用專用的 **[!UICONTROL Update shared audience]** 活動匯出客群。
 
 此整合支援兩種類型的 Adobe Experience Cloud ID：
 
