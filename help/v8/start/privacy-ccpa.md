@@ -55,7 +55,7 @@ GDPR 和 CCPA 都很常使用存取及刪除要求的設定與使用情況。 �
 
 如果您使用自訂收件者表格，您也需要執行此作業。
 
-有關如何建立新欄位的詳細資訊，請參閱[結構描述版本文件](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"}。
+有關如何建立新欄位的詳細資訊，請參閱[結構描述版本文件](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"}。
 
 >[!IMPORTANT]
 >
@@ -73,7 +73,7 @@ GDPR 和 CCPA 都很常使用存取及刪除要求的設定與使用情況。 �
 
    ![收件者(cus)結構描述顯示CCPA欄位的新選擇退出。](assets/privacy-ccpa-3.png)
 
-1. 按一下探索工具的&#x200B;**[!UICONTROL Configuration]** > **[!UICONTROL Input forms]**&#x200B;節點。 在&#x200B;**[!UICONTROL Recipient (nms)]**&#x200B;的「一般套件」下，新增 `<input>` 元素，並使用步驟 2 中定義的相對路徑作為 xpath 值。 如需定義表格的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"}。
+1. 按一下探索工具的&#x200B;**[!UICONTROL Configuration]** > **[!UICONTROL Input forms]**&#x200B;節點。 在&#x200B;**[!UICONTROL Recipient (nms)]**&#x200B;的「一般套件」下，新增 `<input>` 元素，並使用步驟 2 中定義的相對路徑作為 xpath 值。 如需定義表格的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"}。
 
    ```
    <input  colspan="2" type="checkbox" xpath="@OPTOUTCCPA"/>
@@ -99,11 +99,11 @@ GDPR 和 CCPA 都很常使用存取及刪除要求的設定與使用情況。 �
 
    ![包含CCPA欄位選擇退出的收件者詳細資料[一般]索引標籤。](assets/privacy-ccpa-5.png)
 
-1. 設定收件者清單以顯示選擇退出欄位。 如要瞭解如何設定清單，請參閱[詳細文件](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/config/settings/ui-settings#customize-lists){target="_blank"}。
+1. 設定收件者清單以顯示選擇退出欄位。 如要瞭解如何設定清單，請參閱[詳細文件](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/config/settings/ui-settings#customize-lists){target="_blank"}。
 
    ![顯示選擇退出資料行的收件者清單設定。](assets/privacy-ccpa-6.png)
 
-1. 您可以按一下該欄位，以依據選擇退出資訊來排序收件者。 您也可以建立篩選，只顯示已選擇退出的收件者。 如需篩選器的詳細資訊，請參閱[Campaign v8 （主控台）檔案](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-filters){target=_blank}。
+1. 您可以按一下該欄位，以依據選擇退出資訊來排序收件者。 您也可以建立篩選，只顯示已選擇退出的收件者。 如需篩選器的詳細資訊，請參閱[Campaign v8 （主控台）檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/audience/create-filters){target=_blank}。
 
 
    ![依選擇退出欄排序的收件者清單。](assets/privacy-ccpa-7.png)
