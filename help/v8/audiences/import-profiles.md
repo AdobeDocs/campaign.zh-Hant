@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '304'
-ht-degree: 13%
+source-wordcount: '287'
+ht-degree: 7%
 ---
 # 從檔案匯入輪廓{#create-profiles}
 
@@ -47,13 +47,13 @@ ht-degree: 13%
 
 ### 使用清單中的資料：讀取清單 {#data-from-read-list}
 
-在檔案中準備和建構您的資料，以使用工作流程匯入資料。 [了解更多資訊](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/read-list.html?lang=zh-Hant){target="_blank"}。
+在檔案中準備和建構您的資料，以使用工作流程匯入資料。 [了解更多資訊](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/read-list.html){target="_blank"}。
 
 ### 從檔案載入資料 {#data-from-a-file}
 
-工作流程中處理的資料可從結構化檔案中擷取，以便匯入Adobe Campaign中。 [了解更多資訊](https://experienceleague.adobe.com/zh-hant/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file){target="_blank"}。
+工作流程中處理的資料可從結構化檔案中擷取，以便匯入Adobe Campaign中。 [了解更多資訊](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file){target="_blank"}。
 
-收集到資料後，您便可以在工作流程中使用資料，例如擴充傳遞或更新資料庫。 如需詳細資訊，請參閱[本章節](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/use-workflow-data.html?lang=zh-Hant){target="_blank"}。
+收集到資料後，您便可以在工作流程中使用資料，例如擴充傳遞或更新資料庫。 如需詳細資訊，請參閱[本章節](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/use-workflow-data.html){target="_blank"}。
 
 ## 一次性匯入{#import-jobs}
 
@@ -63,4 +63,4 @@ Adobe Campaign提供一般匯入功能，例如可讓您擷取隨後將成為目
 
 ![工作清單位於[設定檔與目標]下，且[建立]功能表已開啟[新匯入]與[新匯出]。](assets/new-import-job.png)
 
-[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/about-generic-imports-exports.html?lang=zh-Hant){target="_blank"}中詳細說明了執行一般匯入的步驟。
+執行一般匯入的步驟在[使用匯入和匯出助理](../start/import.md)中詳細說明。

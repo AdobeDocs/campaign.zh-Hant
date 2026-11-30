@@ -5,10 +5,10 @@ user-guide-description: Adobe Campaign v8 產品文件 (用戶端主控台)。
 title: Adobe Campaign v8 文件
 description: Campaign v8 文件
 breadcrumb-title: Campaign v8 文件
-source-git-commit: 2da6239843538ec459e7d3dfe0514a56e4a941be
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1102'
-ht-degree: 86%
+source-wordcount: '1201'
+ht-degree: 83%
 ---
 
 # Adobe Campaign v8 (主控台) 文件 {#campaign-v8}
@@ -128,6 +128,10 @@ ht-degree: 86%
   + 建立客群 {#create-audiences}
     + [建立連絡人清單](audiences/create-audiences.md)
     + {hide-from-toc}[與Adobe解決方案共用對象](start/shared-audiences.md)
+    + [向 Adobe 提交請求](integrations/submitting-request-to-adobe.md)
+    + [設定共用受眾整合](integrations/configuring-shared-audiences-integration-in-adobe-campaign.md)
+    + [匯入和匯出客群](integrations/importing-and-exporting-audiences.md)
+    + {hide-from-toc}[疑難排解對象共用](integrations/integrations-troubleshooting.md)
   + {hide-from-toc}[最佳實務](audiences/audiences-best-practices.md)
   + [管理訂閱](start/subscriptions.md)
 + 登陸頁面與表單 {#content}
@@ -216,7 +220,14 @@ ht-degree: 86%
     + [使用查詢編輯器](start/query-editor.md)
     + [設計查詢](start/design-queries.md)
     + [定義篩選條件](start/filter-conditions.md)
-  + [匯入資料](start/import.md)
+  + 匯入和匯出 {#import-export}
+    + [匯入及匯出資料](platform/import-and-export-data.md)
+    + [使用匯入和匯出助理](start/import.md)
+    + [匯入範例](platform/import-operations-samples.md)
+    + [監視作業執行](platform/monitoring-jobs-execution.md)
+    + [壓縮及加密檔案](platform/compress-encrypt-files.md)
+    + [SFTP伺服器最佳實務](platform/sftp-server-usage.md)
+    + [匯入和匯出最佳實務](platform/import-export-best-practices.md)
 + 報告與追蹤 {#analytics}
   + 訊息追蹤 {#tracking}
     + [開始使用追蹤](send/tracking.md)
@@ -248,8 +259,16 @@ ht-degree: 86%
   + [Campaign + Journey Optimizer](connect/ac-ajo.md)
   + [Campaign + Analytics](connect/ac-aa.md)
   + [Campaign + Experience Manager](connect/ac-aem.md)
+  + [設定與Adobe Experience Manager的整合](integrations/configuring-the-integration.md)
+  + [與Adobe CX Enterprise共用資產](integrations/sharing-assets-with-adobe-experience-cloud.md)
+  + [設定Assets的存取權](integrations/configuring-access-to-assets.md)
   + [Campaign + Target](connect/ac-at.md)
   + [Campaign + Experience Cloud 觸發程式](connect/ac-triggers.md)
+  + [設定管道](integrations/configuring-pipeline.md)
+  + [設定自訂實施的事件](integrations/events.md)
+  + [管道監視](integrations/pipeline-monitoring.md)
+  + [管道疑難排解](integrations/pipeline-troubleshooting.md)
+  + {hide-from-toc}[管線選項NmsPipeline_Config](integrations/nmspipeline-config.md)
   + [Campaign + Workfront](connect/ac-workfront.md)
   + [Campaign + X (Twitter)](connect/ac-tw.md)
   + [Campaign + 外部資料庫](connect/fda.md)
@@ -304,11 +323,20 @@ ht-degree: 86%
     + [連結管理](dev/database-links.md)
     + [限制 PI 檢視](dev/restrict-pi-view.md)
     + [使用自訂收件者表格](dev/custom-recipient.md)
+    + [結構描述特性](configuration/schema-characteristics.md)
+    + [目標對應](configuration/target-mapping.md)
+    + [設定介面](configuration/configuring-the-interface.md)
+    + [種子地址](configuration/seed-addresses.md)
+    + [建立篩選器](configuration/creating-filters.md)
+    + [使用工作流程建立設定檔清單](configuration/creating-a-profile-list-with-a-workflow.md)
+    + [管理工作流程](configuration/managing-workflows.md)
+    + [管理報告](configuration/managing-reports.md)
     + [更新資料庫](dev/update-database-structure.md)
     + [輸入表單](dev/forms.md)
+    + [編輯表單](configuration/editing-forms.md)
   + [使用資料套件](dev/packages.md)
   + [Campaign API](dev/api.md)
-  + {hide-from-toc}[使用queryDef查詢資料庫](dev/query-api.md)
+  + {hide-from-toc}[使用queryDef](dev/query-api.md)查詢資料庫
   + REST API {#apis}
     + [開始使用REST API](dev/api/get-started-apis.md)
     + [建議與限制](dev/api/limitations.md)
@@ -336,7 +364,7 @@ ht-degree: 86%
       + [控管工作流程](dev/api/controlling-a-workflow.md)
       + [觸發訊號活動](dev/api/triggering-a-signal-activity.md)
 + API檔案 {#api-documentation}
-  + [Campaign API檔案>](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-api/home)
+  + [Campaign API檔案>](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + 額外資源 {#resources}
   + [Campaign技術說明>](https://experienceleague.adobe.com/zh-hant/docs/campaign/technotes-ac/technotes-home)
   + [Campaign網頁使用者介面檔案>](https://experienceleague.adobe.com/tw/docs/campaign-web/v8/campaign-web-home)

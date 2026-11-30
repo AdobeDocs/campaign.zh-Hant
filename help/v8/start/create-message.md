@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 78%
+source-wordcount: '1688'
+ht-degree: 77%
 ---
 # 建立您的第一個傳遞 {#create-a-msg}
 
@@ -164,7 +164,7 @@ ht-degree: 78%
 1. 選取包含收件者的檔案。
 1. 匯入收件者時，按一下 **[!UICONTROL File format definition...]** 連結以選取並設定外部檔案。
 
-   有關資料匯入的詳細資訊，請參閱 [Campaign Classic v7 文件](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}。
+   如需資料匯入的詳細資訊，請參閱[使用匯入和匯出助理](import.md#step-2---source-file-selection)。
 
 1. 按一下 **[!UICONTROL Finish]** 並將您的傳遞設定為標準傳遞。
 
@@ -190,7 +190,7 @@ ht-degree: 78%
 
 * **[!UICONTROL Exclude duplicate addresses during delivery]**：此選項預設為使用狀態，並在傳遞期間移除重複的電子郵件地址。 套用的策略可能會因 Adobe Campaign 的使用方式及資料庫的資料類型而異。 可為每個傳遞範本設定選項的值。
 * **[!UICONTROL Exclude recipients who no longer want to be contacted]** ，即電子郵件地址位於封鎖清單上的收件者 (「選擇退出」)。 為了遵守電子行銷的職業道德，必須保持選取此選項。
-* **[!UICONTROL Exclude quarantined recipients]**：此選項可讓您從目標中排除任何包含已隔離地址的設定檔。 我們強烈建議維持選取此選項。 深入瞭解Campaign[&#128279;](../send/quarantines.md)中隔離管理的隔離管理。
+* **[!UICONTROL Exclude quarantined recipients]**：此選項可讓您從目標中排除任何包含已隔離地址的設定檔。 我們強烈建議維持選取此選項。 深入瞭解Campaign](../send/quarantines.md)中[隔離管理的隔離管理。
 * **[!UICONTROL Limit delivery]** 至指定數目的訊息。 此選項可讓您輸入要傳送的訊息數目上限。 如果目標客群超過指示的訊息數，則會隨機選取套用至目標。 若要傳送所有訊息，請將此值保持為「0」。
 * **[!UICONTROL Keep duplicate records (same identifier)]**：此選項允許傳送多個傳遞給符合多個目標選擇標準的收件者。
 +++
@@ -209,7 +209,7 @@ ht-degree: 78%
 
 您可以在本影片瞭解如何向現有電子郵件新增種子和校樣，以及如何傳送。
 
->[!VIDEO](https://video.tv.adobe.com/v/3447010?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/333404?quality=12)
 
 其他 Campaign Classic 作法影片可在[此處](https://experienceleague.adobe.com/docs/campaign-classic-learn/tutorials/overview.html?lang=zh-Hant)取得。
 

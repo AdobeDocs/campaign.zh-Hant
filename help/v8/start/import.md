@@ -1,6 +1,6 @@
 ---
-title: 開始使用輪廓
-description: 開始使用輪廓
+title: 使用匯入和匯出助理
+description: 瞭解如何使用匯入和匯出助理在Campaign中設定並執行資料的匯入和匯出
 feature: Profiles, Data Management
 role: User
 level: Beginner
@@ -29,12 +29,14 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '4507'
+source-wordcount: '4558'
 ht-degree: 27%
 ---
-# 將資料匯入 Campaign {#ootb-profiles}
+# 使用匯入和匯出助理 {#ootb-profiles}
+
+此頁面是[匯入和匯出資料](../platform/import-and-export-data.md)的一部分。
 
 Campaign可協助您將連絡人新增至資料庫。 您可以載入檔案、排程並自動化多個聯絡人更新、在網路上收集資料，或直接在收件者表格中輸入輪廓資訊。
 
@@ -55,7 +57,7 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
 
 匯入助理可以讓您設定匯入、定義其選項（例如資料轉換）並啟動執行。 它是一系列屏幕，其內容取決於匯入類型 (簡單或多個) 和操作員權限。
 
-建立新的匯入工作後，匯入助理就會顯示。
+建立新的匯入工作後，匯入助理就會顯示。 如需有效的範例，請參閱[匯入範例](../platform/import-operations-samples.md)。
 
 ![工作清單，其中的[建立]功能表顯示[新匯入]和[新匯出]，以及匯入助理的[要匯入的檔案]對話方塊。](assets/new-import.png)
 
@@ -65,7 +67,7 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
 
 啟動匯入助理時，您必須先選取範本。 例如，要配置收到簡報的收件者的匯入，請按照以下步驟操作：
 
-1. 選取&#x200B;**[!UICONTROL Profiles and Targets > Job > Generic imports and exports]**&#x200B;資料夾。
+1. Select **[!UICONTROL Profiles and Targets > Job > Generic imports and exports]**&#x200B;資料夾。
 1. 點擊&#x200B;**新建**，然後點擊&#x200B;**匯入**&#x200B;以建立匯入範本。
 
    ![範本選取畫面：新文字匯入範本、標籤、說明、簡單匯入型別和目的地資料夾。](assets/s_ncs_user_import_wizard01_1.png)
@@ -75,7 +77,7 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
    原生範本為&#x200B;**[!UICONTROL New text import]**。 此範本不得修改，但您可以複製此範本，以根據您的需求設定新範本。 匯入範本預設會儲存在&#x200B;**[!UICONTROL Profiles and targets > Templates > Job templates]**&#x200B;節點中。
 
 1. 在&#x200B;**[!UICONTROL Label]**&#x200B;欄位中輸入此匯入的名稱。 您可以添加描述。
-1. 在適當的欄位中選取匯入型別。 有兩種可能的匯入型別： **[!UICONTROL Simple import]**&#x200B;僅匯入一個檔案，以及&#x200B;**[!UICONTROL Multiple import]**&#x200B;在單一執行中匯入多個檔案。
+1. 在適當欄位中Select匯入型別。 有兩種可能的匯入型別： **[!UICONTROL Simple import]**&#x200B;僅匯入一個檔案，以及&#x200B;**[!UICONTROL Multiple import]**&#x200B;在單一執行中匯入多個檔案。
 
    若要多重匯入，請從匯入助理第一個畫面的&#x200B;**[!UICONTROL Import type]**&#x200B;下拉式清單中選取&#x200B;**[!UICONTROL Multiple import]**。
 
@@ -130,9 +132,9 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
 ![包含收件者目的地結構描述和來源資料行對應到目的地欄位的欄位對應畫面。](assets/s_ncs_user_import_wizard03_1.png)
 
 * **[!UICONTROL Destination schema]**&#x200B;欄位可讓您選取要匯入資料的結構描述。 此資訊是強制性的。 按一下&#x200B;**[!UICONTROL Select link]**&#x200B;圖示以選取其中一個現有結構描述。 按一下&#x200B;**[!UICONTROL Edit link]**&#x200B;以顯示所選資料表的內容。
-* 中央表格會顯示來源檔案中定義的所有欄位。 選取要匯入的欄位，以將目的地檔案與其建立關聯。 可以手動或自動對應這些欄位。
+* 中央表格會顯示來源檔案中定義的所有欄位。 Select要匯入的欄位，以將目的地檔案與其建立關聯。 可以手動或自動對應這些欄位。
 
-  若要手動對應欄位，請按一下核取方塊以選取來源欄位，然後按一下第二欄以啟動與所選欄位相對應的儲存格。 接著，按一下&#x200B;**[!UICONTROL Edit expression]**&#x200B;圖示以顯示目前表格的所有欄位。 選取目的地欄位並按一下&#x200B;**[!UICONTROL OK]**&#x200B;以驗證對應。
+  若要手動對應欄位，請按一下核取方塊以選取來源欄位，然後按一下第二欄以啟動與所選欄位相對應的儲存格。 接著，按一下&#x200B;**[!UICONTROL Edit expression]**&#x200B;圖示以顯示目前表格的所有欄位。 Select目的地欄位，然後按一下&#x200B;**[!UICONTROL OK]**&#x200B;以驗證對應。
 
   若要自動關聯來源欄位和目的地欄位，請按一下欄位清單右側的&#x200B;**[!UICONTROL Guess the destination fields]**&#x200B;圖示。 如果需要，可以修改建議的欄位。
 
@@ -248,7 +250,7 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
 
 您可以透過&#x200B;**[!UICONTROL Rejects]**&#x200B;索引標籤檢視這些拒絕的詳細資料。
 
-匯入工作的拒絕索引標籤列出聯結器拒絕的記錄，以及所選記錄的拒絕訊息。![&#128279;](assets/s_ncs_user_import_rejets_tab.png)
+匯入工作的拒絕索引標籤列出聯結器拒絕的記錄，以及所選記錄的拒絕訊息。](assets/s_ncs_user_import_rejets_tab.png)![
 
 拒絕有兩種型別（型別會顯示在&#x200B;**[!UICONTROL Connector]**&#x200B;欄中）：
 
@@ -331,7 +333,7 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
 
 ![資料匯入執行畫麵包含[開始]按鈕、執行記錄、已處理計數和100%進度列。](assets/s_ncs_user_import_wizard06_1.png)
 
-然後，您可以監視匯入工作的執行（請參閱[監視工作流程執行](../../automation/workflow/monitor-workflow-execution.md)）。
+然後，您可以監視匯入工作的執行（請參閱[監視工作執行](../platform/monitoring-jobs-execution.md)和[監視工作流程執行](../../automation/workflow/monitor-workflow-execution.md)）。
 
 ## 匯出資料
 
@@ -347,7 +349,7 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
 
 啟動匯出助理時，您必須先選取範本。 例如，要配置最近註冊的收件者的匯出，請按照以下步驟操作：
 
-1. 選取&#x200B;**[!UICONTROL Profiles and Targets > Job > Generic imports and exports]**&#x200B;資料夾。
+1. Select **[!UICONTROL Profiles and Targets > Job > Generic imports and exports]**&#x200B;資料夾。
 1. 點擊&#x200B;**新建**，然後點擊&#x200B;**匯出**&#x200B;以建立匯出範本。
 
    ![使用「新文字匯出範本」、「標籤」、「說明」、「簡單匯出型別」和「資料夾」來匯出範本選取畫面。](assets/s_ncs_user_export_wizard01.png)
@@ -357,7 +359,7 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
    原生範本為&#x200B;**[!UICONTROL New text export]**。 此範本不可修改，但您可以複製它以設定新範本。 匯出範本預設會儲存在&#x200B;**[!UICONTROL Resources > Templates > Job templates]**&#x200B;節點中。
 
 1. 在&#x200B;**[!UICONTROL Label]**&#x200B;欄位中輸入匯出名稱。 您可以添加描述。
-1. 選取匯出型別。 有兩種可能的匯出型別：**[!UICONTROL Simple export]**&#x200B;只匯出一個檔案，以及&#x200B;**[!UICONTROL Multiple export]**&#x200B;從一或多個型別的來原始檔，在單一執行中匯出數個檔案。
+1. Select匯出型別。 有兩種可能的匯出型別：**[!UICONTROL Simple export]**&#x200B;只匯出一個檔案，以及&#x200B;**[!UICONTROL Multiple export]**&#x200B;從一或多個型別的來原始檔，在單一執行中匯出數個檔案。
 
 ### 第 2 步 - 要匯出的檔案類型 {#step-2---type-of-file-to-export}
 
@@ -383,7 +385,7 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
 
 ### 步驟3 — 定義輸出格式 {#step-3---defining-the-output-format}
 
-選取匯出檔案的輸出格式。 可以使用以下格式：文字、固定行文字、CSV 和 XML。
+Select是匯出檔案的輸出格式。 可以使用以下格式：文字、固定行文字、CSV 和 XML。
 
 ![目的地格式熒幕，包含文字輸出格式、欄分隔符號、字串分隔符號、編碼和格式。](assets/s_ncs_user_export_wizard03.png)
 
@@ -394,7 +396,7 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
 
 ### 第 4 步 - 資料選擇 {#step-4---data-selection}
 
-選取要匯出的欄位。 操作步驟：
+Select要匯出的欄位。 操作步驟：
 
 1. 連按兩下&#x200B;**[!UICONTROL Available fields]**&#x200B;清單中所需的欄位，以將它們新增至&#x200B;**[!UICONTROL Output columns]**&#x200B;區段。
 1. 使用清單右側的箭頭定義輸出檔案中欄位的順序。
@@ -453,7 +455,7 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
 
 ![包含[開始]按鈕、執行記錄檔和100%進度列的資料匯出執行畫面。](assets/s_ncs_user_export_wizard08.png)
 
-然後，您可以監視匯出工作的執行。
+然後，您可以監視匯出工作的執行（請參閱[監視工作的執行](../platform/monitoring-jobs-execution.md)）。
 
 
 ## 透過網頁應用程式收集輪廓
@@ -466,6 +468,8 @@ Adobe Campaign可讓您以文字、CSV、TAB或XML格式，從一或多個檔案
 
 **相關主題**
 
+* [匯入和匯出最佳實務](../platform/import-export-best-practices.md)
+* [壓縮及加密檔案](../platform/compress-encrypt-files.md)
 * [建立客群](audiences.md)
 * [刪除重複輪廓](../../automation/workflow/deduplication-merge.md)
 * [豐富輪廓資料](../../automation/workflow/enrich-data.md)
