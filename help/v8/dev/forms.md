@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
 workflow-type: tm+mt
-source-wordcount: '2820'
+source-wordcount: '2819'
 ht-degree: 0%
 ---
 # 開始使用輸入表單 {#gs-ac-forms}
@@ -114,7 +114,7 @@ ht-degree: 0%
 
 依預設，每個欄位都會顯示在一行上，並依據資料型別佔用所有可用空間。
 
-所有表單屬性都列在[Campaign Classic v7檔案](https://experienceleague.adobe.com/zh-hant/tools/campaign-api){target="_blank"}中。
+所有表單屬性都列在[Campaign API檔案](https://experienceleague.adobe.com/zh-hant/tools/campaign-api){target="_blank"}中。
 
 ## 格式 {#formatting}
 

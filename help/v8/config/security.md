@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
 workflow-type: tm+mt
-source-wordcount: '2990'
-ht-degree: 44%
+source-wordcount: '3322'
+ht-degree: 41%
 ---
 # Campaign安全性最佳做法 {#ac-security}
 
@@ -159,7 +159,7 @@ Adobe Campaign 是 Adobe Experience Cloud 解決方案的一部分。 在 Campai
 Adobe Campaign 可讓您收集資料，包括個人和敏感資訊。 因此，您必須接收並監控收件者的同意。
 
 * 讓收件者一律同意接收通訊。 為此，請盡快接受選擇退出要求，並透過雙重選擇加入程式以確認同意。 如需詳細資訊，請參閱[建立雙重選擇加入的訂閱表單](../dev/web/use-cases-web-forms.md)。
-* 請勿匯入詐騙清單，並使用種子地址以確認您的用戶端檔案並未遭到詐騙使用。 有關此項目的詳細資訊，請參閱[關於種子地址](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/sending-messages/using-seed-addresses/about-seed-addresses){target=_blank}。
+* 請勿匯入詐騙清單，並使用種子地址以確認您的用戶端檔案並未遭到詐騙使用。 如需詳細資訊，請參閱[種子地址](../configuration/seed-addresses.md)。
 * 透過同意與權限管理，您可以追蹤收件者的偏好設定，並管理組織內哪些人員可以存取哪些資料。 如需詳細資訊，請參閱[同意、保留和角色](#consent)。
 * 加速和管理收件者的隱私權要求。 如需詳細資訊，請參閱[隱私權要求](#privacy-requests)。
 
@@ -170,9 +170,26 @@ Adobe Campaign 可讓您收集資料，包括個人和敏感資訊。 因此，�
 Adobe Campaign 提供專屬於隱私權管理的各種功能：
 * 同意管理、資料保留和使用者角色。 請參閱[同意、保留和角色](#consent)。
 * 隱私權要求（存取權限與被遺忘的權利）。 請參閱[隱私權要求](#privacy-requests)。
-* 選擇退出個人資訊銷售（專屬於 CCPA）。
+* 選擇退出個人資訊銷售（專屬於 CCPA）。 請參閱選擇退出個人資訊銷售(CCPA) [&#128279;](../start/privacy-ccpa.md)。
+
+Adobe Campaign為確保隱私權法規整備而提供的五大功能為&#x200B;**存取許可權**、**刪除許可權**、**同意管理**、**資料保留**&#x200B;以及&#x200B;**許可權管理**。
+
+![Adobe Campaign五大隱私權功能的圖表：存取權、刪除權、同意管理、資料保留和許可權管理。](assets/privacy-gdpr-use-cases.png)
 
 Campaign中的主要隱私權功能及相關角色的範例會顯示在[個人資料和角色](#personal-data)中。
+
+### 隱私權管理法規 {#privacy-regulations}
+
+Adobe Campaign 的功能可協助您遵循下列法規：
+
+* **GDPR** （一般資料保護規範）是歐盟(EU)的隱私權法律，其可為歐盟國家協調資料保護要求並以現代化方式規範資料保護要求。
+* **CCPA** （加州消費者隱私保護法）為加州居民提供新的個資權利，並對在加州經營業務的特定實體賦予資料保護責任。
+* **PDPA** （個人資料保護法案）是隱私權法律，協調泰國的資料保護要求並以現代化方式加以規範。
+* **LGPD** (Lei Geral de Proteção de Dados)適用於巴西收集或處理個人資料的所有公司。
+* **CASL** （加拿大反垃圾郵件法）涵蓋所有傳送至或離開加拿大的郵件，但不包含經由加拿大路由的郵件。
+* **VCDPA** （維吉尼亞消費者資料保護法）和&#x200B;**CPA** （科羅拉多隱私法）適用於在這些州內經營業務或鎖定住戶的所有公司。
+
+上述所有法規皆適用於持有上述地區或國家資料主體資料的Adobe Campaign客戶。
 
 ### 同意、保留和角色 {#consent}
 
@@ -180,7 +197,28 @@ Campaign中的主要隱私權功能及相關角色的範例會顯示在[個人�
 
 * **同意管理**：透過訂閱管理程序，您可以管理收件者的偏好設定，並追蹤哪些收件者已選擇加入何種訂閱類型。 有關此項目的詳細資訊，請參閱[關於訂閱](../../automation/workflow/subscription-services.md).
 * **資料保留**：所有內建標準記錄表都具有預設的保留期間，通常會將其資料儲存限制在 6 個月或更短時間。 您可以使用工作流程設定其他的保留期間。 如需此項目的詳細資訊，請洽詢 Adobe 顧問或技術管理員。
-* **權限管理**：Adobe Campaign 可讓您透過不同的預先建立或自訂角色，管理指派給各種 Campaign 運算子的權限。 這可讓您管理公司內可存取、修改或匯出不同類型資料的人員。 有關此項目的詳細資訊，請參閱[關於存取權管理](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/installing-campaign-classic/security-privacy/access-management){target=_blank}。
+
+  以下是內建表格的預設保留值。 保留設定是由Adobe技術管理員在實施期間所設定，每個實作的值可能會因客戶需求而有所不同。
+
+  * **整合追蹤**：1 年
+  * **傳遞記錄**：6 個月
+  * **追蹤記錄**：1 年
+  * **已刪除傳遞**：1 週
+  * **匯入拒絕**：6 個月
+  * **訪客輪廓**：1 個月
+  * **產品建議提議**：1 年
+  * **事件**：1 個月
+  * **事件處理統計資料**：1 個月
+  * **已封存事件**：1 年
+  * **忽略的管道事件**：1 個月
+  * **動態報告**： 13個月
+
+  使用標準工作流程功能，您還可以設定任何自訂表格的保留期間。
+* **權限管理**：Adobe Campaign 可讓您透過不同的預先建立或自訂角色，管理指派給各種 Campaign 運算子的權限。 這可讓您管理公司內可存取、修改或匯出不同類型資料的人員。 如需詳細資訊，請參閱[開始使用許可權](../start/gs-permissions.md)。
+
+![訂閱管理：收件者選擇加入您在Adobe Campaign中管理的訂閱。](assets/privacy-consent-management.png)
+
+![許可權管理：操作員被指派預先建立或自訂角色，以控制誰可以存取、修改或匯出資料。](assets/privacy-user-management.png)
 
 ### 隱私權請求 {#privacy-requests}
 

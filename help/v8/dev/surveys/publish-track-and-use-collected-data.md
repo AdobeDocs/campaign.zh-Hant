@@ -22,10 +22,10 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1150'
-ht-degree: 2%
+source-wordcount: '1152'
+ht-degree: 1%
 ---
 # 發佈、追蹤及使用收集的資料{#publish-track-and-use-collected-data}
 
@@ -129,7 +129,7 @@ ht-degree: 2%
 
    >[!NOTE]
    >
-   >[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/import){target="_blank"} （Campaign v8檔案）中詳細介紹了資料匯出及其設定的階段。
+   >[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} （Campaign v8檔案）中詳細介紹了資料匯出及其設定的階段。
 
 ## 使用收集的資料 {#using-the-collected-data}
 
@@ -169,7 +169,7 @@ ht-degree: 2%
 
   ![使用[限制選取的記錄]選項和[編輯]連結的[分割方塊子集]索引標籤](assets/s_ncs_admin_survey_responses_wf_box_7.png)
 
-* 選取&#x200B;**[!UICONTROL Keep only the first records after sorting]**&#x200B;選項並選取排序欄。 核取 **[!UICONTROL Descending sort]** 選項。
+* Select **[!UICONTROL Keep only the first records after sorting]**&#x200B;選項並選取排序欄。 核取 **[!UICONTROL Descending sort]** 選項。
 
   ![記錄計數限制精靈，具有[僅保留排序後的第一筆記錄]以及[分數](assets/s_ncs_admin_survey_responses_wf_box_8.png)]的降序排序
 

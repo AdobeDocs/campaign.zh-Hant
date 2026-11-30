@@ -25,9 +25,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '577'
+source-wordcount: '554'
 ht-degree: 7%
 ---
 # 管理訂閱和取消訂閱 {#optin-optout}
@@ -48,7 +48,7 @@ ht-degree: 7%
 
   ![在選取的收件者上按一下滑鼠右鍵功能表，其中包含[動作] > [訂閱服務的選取專案]](assets/subscribe-selection.png)
 
-  選取相關的服務，然後啟動作業。
+  Select相關服務，然後開始操作。
 
   ![服務訂閱精靈、服務選擇步驟，以及傳送確認訊息選項](assets/subscribe-confirm.png)
 
@@ -57,7 +57,7 @@ ht-degree: 7%
 
 * 匯入收件者並自動訂閱資訊服務。 若要這麼做，請選取匯入精靈最後一步中涉及的服務。
 
-  在 [Campaign Classic v7 文件](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs.html?lang=zh-Hant#step-5---additional-step-when-importing-recipients){target="_blank"}中進一步瞭解。
+  深入瞭解[使用匯入和匯出助理](import.md#step-5---additional-step-when-importing-recipients)。
 
 * 使用網路表單，讓收件者可以訂閱服務。
 

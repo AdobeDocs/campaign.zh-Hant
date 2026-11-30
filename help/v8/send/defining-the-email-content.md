@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '2528'
+source-wordcount: '2511'
 ht-degree: 1%
 ---
 # 定義電子郵件內容 {#defining-the-email-content}
@@ -162,7 +162,7 @@ Adobe Campaign可讓您嘗試新的互動式[AMP for Email](https://amp.dev/abou
 您可以將表情符號插入電子郵件內容。
 
 1. 按一下&#x200B;**[!UICONTROL Insert emoticon]**&#x200B;圖示。
-1. 從快顯視窗中選取表情符號。
+1. Select快顯視窗中的表情符號。
 
    ![插入表情符號彈出式視窗，其中列出可用的表情符號，並已為HTML內容選取一個表情符號](assets/emoticon_4.png)
 
@@ -190,7 +190,7 @@ HTML格式電子郵件傳遞可包含影像。 從傳遞小幫手，您可以匯
 
   可透過Adobe Campaign階層的&#x200B;**[!UICONTROL Resources > Online]**&#x200B;節點存取公用資源。 它們會分組在程式庫中，並可包含在電子郵件訊息中，但也可用於行銷活動或任務，或用於內容管理。
 
-* 與Adobe Experience Cloud共用的資產。 請參閱[Campaign Classic檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html?lang=zh-Hant)。
+* 與Adobe Experience Cloud共用的資產。 請參閱[與Adobe CX Enterprise共用資產](../integrations/sharing-assets-with-adobe-experience-cloud.md)。
 
 ### 插入和管理影像 {#manage-images}
 
@@ -207,7 +207,7 @@ HTML格式電子郵件傳遞可包含影像。 從傳遞小幫手，您可以匯
 1. 按一下工具列中的&#x200B;**[!UICONTROL Tracking & Images]**&#x200B;圖示。
    ![傳遞工具列中反白顯示的[追蹤與影像]按鈕](assets/s_ncs_user_email_del_img_param.png)
 
-1. 在&#x200B;**[!UICONTROL Images]**&#x200B;索引標籤中選取&#x200B;**[!UICONTROL Upload images]**。
+1. 在&#x200B;**[!UICONTROL Images]**&#x200B;索引標籤中的Select **[!UICONTROL Upload images]**。
 1. 然後，您可以選擇是否要將這些影像納入電子郵件中。
    ![影像索引標籤，已選取上傳影像，且偵測到的影像清單具有尚未上線的狀態](assets/s_ncs_user_email_del_img_upload.png)
 
@@ -279,7 +279,7 @@ HTML編輯器中的![Personalization功能表，其中的「包含」和「條�
 
 然後設定以下元素以符合您的需求：
 
-1. 選取條碼型別。
+1. Select條碼型別。
 
    * 對於1D格式，Adobe Campaign提供下列型別：Codabar、代碼128、GS1-128 （先前稱為EAN-128）、UPC-A、UPC-E、ISBN、EAN-8、代碼39、交錯式2 （共5個）、POSTNET和皇家郵件(RM4SCC)。
 

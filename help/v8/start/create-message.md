@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1710'
-ht-degree: 78%
+source-wordcount: '1688'
+ht-degree: 77%
 ---
 # 建立您的第一個傳遞 {#create-a-msg}
 
@@ -164,7 +164,7 @@ ht-degree: 78%
 1. 選取包含收件者的檔案。
 1. 匯入收件者時，按一下 **[!UICONTROL File format definition...]** 連結以選取並設定外部檔案。
 
-   有關資料匯入的詳細資訊，請參閱 [Campaign Classic v7 文件](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}。
+   如需資料匯入的詳細資訊，請參閱[使用匯入和匯出助理](import.md#step-2---source-file-selection)。
 
 1. 按一下 **[!UICONTROL Finish]** 並將您的傳遞設定為標準傳遞。
 

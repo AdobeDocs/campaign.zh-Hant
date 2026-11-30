@@ -33,21 +33,21 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1116'
-ht-degree: 77%
+source-wordcount: '1024'
+ht-degree: 75%
 ---
 # 管理 Campaign 的隱私權請求 {#privacy}
 
 根據您的業務性質及其營運的管轄區，您的資料作業可能受法律隱私權法規的約束。 這些法規通常授予權利給您的客戶，讓他們可請求存取您自他們那裡收集的資料，以及請求您刪除該筆儲存資料。 客戶對其個人資料的請求，在本檔案稱為「隱私權請求」。
 
-Adobe 為資料控制方提供工具，可針對儲存在 Campaign 的資料建立並處理隱私權請求。 然而，資料控制方應負責確認提出請求之資料主體身份，並確認傳回給請求者的資料與資料主體有關。 在[Adobe Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=zh-Hant#personal-data){target="_blank"}中進一步瞭解個人資料及管理資料的不同實體。
+Adobe 為資料控制方提供工具，可針對儲存在 Campaign 的資料建立並處理隱私權請求。 然而，資料控制方應負責確認提出請求之資料主體身份，並確認傳回給請求者的資料與資料主體有關。 進一步瞭解[個人資料和角色](../config/security.md#personal-data)中的個人資料及管理資料的不同實體。
 
 
 若要在Campaign中管理隱私權請求，您必須先[定義名稱空間](#namespaces)。 然後，您就可以建立並管理隱私權請求。 若要執行隱私權請求，請利用 **Adobe Privacy Service** 整合。 從Privacy Service推播至所有[!DNL Adobe CX Enterprise]解決方案的隱私權要求，會由Campaign透過專用工作流程自動處理。 [了解更多](#create-privacy-request)
 
-在[Adobe Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=zh-Hant#right-access-forgotten){target="_blank"}中瞭解&#x200B;**存取許可權**&#x200B;和&#x200B;**被遺忘的權利** （刪除要求）。
+在[隱私權要求](../config/security.md#privacy-requests)中瞭解&#x200B;**存取許可權**&#x200B;和&#x200B;**被遺忘的權利** （刪除要求）。
 
 
 >[!NOTE]
@@ -178,12 +178,10 @@ Three namespaces are available out-of-the-box: email, phone and mobile phone. If
 * **[!UICONTROL Complete]**：要求處理已完成，並未發生錯誤。
 * **[!UICONTROL Error]**：工作流程發生錯誤。 原因會顯示在 **[!UICONTROL Request status]** 欄的「隱私權要求」清單中。 例如，**[!UICONTROL Error data not found]** 表示在資料庫中找不到與資料主體 **[!UICONTROL Reconciliation value]** 相符的收件者資料。
 
-Campaign Classic v7 文件中的&#x200B;**相關主題：**
+**相關主題：**
 
-* [隱私權與同意](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=zh-Hant){target="_blank"}
+* [Campaign安全性最佳做法](../config/security.md)
 
-* [隱私權管理快速入門](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=zh-Hant){target="_blank"}
+* [隱私權管理法規](../config/security.md#privacy-regulations) （GDPR、CCPA、PDPA及LGPD）
 
-* [隱私權管理法規](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=zh-Hant#privacy-management-regulations){target="_blank"} （GDPR、CCPA、PDPA及LGPD）
-
-* [選擇退出個人資訊銷售](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-requests/privacy-requests-ccpa.html?lang=zh-Hant){target="_blank"} （特定於CCPA）
+* [選擇退出個人資訊銷售](privacy-ccpa.md) （特定於CCPA）

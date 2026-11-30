@@ -32,9 +32,9 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1166'
+source-wordcount: '1152'
 ht-degree: 9%
 ---
 # 開始使用Campaign架構{#gs-ac-archi}
@@ -51,7 +51,7 @@ Campaign可作為個別執行個體使用，每個執行個體代表完整的Cam
 
 您可以將套件從一個環境匯出和匯入到另一個環境。
 
-在[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/administration-basics/working-with-data-packages.html?lang=zh-Hant){target="_blank"}中進一步瞭解套件
+深入瞭解[使用資料套件](../dev/packages.md)中的套件
 
 ## 部署模型 {#ac-deployment}
 
