@@ -76,7 +76,7 @@ Forms是`xtk:form`型別的實體。 您可以在`xtk:form`結構描述中檢視
 
 * 內容管理
 
-  使用此表單型別進行內容管理。 檢視此[使用案例](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}。
+  使用此表單型別進行內容管理。 檢視此[使用案例](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}。
 
   ![](assets/d_ncs_content_form13.png)
 

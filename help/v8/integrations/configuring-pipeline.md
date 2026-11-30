@@ -56,7 +56,7 @@ ht-degree: 2%
 開始此設定前，請檢查您是否擁有：
 
 * Adobe Developer專案
-* 有效的組織ID — 若要尋找您的組織ID，請參閱[此頁面](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
+* 有效的組織ID — 若要尋找您的組織ID，請參閱[此頁面](https://experienceleague.adobe.com/zh-hant/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
 * 開發人員對貴組織的存取權
 * Adobe Analytics中的有效觸發器設定
 
@@ -66,7 +66,7 @@ ht-degree: 2%
 
 您必須使用用於觸發器整合的Adobe Developer帳戶權杖來啟用組織。
 
-在[此頁面](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}中瞭解如何建立您的Adobe技術帳戶。 請注意，將API新增至Adobe Developer認證時，您必須選取&#x200B;**[!UICONTROL Adobe Analytics]**。
+在[此頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}中瞭解如何建立您的Adobe技術帳戶。 請注意，將API新增至Adobe Developer認證時，您必須選取&#x200B;**[!UICONTROL Adobe Analytics]**。
 
 ## 步驟2：設定管道選項 {#configuring-nmspipeline}
 

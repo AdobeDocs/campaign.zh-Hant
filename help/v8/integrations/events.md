@@ -248,7 +248,7 @@ triggerType欄位會識別觸發資料來源的來源。
 
 >[!NOTE]
 >
->管道事件節點不是內建的，需要新增，並且需要在Campaign中建立相關表單。 這些操作僅限專家使用者執行。 如需詳細資訊，請參閱[正在編輯表單](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}。
+>管道事件節點不是內建的，需要新增，並且需要在Campaign中建立相關表單。 這些操作僅限專家使用者執行。 如需詳細資訊，請參閱[正在編輯表單](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}。
 
 ![](assets/triggers_7.png)
 

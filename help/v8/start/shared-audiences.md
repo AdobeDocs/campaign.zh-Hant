@@ -38,7 +38,7 @@ ht-degree: 40%
 
 透過Adobe Campaign，您可以與Adobe CX Enterprise服務共用受眾和區段。 有兩個可用選項：
 
-* **選項1： Adobe Experience Platform來源和目的地。** 將Adobe Experience Platform區段資料傳送至Adobe Campaign。 若要實作此整合，您需要將Real-Time Customer Data Platform (RTCDP)連結至Campaign。 [在本節了解更多資訊](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html){target="_blank"}
+* **選項1： Adobe Experience Platform來源和目的地。** 將Adobe Experience Platform區段資料傳送至Adobe Campaign。 若要實作此整合，您需要將Real-Time Customer Data Platform (RTCDP)連結至Campaign。 [在本節了解更多資訊](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=zh-Hant){target="_blank"}
 * **選項2： Adobe People核心服務或Adobe Audience Manager。** 將&#x200B;**Adobe Campaign**&#x200B;與&#x200B;**People核心服務**&#x200B;或Adobe Audience Manager整合。 之後，您將能夠：
 
   * 從不同的[!DNL CX Enterprise]解決方案匯入共用的對象/區段至Adobe Campaign。 您可以透過 Adobe Campaign 中的清單匯入客群。

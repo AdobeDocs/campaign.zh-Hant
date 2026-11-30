@@ -69,7 +69,7 @@ ht-degree: 2%
 
 >[!CAUTION]
 >
->自Adobe Experience Manager 6.4起，此功能已停止服務。 [了解更多](https://experienceleague.adobe.com/docs/experience-manager-64/release-notes/deprecated-removed-features.html#removed-features)
+>自Adobe Experience Manager 6.4起，此功能已停止服務。 [了解更多](https://experienceleague.adobe.com/docs/experience-manager-64/release-notes/deprecated-removed-features.html?lang=zh-Hant#removed-features)
 
 若要將AEM Assets與Adobe Campaign整合，您必須先設定Adobe Experience Manager與Adobe Campaign之間的整合。 此設定主要需要：
 
