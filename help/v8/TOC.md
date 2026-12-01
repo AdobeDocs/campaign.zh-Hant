@@ -5,9 +5,9 @@ user-guide-description: Adobe Campaign v8 產品文件 (用戶端主控台)。
 title: Adobe Campaign v8 文件
 description: Campaign v8 文件
 breadcrumb-title: Campaign v8 文件
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: 54e9f5a298a33963c3eac9dc9488ba661f61f771
 workflow-type: tm+mt
-source-wordcount: '1210'
+source-wordcount: '1213'
 ht-degree: 83%
 ---
 
@@ -31,6 +31,7 @@ ht-degree: 83%
 + 開始使用 {#new}
   + [開始使用 Adobe Campaign](start/get-started.md)
   + [主要功能](start/whats-new.md)
+  + [使用AI](start/ai-features.md)
   + [探索使用者介面](start/campaign-ui.md)
   + [連線至 Campaign](start/connect.md)
   + [元件與流程](start/ac-components.md)
@@ -337,7 +338,7 @@ ht-degree: 83%
     + [編輯表單](configuration/editing-forms.md)
   + [使用資料套件](dev/packages.md)
   + [Campaign API](dev/api.md)
-  + {hide-from-toc}[使用queryDef查詢資料庫](dev/query-api.md)
+  + {hide-from-toc}[使用queryDef](dev/query-api.md)查詢資料庫
   + REST API {#apis}
     + [開始使用REST API](dev/api/get-started-apis.md)
     + [建議與限制](dev/api/limitations.md)
@@ -365,7 +366,7 @@ ht-degree: 83%
       + [控管工作流程](dev/api/controlling-a-workflow.md)
       + [觸發訊號活動](dev/api/triggering-a-signal-activity.md)
 + API檔案 {#api-documentation}
-  + [Campaign API檔案>](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-api/home)
+  + [Campaign API檔案>](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + 額外資源 {#resources}
   + [Campaign技術說明>](https://experienceleague.adobe.com/zh-hant/docs/campaign/technotes-ac/technotes-home)
   + [Campaign網頁使用者介面檔案>](https://experienceleague.adobe.com/tw/docs/campaign-web/v8/campaign-web-home)
