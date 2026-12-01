@@ -75,7 +75,7 @@ Campaign MCP伺服器會將Co-worker直接連線至您的Adobe Campaign v8執行
 
 ## Campaign v8的同事技能 {#cx-coworker-skills}
 
-在Adobe Campaign v8中，「同事」可提供探索行銷活動、工作流程和傳遞、建置和監視工作流程、建立和更新傳遞、管理資產、取得績效報表以及探索您的資料模型的技能。 [檢視Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}的所有同事技能。
+在Adobe Campaign v8中，「同事」可提供探索行銷活動、工作流程和傳遞、建置和監視工作流程、建立和更新傳遞、管理資產、取得績效報表以及探索您的資料模型的技能。 [檢視Campaign v8](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}的所有同事技能。
 
 
 ## 存取同事 {#access-coworker}
@@ -90,5 +90,5 @@ Campaign Web使用者介面提供Adobe Campaign v8的同事。 Campaign使用者
 ## 了解更多 {#learn-more}
 
 * [在Campaign網頁上使用AI](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} — 如何存取同事、詳細技能、建議的提示、護欄和常見問答。
-* [同事聊天使用案例： Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有Campaign v8技能、其背後的工具和範例提示。
-* [開始使用同事聊天](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何存取和瀏覽同事聊天，以及每個體驗都可在何處使用。
+* [同事聊天使用案例： Campaign v8](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有Campaign v8技能、其背後的工具和範例提示。
+* [開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何存取和瀏覽同事聊天，以及每個體驗都可在何處使用。
