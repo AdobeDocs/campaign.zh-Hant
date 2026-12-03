@@ -26,10 +26,10 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '529'
-ht-degree: 13%
+source-wordcount: '565'
+ht-degree: 12%
 ---
 # 開始使用行銷活動分析報告 {#gs-cube}
 
@@ -40,6 +40,11 @@ Adobe Campaign隨附直覺式資料探索工具，可用來建立動態報表。
 您可以擴充資料庫的探索和分析能力，同時讓最終使用者更容易設定報告和表格：他們只需在建立其報告或表格時，選取現有的（全設定好的）多維度資料集，以處理計算、測量和統計數據。
 
 立方體是用來產生某些內建報告，包括[傳遞報告](delivery-reports.md) （傳遞追蹤、點選、開啟等）。
+
+>[!NOTE]
+>
+>根據您的資料拓撲（FDA或FFDA），可將立方結構儲存在Snowflake中，這可以提高分析查詢的效能。 單一Cube無法結合本機資料庫和Snowflake的資料。
+
 
 建立並設定多維度資料集後，便可以用於報告查詢方塊和網頁應用程式； 可以在樞紐分析表內使用及操作多維度資料集。
 

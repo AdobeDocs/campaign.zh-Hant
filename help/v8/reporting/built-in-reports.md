@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1189'
-ht-degree: 3%
+source-wordcount: '1322'
+ht-degree: 1%
 ---
 # Adobe Campaign內建報告 {#ootb-reports}
 
@@ -48,14 +48,14 @@ ht-degree: 3%
 
 首頁上提供主要報表的清單，可讓您快速存取傳遞資料。 您可以視需要變更此清單。 您也可以瞭解如何將自己的報告新增至「**[!UICONTROL Reports]**」索引標籤。
 
-如需這些自訂設定的詳細資訊，請參閱此[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=zh-Hant){target="_blank"}。
+如需這些自訂設定的詳細資訊，請參閱[設定報表存取權](configuring-access-to-the-report.md)。 正在編輯之報告上的其他可能動作已在報告[&#128279;](actions-on-reports.md)上的動作中詳細說明。
 
 
 ## 存取內建報吿 {#access-ootb-reports}
 
 若要存取Campaign內建報表：
 
-1. 選取Adobe Campaign介面的&#x200B;**[!UICONTROL Reports]**&#x200B;標籤。
+1. Select Adobe Campaign介面的&#x200B;**[!UICONTROL Reports]**&#x200B;標籤。
 
    ![報告索引標籤在Campaign首頁反白顯示，顯示內建報告的全域報告清單。](assets/reporting-access-from-home.png)
 
@@ -77,6 +77,13 @@ ht-degree: 3%
 
 ![反白顯示「報表」連結的清單儀表板，以存取清單報表。](assets/reporting-on-offer.png)
 
+
+## 資料新鮮度和電子郵件傳送率 {#data-freshness}
+
+傳遞報告是以傳遞記錄和計數器為基礎，而且不會同時重新整理：
+
+* 傳遞記錄會每小時從中間來源執行個體複製到行銷執行個體，而計數器每10分鐘更新一次。 因此，報表中顯示的資料可能會稍微延遲，端視其來源而定。
+* 當電子郵件回饋由[電子郵件回饋服務(EFS)](../send/send.md#email-feedback-service)處理時，電子郵件傳遞的&#x200B;**[!UICONTROL Success]**&#x200B;率會從0%開始，並可先隱藏。 它會隨著電子郵件服務提供者報告訊息狀態而增加。 硬跳出不會立即變更速率（記錄檔為&#x200B;**失敗**），暫時跳出也不會變更它，而且成功的重試會增加它（記錄檔為&#x200B;**已傳送**）。
 
 ## 傳遞報告 {#reports-on-deliveries}
 

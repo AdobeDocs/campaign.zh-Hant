@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1644'
+source-wordcount: '1631'
 ht-degree: 97%
 ---
 # 2021 發行說明{#2021-release}
@@ -137,7 +137,7 @@ _2021 年 9 月 7 日_
 
 **功能改進**
 
-* Flash 的生命週期結束後，已從所有相關的 Campaign 功能和元件中移除，並更換為 HTML5。 **量測**&#x200B;類型圖表已移除。 (NEO-30330) [閱讀全文](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-chart.html?lang=zh-Hant)
+* Flash 的生命週期結束後，已從所有相關的 Campaign 功能和元件中移除，並更換為 HTML5。 **量測**&#x200B;類型圖表已移除。 (NEO-30330) [閱讀全文](../reporting/creating-a-chart.md)
 * 在Windows上安裝使用者端主控台時，安裝程式現在會檢查是否有父代登入節點，如果缺少該節點，則會建立一個。 這可防止啟動主控台時發生潛在問題。 (NEO-34854)
 * 追蹤簽章功能已經過改良，以防止連結至第三方工具 (電子郵件用戶端、網際網路瀏覽器等) 以處理 特殊字元的錯誤。 URL 參數現在已編碼。
 

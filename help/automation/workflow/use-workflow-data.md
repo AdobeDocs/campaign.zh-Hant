@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '898'
-ht-degree: 7%
+source-wordcount: '884'
+ht-degree: 6%
 ---
 # 使用工作流程資料{#how-to-use-workflow-data}
 
@@ -62,7 +62,7 @@ ht-degree: 7%
 
   使用此功能表存取描述性分析精靈，讓您產生轉換資料的統計資料和報表。
 
-  在[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=zh-Hant){target="_blank"}中瞭解如何使用描述性分析精靈。
+  在[本節](../../v8/reporting/about-descriptive-analysis.md)中瞭解如何使用描述性分析精靈。
 
 在執行工作流程時清除目標資料。 只能存取最後一個工作表。 您可以設定工作流程，讓所有工作表保持可存取狀態：核取工作流程屬性中的&#x200B;**[!UICONTROL Keep the result of interim populations between two executions]**&#x200B;選項。
 

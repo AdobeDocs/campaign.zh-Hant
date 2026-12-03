@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '460'
-ht-degree: 8%
+source-wordcount: '434'
+ht-degree: 6%
 ---
 # 開始使用報告功能{#gs-ac-reports}
 
@@ -75,10 +75,10 @@ Adobe Campaign提供本頁面所列的一組報表工具。
 
   ![描述性分析精靈資料表組態，變數定義對話方塊是從[新增]開啟](assets/desc-analysis-report.png)
 
-  行銷活動描述性分析報告會顯示在[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=zh-Hant){target="_blank"}中。
+  行銷活動描述性分析報告顯示在[本節](about-descriptive-analysis.md)中。
 
 * **自訂報告**
 
   使用Adobe Campaign建立有關資料庫中資料的報告。 建立後，可在適當的前後關聯中加以存取。
 
-  建立報告的步驟詳見[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign.html?lang=zh-Hant){target="_blank"}。 「個人化報表」建立作業已保留給進階使用者。
+  建立報告的步驟詳見[建立自訂報告的關鍵步驟](custom-reports.md)。 「個人化報表」建立作業已保留給進階使用者。
