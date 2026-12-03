@@ -48,7 +48,7 @@ ht-degree: 1%
 
 首頁上提供主要報表的清單，可讓您快速存取傳遞資料。 您可以視需要變更此清單。 您也可以瞭解如何將自己的報告新增至「**[!UICONTROL Reports]**」索引標籤。
 
-如需這些自訂設定的詳細資訊，請參閱[設定報表存取權](configuring-access-to-the-report.md)。 正在編輯之報告上的其他可能動作已在報告](actions-on-reports.md)上的[動作中詳細說明。
+如需這些自訂設定的詳細資訊，請參閱[設定報表存取權](configuring-access-to-the-report.md)。 正在編輯之報告上的其他可能動作已在報告[&#128279;](actions-on-reports.md)上的動作中詳細說明。
 
 
 ## 存取內建報吿 {#access-ootb-reports}
