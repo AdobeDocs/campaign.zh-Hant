@@ -126,7 +126,7 @@ if(string(ctx@_historyId)!==""))
 
   若要快速尋找已編制索引的欄位，請檢視Adobe Campaign介面中的欄名稱：如果已為欄位編制索引，則排序箭頭會以紅色加底線。
 
-  如需索引的詳細資訊，請參閱[本區段](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}。
+  如需索引的詳細資訊，請參閱[本區段](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}。
 
 * 請確定報表可擴充：資料量可能會隨著時間大幅增加。
 

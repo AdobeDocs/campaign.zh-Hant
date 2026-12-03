@@ -102,9 +102,9 @@ document.nl_waitBeforeRender = true;
 
 若要套用對組態所做的變更，必須重新啟動&#x200B;**nlserver**&#x200B;服務。
 
-若要進一步瞭解&#x200B;**serverConf.xml**&#x200B;檔案，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}。
+若要進一步瞭解&#x200B;**serverConf.xml**&#x200B;檔案，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}。
 
-若要進一步瞭解&#x200B;**nlserver**&#x200B;服務，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}。
+若要進一步瞭解&#x200B;**nlserver**&#x200B;服務，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}。
 
 ## 列印報表 {#printing-a-report}
 

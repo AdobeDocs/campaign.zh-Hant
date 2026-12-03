@@ -69,7 +69,7 @@ ht-degree: 3%
 
 * **[!UICONTROL Anonymous access]**：此選項可啟用報表的無限制存取。 但是，無法進行任何操作。
 
-  「webapp」技術運運算元的許可權用於顯示報表元素。 在本節[&#128279;](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}瞭解更多。
+  「webapp」技術運運算元的許可權用於顯示報表元素。 在本節[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}瞭解更多。
 
 * **[!UICONTROL Access control]**：此選項可讓Adobe Campaign運運算元在登入後存取它。
 * **[!UICONTROL Specific account]**：此選項可讓您使用在&#x200B;**[!UICONTROL Operator]**&#x200B;欄位中選取之運運算元的許可權來執行報告。
@@ -86,7 +86,7 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->如需Campaign網頁本地化的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} （Campaign v8檔案）。
+>如需Campaign網頁本地化的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} （Campaign v8檔案）。
 
 ## 個人化HTML呈現 {#personalizing-html-rendering}
 
