@@ -84,10 +84,10 @@ Campaign Web使用者介面提供Adobe Campaign v8的同事。 Campaign使用者
 * **直接在Campaign網頁中：**&#x200B;按一下Campaign網頁頂端列中的&#x200B;**[!UICONTROL Ask Coworker]**&#x200B;圖示。 Co-worker會在介面右側的面板中開啟，因此您可以在不離開正在處理的頁面的情況下提出問題。
 * **在同事應用程式中：**&#x200B;從Adobe CX Enterprise的&#x200B;**[!UICONTROL Quick access]**&#x200B;區段或應用程式功能表開啟同事。 同事會開啟全頁體驗，其中包含您的交談記錄、成品和自訂。
 
-這兩個選項都可讓您存取相同的Campaign v8技能。 如需逐步指示、熒幕擷取畫面以及兩個選項的比較，請參閱[在Campaign網頁中使用人工智慧](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"}。
+這兩個選項都可讓您存取相同的Campaign v8技能。 如需逐步指示、熒幕擷取畫面以及兩個選項的比較，請參閱[在Campaign網頁中使用人工智慧](https://experienceleague.adobe.com/zh-hant/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"}。
 
 ## 了解更多 {#learn-more}
 
-* [在Campaign網頁上使用AI](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} — 如何存取同事、詳細技能、建議的提示、護欄和常見問答。
+* [在Campaign網頁上使用AI](https://experienceleague.adobe.com/zh-hant/docs/campaign-web/v8/start/ai-features){target="_blank"} — 如何存取同事、詳細技能、建議的提示、護欄和常見問答。
 * [同事聊天使用案例： Campaign v8](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — 所有Campaign v8技能、其背後的工具和範例提示。
 * [開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide){target="_blank"} — 如何存取和瀏覽同事聊天，以及每個體驗都可在何處使用。
