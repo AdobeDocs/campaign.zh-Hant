@@ -69,7 +69,7 @@ Select符合您要設定同步之CRM的外部帳戶，然後選取要同步的�
 
 ![使用使用者CRM聯結器匯入工作流程、Select資料夾、使用者更新並儲存上次使用者更新活動](assets/crm-wf-import.png)
 
-1. 選取&#x200B;**[!UICONTROL Import from the CRM]**&#x200B;作業。
+1. Select和&#x200B;**[!UICONTROL Import from the CRM]**&#x200B;作業。
 1. 在&#x200B;**[!UICONTROL Remote object]**&#x200B;下拉式清單中，選取要匯入的物件。 此物件在聯結器設定期間與Adobe Campaign中建立的其中一個表格相符。
 1. 在&#x200B;**[!UICONTROL Remote fields]**&#x200B;區段中，輸入要匯入的欄位。
 
@@ -93,7 +93,7 @@ Select符合您要設定同步之CRM的外部帳戶，然後選取要同步的�
    >
    >與資料篩選模式相關的限制在[篩選資料](#filtering-data)中有詳細說明。
 
-1. 選取&#x200B;**[!UICONTROL Use automatic index...]**&#x200B;選項，根據日期及上次修改時間，自動管理CRM與Adobe Campaign之間的增量物件同步。
+1. Select此&#x200B;**[!UICONTROL Use automatic index...]**&#x200B;選項可依據日期及上次修改時間，自動管理CRM與Adobe Campaign之間的增量物件同步。
 
    如需詳細資訊，請參閱[管理變數](#variable-management)。
 
@@ -169,7 +169,7 @@ Select符合您要設定同步之CRM的外部帳戶，然後選取要同步的�
 
 ![CRM匯出工作流程：排程器、查詢要匯出的銷售機會、匯出銷售機會MsCrm聯結器並更新銷售機會](assets/crm-export-diagram.png)
 
-1. 選取&#x200B;**[!UICONTROL Export to CRM]**&#x200B;作業。
+1. Select和&#x200B;**[!UICONTROL Export to CRM]**&#x200B;作業。
 1. 移至&#x200B;**[!UICONTROL Remote object]**&#x200B;下拉式清單，並選取要匯出的物件。 此物件在聯結器設定期間與Adobe Campaign中建立的其中一個表格相符。
 
    >[!CAUTION]
@@ -230,7 +230,7 @@ Select符合您要設定同步之CRM的外部帳戶，然後選取要同步的�
 
 您可以將在CRM中刪除的物件匯入Adobe Campaign。
 
-1. 選取&#x200B;**[!UICONTROL Import objects deleted in the CRM]**&#x200B;作業。
+1. Select和&#x200B;**[!UICONTROL Import objects deleted in the CRM]**&#x200B;作業。
 1. 移至&#x200B;**[!UICONTROL Remote object]**&#x200B;下拉式清單，並選取處理程式涉及的物件。 此物件在聯結器設定期間與Adobe Campaign中建立的其中一個表格相符。
 1. 指定要在&#x200B;**[!UICONTROL Start date]**&#x200B;和&#x200B;**[!UICONTROL End date]**&#x200B;欄位中考慮的刪除期間（包含日期）。
 

@@ -96,7 +96,7 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->作為「受管理的Cloud Services」使用者，跳出信箱的設定是由Adobe執行。
+>作為Managed Cloud Services使用者，Adobe會執行跳出信箱的設定。
 
 ## 退回郵件資格 {#bounce-mail-qualification}
 

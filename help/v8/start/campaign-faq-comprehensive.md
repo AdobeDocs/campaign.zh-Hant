@@ -52,7 +52,7 @@ Adobe Campaign v8是功能強大的跨頻道行銷自動化平台，可協助您
 
 **重要功能：**&#x200B;多頻道行銷活動管理、對象細分與目標定位、工作流程自動化、大規模個人化、即時和批次傳訊、報告與分析、與[!DNL Adobe CX Enterprise]整合。
 
-**讓v8獨樹一格的原因：**&#x200B;雲端原生架構（僅限Managed Cloud Services）、由Snowflake資料庫支援的企業級效能、自動升級、增強式安全性，以及與Adobe Experience Platform的雙向整合。
+**讓v8獨樹一格的原因：**&#x200B;雲端原生架構（僅限Managed Cloud Services）、由Snowflake資料庫提供支援的企業級效能、自動升級、增強安全性，以及與Adobe Experience Platform的雙向整合。
 
 **適用於：**&#x200B;管理跨多個管道和客戶接觸點之複雜、大量行銷活動的企業行銷團隊。
 
@@ -154,7 +154,7 @@ Campaign提供多種鎖定目標方法，讓您為訊息選取正確的對象：
 **5個關鍵步驟：**
 
 1. **建立傳遞** — 從電子郵件範本開始或從草稿建立
-2. **定義對象** — 使用查詢、清單或工作流程選取收件者
+2. **定義對象** — 使用查詢、清單或工作流程的Select收件者
 3. **設計內容** — 使用電子郵件設計工具來建立包含個人化欄位的訊息
 4. **傳送測試校樣** — 驗證跨裝置和電子郵件使用者端的轉譯與內容
 5. **分析並傳送** — 執行傳遞分析以檢查錯誤，然後傳送您的電子郵件
@@ -187,7 +187,7 @@ Campaign提供多種鎖定目標方法，讓您為訊息選取正確的對象：
 
 **重要整合：** Adobe Experience Platform （統一設定檔、即時資料）、Adobe Analytics （效能測量）、Adobe Target （個人化）、Adobe Experience Manager （內容管理）、Adobe Audience Manager （受眾區段）。
 
-**安裝程式：**&#x200B;需要Adobe IMS驗證，已針對Campaign v8受管理的Cloud Services自動設定。
+**安裝程式：**&#x200B;需要Adobe IMS驗證，已針對Campaign v8 Managed Cloud Services自動設定。
 
 **相關主題：**
 
@@ -231,7 +231,7 @@ Campaign v8僅&#x200B;**可用**&#x200B;作為Managed Cloud Service，並且無�
 
 ## 升級 {#upgrades}
 
-瞭解如何檢查您的Campaign版本、瞭解升級流程，並隨時瞭解新發行版本。 Campaign v8受管理的Cloud Services會自動處理升級，並將中斷情形降至最低。
+瞭解如何檢查您的Campaign版本、瞭解升級流程，並隨時瞭解新發行版本。 Campaign v8 Managed Cloud Services會自動處理升級，並將中斷情形降至最低。
 
 +++ 我的 Campaign 版本是什麼？
 
@@ -245,7 +245,7 @@ Adobe Campaign 會定期更新。 每年都會推出次要版本，其中包含�
 
 此定期更新的目的是為了讓您掌握最新、最佳的資訊，進而確保環境安全，以改善我們的產品使用體驗。 這就是我們認為您需要執行最新 Adobe Campaign 版本的重要原因。
 
-**注意：**&#x200B;作為Managed Cloud Services使用者，您的執行個體已由Adobe以新版本升級。
+**注意：**&#x200B;身為Managed Cloud Services使用者，您的執行個體已由Adobe以新版本升級。
 
 深入瞭解[行銷活動版本和升級](upgrades.md)。
 
@@ -260,7 +260,7 @@ Adobe Campaign 會定期更新。 每年都會推出次要版本，其中包含�
 * **Adobe優先產品更新** - [訂閱](https://www.adobe.com/tw/subscription/priority-product-update.html){target="_blank"}電子郵件通知
 * **Campaign社群** — 加入[討論](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community?profile.language=zh-Hant){target="_blank"}以取得早期更新
 
-Adobe身為Managed Cloud Services使用者，會處理升級並協調與您相關的計時。
+Adobe以Managed Cloud Services使用者的身分，處理升級並協調您的時間。
 
 **相關主題：**
 
@@ -279,7 +279,7 @@ Adobe身為Managed Cloud Services使用者，會處理升級並協調與您相�
 * **增強效能** — 資料庫和工作流程最佳化、更好的擴充性、更可靠的作業
 * **新功能** — 最新功能、改善的[!DNL CX Enterprise]整合、現代化使用者介面增強功能
 
-Adobe強烈建議執行最新版本。 身為受管理的Cloud Services客戶，升級是由Adobe以最低的中斷執行。
+Adobe強烈建議執行最新版本。 作為Managed Cloud Services客戶，升級是由Adobe以最低的中斷來執行。
 
 **相關主題：**
 
@@ -289,7 +289,7 @@ Adobe強烈建議執行最新版本。 身為受管理的Cloud Services客戶，
 
 +++ 升級的流程和時間表為何？
 
-作為受管理的Cloud Services客戶，Adobe會管理整個升級程式，並將對您作業的影響降到最低。
+Adobe身為Managed Cloud Services客戶，管理整個升級程式，並將對您的作業影響降到最低。
 
 **處理序：**
 
@@ -325,7 +325,7 @@ Adobe執行基礎架構升級。 您不需要在伺服器上執行任何技術�
 
 Campaign v8建置在現代雲端原生架構上，並大幅改善：
 
-* **僅限Managed Cloud Services** — 完全由Adobe代管（無內部部署/混合選項）
+* **僅限Managed Cloud Services** — 完全由Adobe代管（沒有內部部署/混合選項）
 * **卓越的效能** — 高達20,000,000作業/小時，搭配完整同盟資料存取(FFDA)架構
 * **全新Campaign Web UI** — 現代的直覺式介面與傳統主控台
 * **自動升級** — 一律使用最新版本，停機時間為零
@@ -967,7 +967,7 @@ Adobe Campaign 的工作流程包含跨應用程式伺服器的不同模組策�
 **安裝模式：**
 
 1. **排程器** — 定義頻率（例如「每個星期一上午9點」）
-2. **查詢** — 使用動態條件選取目標對象
+2. **查詢** — 具有動態條件的Select目標對象
 3. **擴充** （選擇性） — 新增個人化資料
 4. **傳遞** — 設定您的訊息（電子郵件、簡訊、推播）
 5. **結束** — 工作流程完成並等待下一次排程的執行
@@ -1199,7 +1199,7 @@ Campaign「控制面板」是網頁式管理介面，可協助Campaign管理員�
 
 * **僅限管理員使用者** — 控制面板僅限具有管理員許可權的使用者使用
 * **Adobe IMS驗證** — 使用您的Adobe ID透過[!DNL CX Enterprise]存取
-* **Campaign v8受管理的Cloud Services** — 僅適用於託管執行個體
+* **Campaign v8 Managed Cloud Services** — 僅適用於託管執行個體
 
 **其他資源：**
 
@@ -1336,7 +1336,7 @@ Campaign v8支援同盟資料存取(FDA)連線到主要企業資料庫系統（�
 
 1. 開啟Campaign使用者端主控台
 2. 前往&#x200B;**[!UICONTROL File]**&#x200B;功能表
-3. 選取&#x200B;**[!UICONTROL Clear the local cache...]**
+3. Select **[!UICONTROL Clear the local cache...]**
 4. 出現提示時確認動作
 5. 重新啟動使用者端主控台
 
@@ -1455,7 +1455,7 @@ Campaign會根據您的需求和技術專業提供多種報告選項：內建報
 * 傳遞統計資料和參與模式
 * 自訂欄位值和資料品品質度
 
-**如何建立：**&#x200B;選取任何清單或查詢結果→按一下滑鼠右鍵→ **[!UICONTROL Actions > Analyze]** →選擇分析型別（質化或量化）→設定顯示選項→產生報告。
+**如何建立：** Select任何清單或查詢結果→用滑鼠右鍵按一下→ **[!UICONTROL Actions > Analyze]** →選擇分析型別（質化或量化）→設定顯示選項→產生報告。
 
 **共用：**&#x200B;將報告匯出至Excel/PDF或儲存至&#x200B;**[!UICONTROL Reports]**&#x200B;資料夾，以便擁有適當許可權存取團隊。
 
@@ -1552,7 +1552,7 @@ Campaign會根據您的需求和技術專業提供多種報告選項：內建報
 **如何匯出：**
 
 * **使用者端主控台：**&#x200B;開啟報告→按一下&#x200B;**[!UICONTROL Export]**&#x200B;按鈕→選擇格式→儲存檔案
-* **網頁UI：**&#x200B;開啟儀表板→按一下匯出圖示→選取格式→下載
+* **Web UI：**&#x200B;開啟儀表板→按一下Select格式→匯出圖示→下載
 * **自動匯出：**&#x200B;使用工作流程搭配匯出活動排程定期匯出
 
 **最佳實務：**
@@ -1693,7 +1693,7 @@ Campaign API可讓您以程式設計方式控制工作流程：開始、暫停/�
 
 **必要時：**&#x200B;新增欄位、建立/擴充表格、修改欄位屬性、新增/移除連結、建立索引。
 
-**重要：**&#x200B;請先備份、在開發環境中測試、規劃停機時間以進行大型變更、與Adobe支援（受管理的Cloud Services）協調，請注意，某些變更可能會導致資料遺失。
+**重要：**&#x200B;請先備份、在開發環境中測試、規劃停機時間以進行重大變更、與Adobe支援(Managed Cloud Services)協調，請注意，某些變更可能會導致資料遺失。
 
 
 **相關主題：**
