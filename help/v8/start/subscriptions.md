@@ -42,7 +42,7 @@ ht-degree: 7%
 
   ![收件者設定檔的「訂閱」索引標籤透過Select從新增](assets/subscribe-to-a-service.png)開啟服務對話方塊
 
-  在 [Campaign Classic v7 文件](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html#deliveries-tab){target="_blank"} 中深入瞭解
+  在 [Campaign Classic v7 文件](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=zh-Hant#deliveries-tab){target="_blank"} 中深入瞭解
 
 * 自動為一組收件者訂閱服務。 收件者清單可能來自篩選操作、群組、資料夾、匯入或直接手動選擇。 若要訂閱這些收件者，請選取設定檔，然後按一下滑鼠右鍵。 選取 **[!UICONTROL Actions > Subscribe selection to a service...]**。
 
@@ -52,7 +52,7 @@ ht-degree: 7%
 
   ![服務訂閱精靈、服務選擇步驟，以及傳送確認訊息選項](assets/subscribe-confirm.png)
 
-  在 [Campaign Classic v7 文件](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html#deliveries-tab){target="_blank"} 中深入瞭解
+  在 [Campaign Classic v7 文件](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=zh-Hant#deliveries-tab){target="_blank"} 中深入瞭解
 
 
 * 匯入收件者並自動訂閱資訊服務。 若要這麼做，請選取匯入精靈最後一步中涉及的服務。
@@ -74,7 +74,7 @@ ht-degree: 7%
 
   ![具有讀取清單、查詢及檔案收集器的工作流程，饋送重複資料刪除及訂閱服務](assets/wf-subscription.png)
 
-  在[本頁](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/subscription-services.html){target="_blank"}中瞭解更多。
+  在[本頁](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/subscription-services.html?lang=zh-Hant){target="_blank"}中瞭解更多。
 
 若要取消訂閱（選擇退出）服務的設定檔，可用選項包括：
 
