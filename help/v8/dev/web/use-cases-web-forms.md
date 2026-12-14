@@ -25,9 +25,9 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1451'
+source-wordcount: '1435'
 ht-degree: 1%
 ---
 # 使用實例：網路表單{#use-cases-web-forms}
@@ -45,7 +45,7 @@ ht-degree: 1%
 
 ### 步驟1 — 建立資訊服務 {#step-1---creating-information-services}
 
-1. 建立要提供給收件者的電子報訂閱服務。 如需如何建立Newsletter的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/about-services-and-subscriptions){target="_blank"}。
+1. 建立要提供給收件者的電子報訂閱服務。 如需如何建立Newsletter的詳細資訊，請參閱[本節](../../delivery/managing-subscriptions.md)。
 
    ![每週新聞稿服務的服務對話方塊，包含標籤、內部名稱、輸入電子郵件和模式新聞稿欄位。](assets/s_ncs_admin_survey_double-opt-in_sample_1.png)
 

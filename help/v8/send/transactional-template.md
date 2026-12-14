@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '1491'
+source-wordcount: '1489'
 ht-degree: 0%
 ---
 # 建立並發佈您的異動訊息範本{#template-transactional-messages}
@@ -57,7 +57,7 @@ ht-degree: 0%
    ![包含Android、直接郵件、電子郵件、iOS和行動異動訊息範本的傳遞範本清單](assets/messagecenter_create_model_002.png)
 
 1. 必要時變更其標籤。
-1. 選取符合您要傳送之訊息的事件型別。 必須預先建立預定由Adobe Campaign處理的事件型別。 [了解更多](../send/transactional.md#create-event-types)
+1. Select是符合您要傳送之訊息的事件型別。 必須預先建立預定由Adobe Campaign處理的事件型別。 [了解更多](../send/transactional.md#create-event-types)
 
    ![新交易式訊息傳遞視窗中的事件型別下拉式清單，列出購買和命令事件型別](assets/messagecenter_create_model_003.png)
 
@@ -113,7 +113,7 @@ ht-degree: 0%
 
    ![種子地址對話方塊，標籤、電子郵件和外部識別碼欄位已填入](assets/messagecenter_create_seed_2.png)
 
-1. 插入測試資料。 [在Campaign Classic v7檔案中進一步瞭解個人化資料](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/transactional-messaging/message-templates/testing-message-templates#personalization-datal){target="_blank"}
+1. 插入測試資料。 [在Campaign Classic v7檔案中進一步瞭解個人化資料](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![種子位址對話方塊，其內容區段中的測試資料是以XML格式寫入的事件內容](assets/messagecenter_create_custo_3.png)
 
@@ -152,7 +152,7 @@ This information enables you to personalize message content using personalizatio
 
    ![開啟測試個人化功能表並選取種子地址的[預覽]索引標籤](assets/messagecenter_preview_1.png)
 
-1. 選取先前建立的種子地址，以顯示個人化訊息。
+1. Select先前建立的種子地址，以顯示個人化訊息。
 
    ![種子地址選擇對話方塊和顯示個人化訊息內容的預覽](assets/messagecenter_create_seed_7.png)
 
@@ -214,7 +214,7 @@ Publication lets you automatically create two message templates on the execution
 >無論何時對範本進行任何變更，請務必再次發佈該範本，使這些變更在交易式訊息傳遞期間生效。
 
 1. 前往樹狀結構的&#x200B;**[!UICONTROL Message Center > Transactional message templates]**&#x200B;資料夾。
-1. 選取您要發佈的範本<!--on your execution instances-->。
+1. Select您要發佈的範本<!--on your execution instances-->。
 1. 按一下 **[!UICONTROL Publish]**。
 
    ![按一下[發佈]後，使用[程式]完成發佈範本對話方塊及發佈日誌](assets/messagecenter_publish_template.png)
@@ -246,7 +246,7 @@ Publication lets you automatically create two message templates on the execution
 若要取消發佈異動訊息範本，請遵循下列步驟。
 
 1. 瀏覽至&#x200B;**[!UICONTROL Message Center > Transactional message templates]**&#x200B;資料夾。
-1. 選取要取消發佈的範本。
+1. Select要取消發佈的範本。
 1. 按一下 **[!UICONTROL Unpublish]**。
 1. 按一下 **[!UICONTROL Start]**。
 

@@ -25,16 +25,16 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '554'
+source-wordcount: '518'
 ht-degree: 7%
 ---
 # 管理訂閱和取消訂閱 {#optin-optout}
 
 使用Adobe Campaign建立及監控您的資訊服務（例如電子報），並管理這些服務的訂閱/取消訂閱。 數個服務可並行定義，例如：特定產品類別、網站主題或區域的專業電子報、各種警報訊息型別的訂閱和即時通知。
 
-在[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=zh-Hant){target="_blank"}中瞭解如何建立資訊服務、傳送電子報及管理選擇加入和選擇退出
+瞭解如何在[本節](../delivery/managing-subscriptions.md)中建立資訊服務、傳送電子報及管理選擇加入和選擇退出
 
 若要訂閱（選擇加入）服務的設定檔，可用選項包括：
 
@@ -89,7 +89,7 @@ ht-degree: 7%
 * 指定資訊服務的期間限制：當有效期間過期時，收件者會自動取消訂閱。 此期間在服務屬性的[編輯]索引標籤中指定。 以天為單位表示。
 * 設定母體的取消訂閱工作流程。
 
-在 [Campaign Classic v7 文件](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=zh-Hant#unsubscribing-a-recipient-from-a-service){target="_blank"}中進一步瞭解。
+若要了解更多資訊，請參閱[此區段](../delivery/managing-subscriptions.md#unsubscribing-a-recipient-from-a-service)。
 
 
 >[!CAUTION]
@@ -99,5 +99,5 @@ ht-degree: 7%
 <!--
 You can also enable your delivery recipients to forward messages to a friend. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages.
 
-For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html?lang=zh-Hant#viral-marketing--forward-to-a-friend){target="_blank"}
+For more on this capability, refer to [this section](../delivery/viral-and-social-marketing.md#viral-marketing--forward-to-a-friend)
 -->
