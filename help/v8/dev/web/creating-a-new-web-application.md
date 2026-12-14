@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '418'
+source-wordcount: '414'
 ht-degree: 9%
 ---
 # 建立新的網站應用程式{#creating-a-new-web-application}
@@ -41,13 +41,13 @@ ht-degree: 9%
 
 Web應用程式型別是在建立期間選取的。
 
-前往&#x200B;**行銷活動**&#x200B;標籤，然後選取&#x200B;**[!UICONTROL Web Applications]**&#x200B;功能表。 按一下 **[!UICONTROL Create]** 按鈕。 選取您要使用的Web應用程式範本：
+前往&#x200B;**行銷活動**&#x200B;標籤，然後選取&#x200B;**[!UICONTROL Web Applications]**&#x200B;功能表。 按一下 **[!UICONTROL Create]** 按鈕。 Select您要使用的Web應用程式範本：
 
 ![具有[建立]按鈕的Web應用程式清單，以及包含[新登入頁面]和[新網頁表單]的範本清單](assets/webapp_create_from_campaign.png)
 
 >[!NOTE]
 >
->一律保護可能包含個人資訊的頁面。 請參閱[安全性與隱私權檢查清單](https://helpx.adobe.com/tw/campaign/kb/acc-security.html#privacy)。
+>一律保護可能包含個人資訊的頁面。 請參閱[安全性與隱私權檢查清單](https://helpx.adobe.com/campaign/kb/acc-security.html#privacy)。
 
 此範本決定了Web應用程式的型別。 您可以建立：
 
@@ -65,7 +65,7 @@ Web應用程式型別是在建立期間選取的。
 
 1. 調查
 
-   Adobe Campaign可讓您透過&#x200B;**問卷管理員**&#x200B;選項，設計和管理線上問卷並處理其結果：動態欄位建立、分數管理、匯出答案和專用報告。 如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/content/surveys/about-surveys){target="_blank"} （Campaign v8檔案）。
+   Adobe Campaign可讓您透過&#x200B;**問卷管理員**&#x200B;選項，設計和管理線上問卷並處理其結果：動態欄位建立、分數管理、匯出答案和專用報告。 如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/surveys/about-surveys){target="_blank"} （Campaign v8檔案）。
 
    >[!CAUTION]
    >
@@ -73,7 +73,7 @@ Web應用程式型別是在建立期間選取的。
 
 1. Facebook應用程式
 
-   有了&#x200B;**社交行銷**&#x200B;選項，Adobe Campaign可讓您在Facebook應用程式中發佈個人化內容。 如需詳細資訊，請參閱[本章節](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/integrating-with-social-media/about-social-marketing){target="_blank"}。
+   有了&#x200B;**社交行銷**&#x200B;選項，Adobe Campaign可讓您在Facebook應用程式中發佈個人化內容。 如需詳細資訊，請參閱[本章節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/about-social-marketing){target="_blank"}。
 
    >[!CAUTION]
    >

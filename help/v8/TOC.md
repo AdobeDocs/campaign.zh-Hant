@@ -5,10 +5,10 @@ user-guide-description: Adobe Campaign v8 產品文件 (用戶端主控台)。
 title: Adobe Campaign v8 文件
 description: Campaign v8 文件
 breadcrumb-title: Campaign v8 文件
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1280'
-ht-degree: 84%
+source-wordcount: '1386'
+ht-degree: 85%
 ---
 
 # Adobe Campaign v8 (主控台) 文件 {#campaign-v8}
@@ -93,6 +93,23 @@ ht-degree: 84%
     + [個人化優惠券](send/personalized-coupons.md)
     + [產生個人化 PDF 文件](send/generating-personalized-pdf-documents.md)
     + [自訂表情符號清單](send/customizing-emoticon-list.md)
+    + {hide-from-toc}[前置處理指示](delivery/pre-processing-instructions.md)
+  + 使用種子地址 {#using-seed-addresses}
+    + [使用實例：依條件選取種子地址](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [使用實例：設定欄位替代](delivery/use-case-configuring-the-field-substitution.md)
+  + A/B 測試 {#a-b-testing}
+    + [開始使用 A/B 測試](delivery/get-started-a-b-testing.md)
+    + [設定 A/B 測試](delivery/configuring-a-b-testing.md)
+    + 使用案例 {#use-case}
+      + [關於此使用實例](delivery/a-b-testing-use-case.md)
+      + [建立目標定位工作流程](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [設定群體樣本](delivery/a-b-testing-uc-population-samples.md)
+      + [建立傳遞範本](delivery/a-b-testing-uc-delivery-templates.md)
+      + [設定傳遞](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [建立指令碼](delivery/a-b-testing-uc-script.md)
+      + [定義最終傳遞](delivery/a-b-testing-uc-final-delivery.md)
+      + [開始工作流程](delivery/a-b-testing-uc-start-workflow.md)
+      + [分析結果](delivery/a-b-testing-uc-analyzing.md)
   + 驗證和傳送您的傳遞 {#validate}
     + [預覽和校樣](send/preview-and-proof.md)
     + [傳遞分析](send/delivery-analysis.md)
@@ -116,6 +133,20 @@ ht-degree: 84%
       + [收集和處理事件](send/event-processing.md)
       + [了解事件說明](send/event-description.md)
       + [傳送和監視訊息](send/delivery-execution.md)
+  + 服務與訂閱 {#subscriptions-and-referrals}
+    + [管理訂閱](delivery/managing-subscriptions.md)
+    + [病毒式行銷及社交行銷](delivery/viral-and-social-marketing.md)
+  + 內容管理模組 {#content-management}
+    + [關於內容管理](delivery/about-content-management.md)
+    + [內容管理員資源與原則](delivery/content-manager-resources-and-principles.md)
+    + [使用實例：建立內容管理](delivery/use-case-creating-content-management.md)
+    + [資料結構描述](delivery/data-schemas.md)
+    + [輸入表單](delivery/input-forms.md)
+    + [格式](delivery/formatting.md)
+    + [發佈範本](delivery/publication-templates.md)
+    + [使用內容範本](delivery/using-a-content-template.md)
+    + [豐富內容](delivery/enriching-content.md)
+    + [透過工作流程自動化](delivery/automating-via-workflows.md)
 + 設定檔與對象 {#audience}
   + [開始使用輪廓和客群](audiences/gs-audiences.md)
   + [配合客群](start/audiences.md)
@@ -357,7 +388,7 @@ ht-degree: 84%
     + [編輯表單](configuration/editing-forms.md)
   + [使用資料套件](dev/packages.md)
   + [Campaign API](dev/api.md)
-  + {hide-from-toc}[使用queryDef查詢資料庫](dev/query-api.md)
+  + {hide-from-toc}[使用queryDef](dev/query-api.md)查詢資料庫
   + REST API {#apis}
     + [開始使用REST API](dev/api/get-started-apis.md)
     + [建議與限制](dev/api/limitations.md)
@@ -385,7 +416,7 @@ ht-degree: 84%
       + [控管工作流程](dev/api/controlling-a-workflow.md)
       + [觸發訊號活動](dev/api/triggering-a-signal-activity.md)
 + API檔案 {#api-documentation}
-  + [Campaign API檔案>](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-api/home)
+  + [Campaign API檔案>](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + 額外資源 {#resources}
   + [Campaign技術說明>](https://experienceleague.adobe.com/zh-hant/docs/campaign/technotes-ac/technotes-home)
   + [Campaign網頁使用者介面檔案>](https://experienceleague.adobe.com/tw/docs/campaign-web/v8/campaign-web-home)

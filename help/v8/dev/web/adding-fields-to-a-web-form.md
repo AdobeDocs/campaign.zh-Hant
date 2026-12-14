@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '3152'
+source-wordcount: '3138'
 ht-degree: 0%
 ---
 # 新增欄位至網路表單{#adding-fields-to-a-web-form}
@@ -68,7 +68,7 @@ ht-degree: 0%
 
 ![欄位建立精靈提供回答問題、編輯收件者、新增變數及匯入現有問題](assets/s_ncs_admin_survey_add_field_menu.png)
 
-選取您要建立的欄位型別：您可以選擇在資料庫中新增欄位、變數，或匯入以其他表單建立並在容器中收集的欄位群組。
+Select您要建立的欄位型別：您可以選擇在資料庫中新增欄位、變數，或匯入以其他表單建立並在容器中收集的一組欄位。
 
 按一下&#x200B;**[!UICONTROL Next]**&#x200B;並選取儲存欄位或變數，或您要匯入的容器。
 
@@ -151,7 +151,7 @@ ht-degree: 0%
 
 ![頁面編輯器工具列功能表選取控制項包含下拉式方塊、核取方塊、選項按鈕、多重選擇、日期、格線](assets/s_ncs_admin_survey_create_dropdown.png)
 
-選取答案儲存模式，並確認您的選擇。
+Select回應儲存模式，並確認您的選擇。
 
 在&#x200B;**[!UICONTROL General]**&#x200B;標籤的下方區段中定義清單的標籤和值。 如果資訊儲存在資料庫的現有欄位中，而且它是列舉欄位，您可以按一下&#x200B;**[!UICONTROL Initialize the list of values from the database]**&#x200B;自動填入值，如下所示：
 
@@ -181,7 +181,7 @@ ht-degree: 0%
 
 若要將核取方塊新增至表單，請按一下頁面編輯器工具列中的&#x200B;**[!UICONTROL Selection controls > Checkbox...]**&#x200B;圖示。
 
-選取答案儲存模式，並確認您的選擇。
+Select回應儲存模式，並確認您的選擇。
 
 在&#x200B;**[!UICONTROL General]**&#x200B;索引標籤的&#x200B;**[!UICONTROL Label]**&#x200B;欄位中輸入方塊的標籤。
 
@@ -332,7 +332,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->資訊服務在[此頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions){target="_blank"}中有詳細的說明。
+>資訊服務在[此頁面](../../delivery/managing-subscriptions.md)中有詳細的說明。
 
 使用者藉由核取相關選項來訂閱服務。
 
