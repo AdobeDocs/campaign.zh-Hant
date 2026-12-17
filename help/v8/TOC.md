@@ -5,9 +5,9 @@ user-guide-description: Adobe Campaign v8 產品文件 (用戶端主控台)。
 title: Adobe Campaign v8 文件
 description: Campaign v8 文件
 breadcrumb-title: Campaign v8 文件
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '1386'
+source-wordcount: '1384'
 ht-degree: 85%
 ---
 
@@ -32,7 +32,7 @@ ht-degree: 85%
 + 開始使用 {#new}
   + [開始使用 Adobe Campaign](start/get-started.md)
   + [主要功能](start/whats-new.md)
-  + [使用AI](start/ai-features.md)
+  + [Coworker](start/coworker.md)
   + [探索使用者介面](start/campaign-ui.md)
   + [連線至 Campaign](start/connect.md)
   + [元件與流程](start/ac-components.md)

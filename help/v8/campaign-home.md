@@ -25,16 +25,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 43%
+source-wordcount: '576'
+ht-degree: 38%
 ---
 # Adobe Campaign v8 (主控台) 文件 {#campaign-documentation}
 
 ## 新增功能
 
 快速一覽 Adobe Campaign v8 (用戶端主控台)產品和文件的最新增強功能！ 如需功能、改進項目與修正的完整清單，請參閱詳細的[發行說明](start/release-notes.md)。 請造訪[文件更新](start/documentation-updates.md)頁面，隨時掌握文件中的最新變更。
+
+若要深入瞭解Campaign Classic v7內部部署和混合部署，請參閱[Campaign Classic v7檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/campaign-classic-home){target="_blank"}。
 
 >[!BEGINTABS]
 
@@ -43,6 +45,13 @@ ht-degree: 43%
 最新版本 Adobe Campaign 現已上線。 如需詳細資訊，請參閱發行說明。
 
 [![影像](assets/do-not-localize/learn-more-button.svg)](start/release-notes.md)
+
+
+>[!TAB Campaign v8中的 同事]
+
+您現在可以搭配Campaign v8使用&#x200B;**Adobe同事**。 使用日常語言要求尋找行銷活動、工作流程和傳送，建置和監視工作流程、建立和更新傳送，以及探索您的資料模型，並在變更前獲得您的核准。
+
+[![影像](assets/do-not-localize/learn-more-button.svg)](start/coworker.md)
 
 
 >[!TAB Campaign Web 新使用者介面]
