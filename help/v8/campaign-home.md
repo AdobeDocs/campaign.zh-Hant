@@ -36,7 +36,7 @@ ht-degree: 38%
 
 快速一覽 Adobe Campaign v8 (用戶端主控台)產品和文件的最新增強功能！ 如需功能、改進項目與修正的完整清單，請參閱詳細的[發行說明](start/release-notes.md)。 請造訪[文件更新](start/documentation-updates.md)頁面，隨時掌握文件中的最新變更。
 
-若要深入瞭解Campaign Classic v7內部部署和混合部署，請參閱[Campaign Classic v7檔案](https://experienceleague.adobe.com/en/docs/campaign-classic/using/campaign-classic-home){target="_blank"}。
+若要深入瞭解Campaign Classic v7內部部署和混合部署，請參閱[Campaign Classic v7檔案](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/campaign-classic-home){target="_blank"}。
 
 >[!BEGINTABS]
 
