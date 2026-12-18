@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1729'
+source-wordcount: '1768'
 ht-degree: 1%
 ---
 # 擴充{#enrichment}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何新增資料、建立連結、設定資料調解，以及插入優惠方案主張與擴充活動，讓您可以將資訊新增至設定檔清單，並將其連結至現有表格。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Enrichment]**&#x200B;活動可讓您新增資訊至設定檔清單，以及連結至現有表格（建立新聯結）。 您也可以定義資料庫中設定檔的調解條件。
 

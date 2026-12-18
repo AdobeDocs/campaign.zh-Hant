@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '831'
+source-wordcount: '870'
 ht-degree: 1%
 ---
 # 傳出頻道上的產品建議{#offers-on-an-outbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何將優惠方案主張插入電子郵件傳遞、以選取的收件者接收優惠方案主張時預覽，以及執行優惠方案模擬，以便您檢視每個優惠方案主張的詳細劃分。
+
+>[!ENDSHADEBOX]
 
 ## 電子郵件選件傳遞 {#email-offer-delivery}
 

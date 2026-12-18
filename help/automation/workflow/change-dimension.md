@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '589'
+source-wordcount: '627'
 ht-degree: 0%
 ---
 # 變更維度{#change-dimension}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選取新的目標維度、設定如何處理重複專案，以及在「結果」索引標籤中新增資料，以便在建立對象時可以移動目標的座標軸。
+
+>[!ENDSHADEBOX]
 
 在建立對象時，請使用&#x200B;**[!UICONTROL Change dimension]**&#x200B;活動來變更目標維度。 此活動會根據資料範本和輸入維度移動軸。 例如，從「合約」維度切換至「客戶」維度。
 
