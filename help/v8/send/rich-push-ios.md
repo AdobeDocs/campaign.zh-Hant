@@ -25,16 +25,22 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1338'
+source-wordcount: '1373'
 ht-degree: 4%
 ---
 # 設計 iOS 豐富的推播傳遞 {#rich-push}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用「預設」、「基本」、「輪播」和「計時器」範本定義iOS豐富推送內容，以及設定聲音、徽章和進階選項，以便您進一步自訂推送通知。
+
+>[!ENDSHADEBOX]
+
 >[!IMPORTANT]
 >
->在設計豐富推送通知之前，您必須先設定V2聯結器。 如需詳細程式，請參閱[此頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application)。
+>在設計豐富推送通知之前，您必須先設定V2聯結器。 如需詳細程式，請參閱[此頁面](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/sending-push-notifications/configure-the-mobile-app/configuring-the-mobile-application)。
 
 ## 定義iOS通知的內容 {#push-message}
 

@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '170'
-ht-degree: 3%
+source-wordcount: '213'
+ht-degree: 2%
 ---
 # 產品建議引擎{#offer-engine}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用要保留的優惠方案空間、聯絡日期和優惠方案數目，定義對優惠方案引擎的呼叫，以便您可以使用引擎在傳遞前計算的優惠方案，擴充傳入母體資料。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Offer engine]**&#x200B;活動可讓您在傳遞前定義對優惠方案引擎的呼叫。
 

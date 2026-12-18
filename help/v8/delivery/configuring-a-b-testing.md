@@ -31,20 +31,26 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '266'
-ht-degree: 3%
+source-wordcount: '302'
+ht-degree: 2%
 ---
 # 設定 A/B 測試 {#configuring-a-b-testing}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用「查詢」和「分割」活動、「產生補充」選項及傳遞版本來建立工作流程，以便您可以在傳遞記錄中追蹤子集的行為。
+
+>[!ENDSHADEBOX]
+
 本節詳細說明如何建立工作流程以執行A/B測試。
 
-1. 建立新的工作流程，然後設定查詢活動以定位所需的母體。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html?lang=zh-Hant){target="_blank"}。
+1. 建立新的工作流程，然後設定查詢活動以定位所需的母體。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html){target="_blank"}。
 
-1. 新增分割活動，將目標母體分割成多個子集。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html?lang=zh-Hant){target="_blank"}。
+1. 新增分割活動，將目標母體分割成多個子集。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html){target="_blank"}。
 
-1. 開啟活動，然後視需要設定每個子集。 如需如何設定&#x200B;**[!UICONTROL Split]**&#x200B;活動的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/automation/workflows/wf-activities/targeting-activities/split){target="_blank"} （Campaign v8檔案）。
+1. 開啟活動，然後視需要設定每個子集。 如需如何設定&#x200B;**[!UICONTROL Split]**&#x200B;活動的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/wf-activities/targeting-activities/split){target="_blank"} （Campaign v8檔案）。
 
    在此範例中，我們要測試電子報的2個新主題，每個主題會向目標人口的10%進行簡報。
 

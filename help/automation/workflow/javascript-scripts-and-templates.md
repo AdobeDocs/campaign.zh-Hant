@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1377'
+source-wordcount: '1415'
 ht-degree: 2%
 ---
 # JavaScript 指令碼和範本{#javascript-scripts-and-templates}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何在工作流程JavaScript中使用全域物件、執行個體、工作和事件變數以及初始化指令碼，以便您可以計算值並在流程中的不同工作之間交換資料。
+
+>[!ENDSHADEBOX]
 
 指令碼可讓您計算值、在程式中的不同工作之間交換資料，以及使用SOAP呼叫執行特定作業。
 

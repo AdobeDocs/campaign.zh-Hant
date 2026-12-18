@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '820'
+source-wordcount: '862'
 ht-degree: 0%
 ---
 # 使用實例：建立轉介表單{#use-case-creating-a-refer-a-friend-form}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立包含反向連結區塊的網頁表單、在指令碼中將反向連結連結連結到被推薦者，以及將訊息傳遞給被推薦者，以便您可以讓收件者透過電子郵件地址來參考朋友。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -99,7 +105,7 @@ ht-degree: 0%
 
    此範本具有以下特性：
 
-   * 選取訪客表格作為目標對應。
+   * 將訪客表格Select為目標對應。
 
      已選取訪客(nms:visitor)作為傳遞的目標對應時，使用![Select目標對話方塊](assets/s_ncs_admin_survey_viral_sample_7b.png)
 
@@ -115,7 +121,7 @@ ht-degree: 0%
 
    >[!NOTE]
    >
-   >如需傳遞範本的詳細資訊，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html?lang=zh-Hant){target="_blank"}。
+   >如需傳遞範本的詳細資訊，請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/create-templates.html){target="_blank"}。
 
 1. 建立用於傳遞訂閱訊息的第二個指令碼。
 

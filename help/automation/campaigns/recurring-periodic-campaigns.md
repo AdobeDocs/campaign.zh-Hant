@@ -22,12 +22,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '888'
+source-wordcount: '924'
 ht-degree: 0%
 ---
 # 循環和定期行銷活動 {#recurring-and-periodic-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立週期性行銷活動的範本、建立週期性行銷活動，以及建立週期性行銷活動，以便您可以根據排程自動建立工作流程和行銷活動執行個體。
+
+>[!ENDSHADEBOX]
 
 **週期性行銷活動**&#x200B;是基於特定範本的行銷活動，其工作流程已設定為根據關聯的排程執行。 目標定位會在每次執行時重複，並追蹤各種流程和目標母體。  設定之後，循環行銷活動會自動建立新工作流程（透過複製工作流程範本）並執行它。 例如，如果您需要傳送每月提醒至對象區段，請設定循環行銷活動，以便在每年年初建立12個工作流程，每個月一個。 [了解更多](#create-a-recurring-campaign)
 
@@ -42,10 +48,10 @@ ht-degree: 0%
 若要建立週期性行銷活動的範本，請遵循下列步驟：
 
 1. 開啟Campaign檔案總管並瀏覽至&#x200B;**[!UICONTROL Resources > Templates > Campaign templates]**。
-1. 複製內建&#x200B;**[!UICONTROL Recurring campaign]**&#x200B;範本。
+1. 複製內建&#x200B;**[!UICONTROL Recurring campaign]**範本。
    ![行銷活動範本清單，在循環行銷活動範本的內容功能表中選取了[重複]命令。](assets/recurring-campaign-duplicate.png)
 1. 輸入範本名稱和行銷活動的持續時間。
-1. 針對此型別的行銷活動，已新增&#x200B;**[!UICONTROL Schedule]**&#x200B;索引標籤以建立範本執行排程。 使用此索引標籤可根據此範本定義行銷活動的執行日期。
+1. 針對此型別的行銷活動，已新增&#x200B;**[!UICONTROL Schedule]**索引標籤以建立範本執行排程。 使用此索引標籤可根據此範本定義行銷活動的執行日期。
    ![行銷活動範本的[排程]索引標籤，其中包含[執行]排程清單以及設定開始日期的行事曆選擇器。](assets/recurring-campaign-schedule.png)
 
    執行排程的設定模式與工作流程的&#x200B;**[!UICONTROL Scheduler]**&#x200B;物件一致。 [了解更多資訊](../workflow/scheduler.md)。

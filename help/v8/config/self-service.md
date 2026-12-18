@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '517'
-ht-degree: 83%
+source-wordcount: '550'
+ht-degree: 78%
 ---
 # Campaign 控制面板 {#ac-control-panel}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取Campaign控制面板，並使用它來管理SFTP、監視子網域和憑證，以及管理執行個體設定，這樣您就可以在不連絡Adobe的情況下變更設定。
+
+>[!ENDSHADEBOX]
 
 您可以透過「Campaign 控制面板」，以 Adobe Campaign 產品管理員的身分，管理每個執行個體的設定並追蹤每個執行個體的使用量，協助您提高工作效率。 其直覺式介面可讓您輕鬆監視主要資產的使用情況，並執行管理工作，例如 IP 位址允許清單新增、SFTP 儲存空間監控、金鑰管理等等。
 
@@ -81,7 +87,7 @@ ht-degree: 83%
 
 控制面板提供數種功能，協助您監視執行個體並確保最佳效能。 [按一下這裡](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/about-performance-monitoring.html?lang=zh-Hant){target="_blank"}
 
-針對Campaign v8受管理的Cloud Services，Adobe也會代表您監控基礎架構、平台和軟體流程。 深入瞭解[Adobe管理的監視](../start/monitor.md#adobe-cloud-monitoring)。
+對於Campaign v8 Managed Cloud Services，Adobe也會代表您監控基礎架構、平台和軟體流程。 深入瞭解[Adobe管理的監視](../start/monitor.md#adobe-cloud-monitoring)。
 
 
 ## 執行個體設定

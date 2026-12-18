@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '790'
+source-wordcount: '831'
 ht-degree: 2%
 ---
 # 使用自訂日期欄位擴充電子郵件{#email-enrichment-with-custom-date-fields}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用分割活動鎖定收件者、使用擴充活動新增自訂日期欄位，以及設計電子郵件傳遞，以便在電子郵件中作為特殊優惠的有效日期。
+
+>[!ENDSHADEBOX]
 
 在此範例中，我們想傳送包含自訂資料欄位的電子郵件給將於本月慶祝生日的收件者。 電子郵件將包含優惠券，有效期限為生日前一週，生日後一週。
 

@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '271'
-ht-degree: 2%
+source-wordcount: '301'
+ht-degree: 1%
 ---
 # 模擬範圍{#simulation-scope}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何在[範圍]索引標籤中設定強制設定，並在[計算]索引標籤中新增報告軸，以便您可以增強模擬分析。
+
+>[!ENDSHADEBOX]
 
 ## 範圍的定義 {#definition-of-the-scope}
 

@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '360'
+source-wordcount: '395'
 ht-degree: 3%
 ---
 # 協調資料更新{#coordinating-data-updates}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用排程器、測試活動和執行個體變數建立工作流程，以便在執行其他更新作業之前檢查更新程式是否已結束。
+
+>[!ENDSHADEBOX]
 
 此使用案例詳細說明如何建立工作流程，以便您在使用工作流程的多個執行時管理伴隨的更新。
 

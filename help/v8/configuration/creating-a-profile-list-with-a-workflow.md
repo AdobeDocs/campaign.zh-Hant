@@ -25,13 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '185'
-ht-degree: 11%
+source-wordcount: '222'
+ht-degree: 9%
 ---
 # 使用工作流程建立輪廓清單{#creating-a-profile-list-with-a-workflow}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用「查詢」活動和「清單」更新活動建立目標定位工作流程，然後執行它，以便您可以根據新的收件者表格建立「清單」型別清單。
+
+>[!ENDSHADEBOX]
 
 若要根據新的收件者表格建立&#x200B;**[!UICONTROL List]**&#x200B;型別清單，您必須建立將產生清單的目標工作流程。
 

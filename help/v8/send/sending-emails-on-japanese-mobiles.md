@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '849'
+source-wordcount: '886'
 ht-degree: 1%
 ---
 # 在日文的行動裝置上傳送電子郵件 {#sending-emails-on-japanese-mobiles}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選取日文行動電子郵件格式、遵循大小和影像限制，以及使用裝飾郵件診斷、型別規則和校樣進行測試，以便您傳送收件者正確接收的郵件。
+
+>[!ENDSHADEBOX]
 
 ## 日文行動裝置的電子郵件格式 {#email-formats-for-japanese-mobiles}
 
@@ -40,7 +46,7 @@ Adobe Campaign針對行動裝置上的電子郵件管理三種特定的日文格
 
 不過，如果您保留&#x200B;**[!UICONTROL Email format]**&#x200B;選項為&#x200B;**[!UICONTROL Unknown]**、**[!UICONTROL HTML]**&#x200B;或&#x200B;**[!UICONTROL Text]**，Adobe Campaign會自動偵測（傳送電子郵件時）要使用的日文格式，以便正確顯示訊息。
 
-此自動偵測系統以&#x200B;**[!UICONTROL Management of Email Formats]**&#x200B;郵件規則集中定義的預先定義網域清單為基礎。 如需管理電子郵件格式的詳細資訊，請參閱[Campaign Classic檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/email-deliverability.html?lang=zh-Hant#managing-email-formats)。
+此自動偵測系統以&#x200B;**[!UICONTROL Management of Email Formats]**&#x200B;郵件規則集中定義的預先定義網域清單為基礎。 如需管理電子郵件格式的詳細資訊，請參閱[Campaign Classic檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/email-deliverability.html#managing-email-formats)。
 
 ## 限制和建議 {#limitations-and-recommendations}
 

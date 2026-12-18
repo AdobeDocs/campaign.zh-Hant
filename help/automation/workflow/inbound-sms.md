@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '146'
-ht-degree: 4%
+source-wordcount: '180'
+ht-degree: 3%
 ---
 # 傳入簡訊{#inbound-sms}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何選取簡訊路由的外部帳戶，並設定指令碼、排程和到期索引標籤，以便您可以從外部帳戶下載及處理文字訊息。
+
+>[!ENDSHADEBOX]
 
 **傳入SMS**&#x200B;活動可讓您從外部帳戶下載及處理文字訊息。
 

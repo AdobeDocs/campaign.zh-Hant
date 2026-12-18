@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '892'
+source-wordcount: '935'
 ht-degree: 3%
 ---
 # 輸入表單{#input-forms}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建構輸入表單，讓您可以取得自動調整成對應資料型別的編輯控制項，並使用結構描述中定義的標籤，然後設定其格式，並使用清單型別控制項和容器。
+
+>[!ENDSHADEBOX]
 
 以下是有關在Adobe Campaign中使用輸入表單的一些一般原則。
 
@@ -105,7 +111,7 @@ XPath是一種語法，可讓您在XML檔案的樹狀結構中尋找節點。
 
 控制項相對於彼此的排列方式看起來類似於HTML表格中使用的排列方式，可能會將控制項分割為數個欄、交錯元素或指定可用空間的佔用。 但是請記住，格式僅授權比例分配；您不能為物件指定固定尺寸。
 
-如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/forms#formatting){target="_blank"} （Campaign v8檔案）。
+如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms#formatting){target="_blank"} （Campaign v8檔案）。
 
 ## 清單型別控制項 {#list-type-controls}
 
@@ -214,7 +220,7 @@ XPath是一種語法，可讓您在XML檔案的樹狀結構中尋找節點。
 
 容器可讓您將一組控制項分組。 它們透過&#x200B;**`<container>`**&#x200B;元素存在。 它們已用來格式化數個欄中的控制項，並用來控制索引標籤清單。
 
-如需有關容器，以及如何在輸入表單中使用容器的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/forms#containers){target="_blank"} （Campaign v8檔案）。
+如需有關容器，以及如何在輸入表單中使用容器的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms#containers){target="_blank"} （Campaign v8檔案）。
 
 ## 編輯表單 {#editing-forms}
 

@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1763'
+source-wordcount: '1794'
 ht-degree: 0%
 ---
 # Campaign技術運運算元移轉至Adobe Developer Console {#migrate-tech-users-to-ims}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立Adobe Developer Console專案、新增Adobe Campaign API、選取產品設定檔，以及更新協力廠商API整合，以強化安全性與驗證。
+
+>[!ENDSHADEBOX]
 
 自Campaign v8.5開始，為了強化安全性和驗證流程，我們一直在改善Campaign v8的驗證流程。 技術操作員現在可以使用[Adobe Identity Management System (IMS)](https://helpx.adobe.com/tw/enterprise/using/identity.html){target="_blank"}連線至Campaign。 在[Adobe Developer Console檔案](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/){target="_blank"}中進一步瞭解新的伺服器對伺服器驗證程式。
 
@@ -84,7 +90,7 @@ For this migration, you must add below APIs in your project: **I/O Management AP
 
 若要將API新增至專案，請依照下列步驟執行：
 
-1. 按一下&#x200B;**新增API**&#x200B;以選取要新增至專案的API。
+1. 按一下&#x200B;**新增API**以選取要新增至專案的API。
    ![使用「新增API」、「新增事件」和「新增外掛程式」選項，在Adobe Developer Console中新增空白專案頁面。](assets/do-not-localize/ims-updates-01.png)
 1. Select ，並勾選Adobe Campaign卡片右上角的方塊（當您將滑鼠停留在卡片上時顯示），將Adobe Campaign API新增至您的專案
    ![在Experience Cloud下方選取Adobe Campaign卡片，再按[下一步]按鈕，新增API畫面。](assets/do-not-localize/ims-updates-02.png)
@@ -222,7 +228,7 @@ curl --location --request POST 'https://<instance_url>/nl/jsp/schemawsdl.jsp?sch
 
 此步驟為選用步驟，且僅適用於行銷執行個體，不可用於任何Message Center執行個體。 如果已經為技術操作員定義了特定檔案夾許可權或已命名許可權，但未透過指派的操作員群組。 您現在需要更新Admin Console中新建立的技術帳戶使用者，以授予所需的檔案夾許可權或已命名許可權。
 
-請注意，對Campaign執行個體進行至少一個API呼叫之前，技術帳戶使用者不會存在於Adobe Campaign中，此時IMS將會在Campaign中建立使用者。 如果您在Campaign內找不到技術使用者，請確定您已能夠成功傳送API呼叫，如步驟7[&#128279;](#ims-migration-step-7)中所述。
+請注意，對Campaign執行個體進行至少一個API呼叫之前，技術帳戶使用者不會存在於Adobe Campaign中，此時IMS將會在Campaign中建立使用者。 如果您在Campaign內找不到技術使用者，請確定您已能夠成功傳送API呼叫，如步驟7](#ims-migration-step-7)中所述[。
 
 1. 若要套用新技術帳戶使用者所需的變更，請依電子郵件地址在Campaign使用者端主控台中找出這些變更。 此電子郵件地址是在上述專案建立和驗證步驟期間建立的。
 
@@ -230,7 +236,7 @@ curl --location --request POST 'https://<instance_url>/nl/jsp/schemawsdl.jsp?sch
 
    ![具有OAuth伺服器對伺服器認證的專案概觀，可在[認證]區段中選取。](assets/do-not-localize/ims-updates-07.png)
 
-   在[認證]畫面中，向下捲動以找到&#x200B;**Technical Account Email**，然後按一下&#x200B;**複製**&#x200B;按鈕。
+   在[認證]畫面中，向下捲動以找到&#x200B;**Technical Account Email**，然後按一下**複製**按鈕。
 
    ![OAuth伺服器對伺服器認證詳細資料，包含[產生存取權杖]按鈕、使用者端ID和使用者端密碼。](assets/do-not-localize/ims-updates-08.png)
 

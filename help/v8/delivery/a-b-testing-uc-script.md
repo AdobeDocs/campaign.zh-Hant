@@ -30,13 +30,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 4%
+source-wordcount: '370'
+ht-degree: 3%
 ---
 # AB測試：建立指令碼 {#step-5--creating-the-script}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立和實作指令碼，並調整其選擇條件，以便復原開啟率最高的傳遞，並將其內容複製到最終傳遞中。
+
+>[!ENDSHADEBOX]
 
 系統會透過指令碼，計算預定用於剩餘母體的傳遞內容選擇。 此指令碼會復原有關最高開啟率之傳送的資訊，並將內容複製到最終傳送。
 

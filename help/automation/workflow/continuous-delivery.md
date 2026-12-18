@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 8%
+source-wordcount: '423'
+ht-degree: 7%
 ---
 # 持續傳遞{#continuous-delivery}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用持續傳遞動作、處理錯誤及設定，將新的收件者新增至現有的傳遞，以避免每次都建立新的傳遞。
+
+>[!ENDSHADEBOX]
 
 **持續傳遞**&#x200B;型別動作可讓您將新收件者新增至現有傳遞。 此傳送型別可避免您每次都必須建立新傳送：此模式通常更有效率，尤其是當需要時會傳送少量警報或通知。
 
@@ -81,4 +85,4 @@ ht-degree: 8%
 
 >[!VIDEO](https://video.tv.adobe.com/v/25039?quality=12)
 
-[此處](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=zh-Hant){target="_blank"}提供其他Campaign操作說明影片。
+[此處](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}提供其他Campaign操作說明影片。

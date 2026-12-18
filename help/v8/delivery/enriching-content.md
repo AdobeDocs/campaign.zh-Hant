@@ -42,12 +42,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '660'
+source-wordcount: '694'
 ht-degree: 0%
 ---
 # 豐富化內容{#enriching-content}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用彙總器來新增一般查詢、連結內容或外部表格，以及使用JavaScript指令碼擴充連結，以便您可以使用外部資料擴充內容。
+
+>[!ENDSHADEBOX]
 
 彙總可讓您利用外部資料豐富內容。 此資料來自一般查詢或連結表格。
 

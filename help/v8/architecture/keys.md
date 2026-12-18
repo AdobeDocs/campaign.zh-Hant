@@ -40,12 +40,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '720'
 ht-degree: 2%
 ---
 # 金鑰管理和唯一性 {#key-management}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用Unicity警示工作流程、讀取Audit Unicity表格，以及套用傳遞、更新資料和查詢護欄，以降低在企業(FFDA)部署中插入重複金鑰的風險。
+
+>[!ENDSHADEBOX]
 
 在[Enterprise (FFDA)部署](enterprise-deployment.md)的內容中，主索引鍵是通用唯一識別碼(UUID)，這是字元字串。 若要建立此UUID，結構描述的主要元素必須包含設定為&#x200B;**true**&#x200B;的&#x200B;**autouuid**&#x200B;和&#x200B;**autopk**&#x200B;屬性。
 
@@ -85,7 +91,7 @@ Unicity Service隨附專屬的&#x200B;**[!UICONTROL Unicity alerting]**&#x200B;�
 
 偵測到重複的金鑰時，會傳送特定通知給&#x200B;**[!UICONTROL Workflow Supervisors]**&#x200B;運運算元群組。 可在&#x200B;**[!UICONTROL Unicity alerting]**&#x200B;工作流程的&#x200B;**警報**&#x200B;活動中變更此警報的內容和對象。
 
-![&#x200B; Unicity警示中的警示活動，已指派給具有重複金鑰訊息的工作流程主管群組](assets/wf-alert-activity.png)
+![ Unicity警示中的警示活動，已指派給具有重複金鑰訊息的工作流程主管群組](assets/wf-alert-activity.png)
 
 
 ## 其他護欄 {#duplicates-guardrails}

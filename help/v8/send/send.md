@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '838'
+source-wordcount: '867'
 ht-degree: 2%
 ---
 # 傳送及監視您的電子郵件  {#send-and-monitor-emails}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何監視您的電子郵件傳遞、瞭解Campaign MTA，以及遵循電子郵件回饋服務狀態，以便您可以確認訊息已正確傳送。
+
+>[!ENDSHADEBOX]
 
 當傳送已設定好並準備好傳送時，請確定您已執行傳送分析。 [了解更多](delivery-analysis.md)
 
@@ -49,7 +55,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->傳遞狀態不會即時顯示。 在本節[&#128279;](#email-feedback-service)中進一步瞭解電子郵件回饋服務。
+>傳遞狀態不會即時顯示。 在本節](#email-feedback-service)中進一步瞭解電子郵件回饋服務[。
 
 ## Campaign MTA {#mta}
 
@@ -77,7 +83,7 @@ MTA會符合SMTP退信的資格，並以對應至Campaign退信原因和資格�
 >
 >目前&#x200B;**非同步**&#x200B;退信由inMail處理序透過&#x200B;**[!UICONTROL Inbound email]**&#x200B;規則限定。
 
-深入瞭解Campaign[&#128279;](delivery-failures.md)中傳送失敗的傳送情況。
+深入瞭解Campaign](delivery-failures.md)中[傳送失敗的傳送情況。
 
 
 ### 特定MX規則
@@ -92,7 +98,7 @@ Domain Keys Identified Mail (DKIM)是一種驗證方法，用來偵測偽造的�
 
 在Adobe Campaign中，DKIM電子郵件驗證簽署是由MTA執行。
 
-在[Adobe傳遞能力最佳實務指南](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html?lang=zh-Hant#authentication){target="_blank"}中進一步瞭解DKIM。
+在[Adobe傳遞能力最佳實務指南](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html#authentication){target="_blank"}中進一步瞭解DKIM。
 
 ## 電子郵件回饋服務 {#email-feedback-service}
 

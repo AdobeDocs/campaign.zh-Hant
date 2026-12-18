@@ -36,14 +36,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2514'
+source-wordcount: '2556'
 ht-degree: 1%
 ---
 # 建立表格{#creating-a-table}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用群組表格建立清單、新增行和欄、定義儲存格內容和格式，以及建立劃分或樞紐分析表，讓您可以將表格中的資料群組並產生其統計資料。
+
+>[!ENDSHADEBOX]
 
 您可以新增表格至報表以顯示資料。 這可以是根據立方體測量建立的樞紐分析表、具有群組的清單或包含劃分值的表格。
 

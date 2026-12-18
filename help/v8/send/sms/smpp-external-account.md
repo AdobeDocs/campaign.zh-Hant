@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3734'
+source-wordcount: '3767'
 ht-degree: 3%
 ---
 # SMPP外部帳戶設定 {#smpp-external-account}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定SMPP外部帳戶的連線、通道、輸送量、編碼對應和SMSC設定，好讓聯結器與大多數SMPP提供者相容。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign使用SMPP通訊協定傳送SMS給服務提供者。
 
@@ -75,7 +81,7 @@ SMS服務提供者端的網路裝置通常稱為SMSC。
 
 在&#x200B;**收發器模式**&#x200B;中，這是連線總數。
 
-在&#x200B;**傳送器+接收器模式**&#x200B;中，這會定義傳送器+接收器配對（一組=一個傳送器+一個接收器）的數量。
+在&#x200B;**傳送器+接收器模式**中，這會定義傳送器+接收器配對（一組=一個傳送器+一個接收器）的數量。
 無法變更傳送器及接收器之間的平衡。
 
 * **透過專用處理序傳送訊息**：

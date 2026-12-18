@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1481'
+source-wordcount: '1517'
 ht-degree: 0%
 ---
 # 發佈網路表單{#publishing-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何預先載入表單資料、管理表單的生命週期、發佈、透過電子郵件傳遞，以及記錄回應，以便您監視網頁表單的影響。
+
+>[!ENDSHADEBOX]
 
 ## 預先載入表單資料 {#pre-loading-the-form-data}
 
@@ -155,7 +159,7 @@ ht-degree: 0%
 
 * 按一下&#x200B;**[!UICONTROL Personalize the message displayed if the form is closed...]**&#x200B;連結以定義若使用者在表單無效時嘗試存取表單，則要顯示的錯誤訊息。
 
-  請參閱表單[&#128279;](defining-web-forms-properties.md#accessibility-of-the-form)的協助工具。
+  請參閱表單](defining-web-forms-properties.md#accessibility-of-the-form)的[協助工具。
 
 ### 透過電子郵件傳遞表單 {#delivering-a-form-via-email}
 
@@ -181,7 +185,7 @@ ht-degree: 0%
 
 網頁表單的![回應索引標籤，列出每個表單回應的日期和收件者](assets/s_ncs_admin_survey_trace_tab.png)
 
-選取收件者並按一下&#x200B;**[!UICONTROL Detail...]**&#x200B;按鈕，以檢視提供的回應。
+Select收件者，然後按一下「**[!UICONTROL Detail...]**」按鈕以檢視提供的回應。
 
 [回應]索引標籤上的![詳細資訊按鈕會開啟含有收件者輸入之答案的表單回應視窗](assets/s_ncs_admin_survey_trace_edit.png)
 

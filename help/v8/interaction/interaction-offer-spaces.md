@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: c116d86a-d3e2-47e3-a641-e2d7c8cc575c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/TKvl7xT7fg-r5vU8jW8sg0L-Xy-mC-JEvC2WeM4hmz4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1015'
+source-wordcount: '1050'
 ht-degree: 2%
 ---
 # 建立產品建議空間{#creating-offer-spaces}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立優惠方案空間、設定建立時和接受時的主張狀態，以及預覽每個空間的優惠方案，讓優惠方案報表顯示您想要顯示的資訊。
+
+>[!ENDSHADEBOX]
 
 優惠方案目錄的內容是在優惠方案空間中設定。 依預設，內容可以包含以下欄位： **[!UICONTROL Title]**、**[!UICONTROL Destination URL]**、**[!UICONTROL Image URL]**、**[!UICONTROL HTML content]**&#x200B;和&#x200B;**[!UICONTROL Text content]**。 欄位序列是在選件空間中設定。
 
@@ -45,7 +52,7 @@ HTML呈現會透過呈現函式建立。 轉譯函式中定義的欄位順序必
 
    ![反白顯示[新增]按鈕且已選取電子郵件優惠方案空間的優惠方案空間清單](assets/offer_space_create_001.png)
 
-1. 選取您要使用的管道，並變更優惠方案空間的標籤。
+1. Select您要使用的管道，並變更優惠方案空間的標籤。
 
    ![標籤設定為「電子郵件/使用者端」且「頻道」設定為「電子郵件」的「優惠方案空間屬性」索引標籤](assets/offer_space_create_002.png)
 
@@ -114,7 +121,7 @@ HTML呈現會透過呈現函式建立。 轉譯函式中定義的欄位順序必
 要執行此操作，請遵循下列步驟：
 
 1. 前往所需空間的&#x200B;**[!UICONTROL Storage]**&#x200B;標籤。
-1. 選取建立主張時套用的狀態。
+1. Select建立時套用至主張的狀態。
 
    ![儲存索引標籤，其中的[在上]主張狀態清單已開啟，且正在選取[呈現]狀態](assets/offer_update_status_001.png)
 
@@ -125,7 +132,7 @@ HTML呈現會透過呈現函式建立。 轉譯函式中定義的欄位順序必
 要執行此操作，請遵循下列步驟：
 
 1. 前往所需空間的&#x200B;**[!UICONTROL Storage]**&#x200B;標籤。
-1. 選取您要在主張被接受時套用的狀態。
+1. Select接受時您想要套用至主張的狀態。
 
    ![儲存標籤，其接受狀態清單開啟且接受狀態已選取](assets/offer_update_status_002.png)
 

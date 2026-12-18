@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1339'
+source-wordcount: '1372'
 ht-degree: 1%
 ---
 # 管理行銷資源{#managing-marketing-resources}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增、鎖定、核准及發佈行銷資源，並將其連結至行銷活動，以便您隨時可以追蹤每個資源的狀態和歷史記錄。
+
+>[!ENDSHADEBOX]
 
 使用Adobe Campaign管理和追蹤行銷活動生命週期中涉及的行銷資源。 這些行銷資源可以是白皮書、資料檔案、標誌或與行銷活動相關的任何其他資產。
 
@@ -44,7 +50,7 @@ ht-degree: 1%
 
 1. 按一下 **[!UICONTROL Create]** 按鈕。
    ![行銷資源清單位於[行銷活動]索引標籤中，並反白顯示[建立]按鈕。](assets/add-a-mkt-resource.png)
-1. 在「行銷資源」視窗中拖放檔案，將其上傳至Campaign伺服器。 您也可以使用&#x200B;**[!UICONTROL Upload file to server...]**&#x200B;連結。
+1. 在「行銷資源」視窗中拖放檔案，將其上傳至Campaign伺服器。 您也可以使用&#x200B;**[!UICONTROL Upload file to server...]**連結。
    ![行銷資源建立視窗，其中包含上傳檔案至伺服器連結以新增檔案。](assets/mkt-resource-creation.png)
 
 上傳完成後，資源會新增至可用資源清單中。

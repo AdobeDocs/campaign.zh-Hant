@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '429'
+source-wordcount: '457'
 ht-degree: 10%
 ---
 # 建立條件式內容{#conditional-content}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用if、else和else if運算式建立條件式內容，並建置多語言電子郵件，讓您建立進階個人化。
+
+>[!ENDSHADEBOX]
 
 透過設定條件式內容欄位，您可以建立進階的個人化。 滿足特定條件時，即可取代完整的文字區塊及/或影像。
 
@@ -48,13 +54,13 @@ ht-degree: 10%
 
 1. 填寫&#x200B;**if**&#x200B;運算式的引數。
 
-   * 選取運算式的第一個元素&#x200B;**`<FIELD>`**，然後按一下個人化圖示，以測試欄位取代它。
+   * Select運算式的第一個元素&#x200B;**`<FIELD>`**，然後按一下個人化圖示，以測試欄位取代它。
    * 將&#x200B;**`<VALUE>`**&#x200B;取代為將滿足條件的欄位值。 此值必須在引號中。
    * 指定滿足條件時要插入的內容。 這可以是文字、影像、表單、超文字連結等。
 
    電子郵件中的![狀況](assets/condition-in-email.png)
 
-1. 按一下&#x200B;**[!UICONTROL Preview]**&#x200B;索引標籤，根據傳遞收件者檢視郵件內容。 選取條件為true的收件者以檢查內容。 然後選取其他為false的收件者，並再次檢查。
+1. 按一下&#x200B;**[!UICONTROL Preview]**&#x200B;索引標籤，根據傳遞收件者檢視郵件內容。 Select為條件為true的收件者，可檢查內容。 然後選取其他為false的收件者，並再次檢查。
 
 您可以新增其他案例，並根據一或多個欄位的值定義不同的內容。 若要這麼做，請使用&#x200B;**[!UICONTROL Conditional content > Else]**&#x200B;和&#x200B;**[!UICONTROL Conditional content > Else if]**。 這些運算式的設定方式與&#x200B;**if**&#x200B;運算式相同。
 
@@ -99,4 +105,4 @@ ht-degree: 10%
 
 此影片以多語言電子報為範例，示範如何新增條件式內容至傳遞。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426541?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/335682?quality=12)

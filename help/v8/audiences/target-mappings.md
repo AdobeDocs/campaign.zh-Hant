@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User, Developer
 level: Beginner, Intermediate
 exl-id: 5256fc15-1878-4064-9c75-7876a3826b83
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ArJJi775HkzlpPOu-SoKg8UTcYTperTC1ySmXrHHpJg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '449'
-ht-degree: 5%
+source-wordcount: '484'
+ht-degree: 4%
 ---
 # 使用目標對應{#gs-target-mappings}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何檢閱內建的目標對應並建立自訂目標對應，以便在自訂收件者表格或其他篩選維度上鎖定傳送。
+
+>[!ENDSHADEBOX]
 
 根據預設，電子郵件和簡訊傳遞範本的目標為&#x200B;**[!UICONTROL Recipients]**。 因此，它們的目標對應使用&#x200B;**nms:recipient**&#x200B;資料表的欄位。
 

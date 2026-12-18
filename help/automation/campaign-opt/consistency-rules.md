@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '956'
+source-wordcount: '988'
 ht-degree: 2%
 ---
 # 一致性規則{#consistency-rules}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立容量型別規則、定義最大負載，以及排除多餘的訊息，以避免訊息傳遞所關注的平台超載。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign藉由行銷活動型別中所包含的一組規則，確保通訊的一致性。 其目的是控制傳送給收件者的傳送內容，例如傳送量、性質、相關性等。
 

@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '404'
+source-wordcount: '441'
 ht-degree: 0%
 ---
 # 排除{#exclusion}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定排除活動、選取主要收件者集，以及產生補充，以便在擷取一或多個其他目標之後，從主要目標建立目標。
+
+>[!ENDSHADEBOX]
 
 **排除**&#x200B;型別活動會根據擷取一或多個其他目標的主要目標建立目標。
 

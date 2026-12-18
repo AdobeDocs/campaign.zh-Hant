@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1640'
+source-wordcount: '1680'
 ht-degree: 1%
 ---
 # 使用本地核准活動{#using-the-local-approval-activity}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立資料發佈範本、使用本機核准和等待活動建立目標定位工作流程，以及追蹤核准工作，以便在傳送傳遞前設定收件者核准程式。
+
+>[!ENDSHADEBOX]
 
 整合至目標工作流程的&#x200B;**[!UICONTROL Local approval]**&#x200B;活動可讓您在傳送傳遞前設定收件者核准流程。
 

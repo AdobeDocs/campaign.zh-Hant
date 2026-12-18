@@ -28,14 +28,20 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
+source-wordcount: '193'
 ht-degree: 0%
 ---
 # 與Adobe Experience Cloud共用資產{#sharing-assets-with-adobe-experience-cloud}
 
-[Experience Cloud Assets](https://experienceleague.adobe.com/zh-hant/docs/core-services/interface/services/audiences/overview){target="_blank"}提供單一集中存放庫，內含您可跨解決方案共用的行銷資產。 資產是數位檔案、影像、視訊或音訊檔案。
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在編輯電子郵件傳遞或登入頁面時放置您Adobe Experience Cloud資料庫中的資產，以便使用行銷就緒資產的集中式存放庫。
+
+>[!ENDSHADEBOX]
+
+[Experience Cloud Assets](https://experienceleague.adobe.com/en/docs/core-services/interface/services/audiences/overview){target="_blank"}提供單一集中存放庫，內含您可跨解決方案共用的行銷資產。 資產是數位檔案、影像、視訊或音訊檔案。
 
 資產服務包括：
 
@@ -44,6 +50,6 @@ ht-degree: 0%
 
 在Adobe Campaign中編輯電子郵件傳遞或登陸頁面時，您可以置入Adobe Experience Cloud資料庫中的資產。 根據您使用的解決方案，這些資產可以儲存在Assets或Adobe Experience Manager Assets中。
 
-[此檔案](https://experienceleague.adobe.com/zh-hant/docs/core-services/interface/services/assets/experience-cloud-assets){target="_blank"}中詳細說明了不同的可用資料庫。
+[此檔案](https://experienceleague.adobe.com/en/docs/core-services/interface/services/assets/experience-cloud-assets){target="_blank"}中詳細說明了不同的可用資料庫。
 
 請參閱[設定Assets存取許可權](configuring-access-to-assets.md)區段，以進一步瞭解連結至每個資料庫的細節。

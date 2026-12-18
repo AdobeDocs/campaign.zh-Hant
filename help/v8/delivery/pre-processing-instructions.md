@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '577'
+source-wordcount: '606'
 ht-degree: 1%
 ---
 # 前置處理指示 {#pre-processing-instructions}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在傳遞內容中使用包含、值和每個前置處理指示，以便您可以編寫追蹤電子郵件的URL指令碼。
+
+>[!ENDSHADEBOX]
 
 您可以在傳送內容中使用特定語法，新增指示並編寫追蹤電子郵件URL的指令碼。 &lt;%@指示不是JavaScript：此語法特定於Adobe Campaign。
 

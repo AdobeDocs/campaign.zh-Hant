@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '559'
+source-wordcount: '599'
 ht-degree: 0%
 ---
 # 檔案收集器{#file-collector}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定檔案收集器活動、處理錯誤，以及循序處理循環中的檔案，以便您可以監視檔案在目錄中的到達，並為收到的每個檔案啟動轉換。
+
+>[!ENDSHADEBOX]
 
 **檔案收集器**&#x200B;會監視一或多個檔案在目錄中的到達，並針對每個收到的檔案啟動其轉換。 對於每個事件，**[!UICONTROL filename]**&#x200B;變數都包含所收到檔案的完整名稱。 收集的檔案會移至另一個目錄以進行封存，並確保只計算一次。
 

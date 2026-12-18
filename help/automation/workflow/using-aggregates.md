@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '682'
+source-wordcount: '721'
 ht-degree: 2%
 ---
 # 使用彙總{#using-aggregates}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用彙總來計算最後已知的建立日期、連結至每個收件者，以及使用分割活動進行篩選，以便您可以自動識別新增至資料庫的最後一個收件者。
+
+>[!ENDSHADEBOX]
 
 此使用案例詳細說明如何自動識別新增到資料庫的最後一位收件者。
 

@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 6fbe5616-7b8b-4504-988b-2bbbfd062548
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/FOcEqR6kXaTUyLHSjaxXk2AhErFunD7JNokBzNiOJVY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '987'
+source-wordcount: '1026'
 ht-degree: 10%
 ---
 # 在清單中建立對象 {#create-segments}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立連絡人清單、將篩選的連絡人轉換為清單，以及使用工作流程建立清單，以便建立傳遞動作中要定位的靜態連絡人集合。
+
+>[!ENDSHADEBOX]
 
 使用Campaign清單來建立及組織您的對象。
 
@@ -44,7 +51,7 @@ ht-degree: 10%
 
 觀看此影片以進一步瞭解Adobe Campaign中的清單管理。
 
->[!VIDEO](https://video.tv.adobe.com/v/3426467?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/334909?quality=12)
 
 
 ## 建立連絡人清單 {#create-a-list-of-contacts}
@@ -85,7 +92,7 @@ ht-degree: 10%
 
    ![動作功能表，針對選取的收件者，將選取專案與清單選項相關聯](assets/add-selection-to-a-list.png)
 
-1. 選取現有清單或建立新清單，然後按一下&#x200B;**[!UICONTROL Next]**。
+1. Select現有清單或建立新清單，然後按一下&#x200B;**[!UICONTROL Next]**。
 
    ![收件者與清單精靈的Select清單步驟，已選取清單及[下一步]按鈕](assets/select-the-list.png)
 
@@ -93,7 +100,7 @@ ht-degree: 10%
 
    ![使用重新建立清單選項和[開始]按鈕，在精靈的清單步驟中錄製](assets/record-a-list.png)
 
-選取&#x200B;**[!UICONTROL Recreate the list]**&#x200B;選項，從清單中刪除現有內容並最佳化清單的建立（不需要查詢即可驗證設定檔是否已連結至清單）。
+使用&#x200B;**[!UICONTROL Recreate the list]**&#x200B;選項Select，從清單中刪除現有內容並最佳化清單的建立（不需要查詢即可驗證設定檔是否已連結至清單）。
 
 如果取消核取&#x200B;**[!UICONTROL No trace of this job is saved in the database]**&#x200B;選項，您可以選取（或建立）執行資料夾，其中會儲存連結至此程式的資訊。
 
@@ -108,7 +115,7 @@ ht-degree: 10%
 
 在以下範例中，您會建立25到40歲之間所有收件者的清單。
 
-1. 選取「**[!UICONTROL Profiles and targets]**」、「**[!UICONTROL Targeting workflows]**」，然後從「**[!UICONTROL Create]**」按鈕建立新的工作流程。
+1. Select **[!UICONTROL Profiles and targets]**&#x200B;與&#x200B;**[!UICONTROL Targeting workflows]**，然後從&#x200B;**[!UICONTROL Create]**&#x200B;按鈕建立新的工作流程。
 1. 輸入此工作流程的標籤，例如&#39;25-40連絡人&#39;，新增說明，然後按一下&#x200B;**[!UICONTROL Next]**。
 
    ![目標工作流程中的新工作流程對話方塊，已為25至40個連絡人填入標籤和說明](assets/targeting-wf-sample.png)
@@ -121,7 +128,7 @@ ht-degree: 10%
 
    ![年齡大於或等於25且小於或等於40的查詢篩選步驟](assets/targeting-wf-age-filter.png)
 
-   在[本節](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html?lang=zh-Hant){target="_blank"}中瞭解如何在工作流程中建立查詢。
+   在[本節](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html){target="_blank"}中瞭解如何在工作流程中建立查詢。
 
 1. 為此查詢新增標籤並儲存您的變更。
 1. 新增&#x200B;**[!UICONTROL List update]**&#x200B;活動並加以編輯。
@@ -129,9 +136,9 @@ ht-degree: 10%
    ![在工作流程中列出更新活動設定，包含清單建立和資料夾選項以及[確定]按鈕](assets/list-update-activity.png)
 
 1. 輸入活動的標籤。
-1. 選取&#x200B;**[!UICONTROL Create the list if necessary (Computed name)]**&#x200B;選項以顯示清單會在第一個工作流程執行後建立，然後使用下列執行進行更新。
-1. 選取資料夾並輸入清單的標籤。
-1. 選取&#x200B;**[!UICONTROL Database of the targeting dimension]**&#x200B;以儲存資料表。
+1. Select的&#x200B;**[!UICONTROL Create the list if necessary (Computed name)]**&#x200B;選項會顯示清單會在第一個工作流程執行後建立，然後使用下列執行進行更新。
+1. Select資料夾，並為清單輸入標籤。
+1. Select **[!UICONTROL Database of the targeting dimension]**&#x200B;以儲存資料表。
 1. 保留&#x200B;**[!UICONTROL Purge the list if it exists (otherwise add to the list)]**&#x200B;選項核取，以刪除不符合目標定位條件的收件者，並將新收件者插入清單中。
 1. 同時保留&#x200B;**[!UICONTROL Create or use a list with its own table]**&#x200B;選項為已核取狀態。
 1. 保留&#x200B;**[!UICONTROL Generate an outbound transition]**&#x200B;選項為未核取。
@@ -142,7 +149,7 @@ ht-degree: 10%
 
    ![清單頁面在頂端顯示新的25到40位連絡人清單，從清單專案](assets/access-new-list.png)連線
 
-   您可以將排程器新增至工作流程，讓此工作流程重複執行。 [了解更多資訊](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/flow-control-activities/scheduler.html?lang=zh-Hant){target="_blank"}。
+   您可以將排程器新增至工作流程，讓此工作流程重複執行。 [了解更多資訊](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/flow-control-activities/scheduler.html){target="_blank"}。
 
 ## 從清單中移除設定檔 {#remove-a-profile-from-a-list}
 

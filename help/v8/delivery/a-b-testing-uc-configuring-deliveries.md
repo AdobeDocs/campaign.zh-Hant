@@ -23,12 +23,18 @@ subfeature_v2:
     internal-label: A/B testing
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '241'
+source-wordcount: '283'
 ht-degree: 0%
 ---
 # AB測試：在工作流程中設定傳送 {#step-4--configuring-the-deliveries-in-the-workflow}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將分割活動連結到母體A和B的電子郵件傳送、選取其範本，以及設定5天等待活動，以便您找出傳送A和B的結果。
+
+>[!ENDSHADEBOX]
 
 建立[母體](a-b-testing-uc-population-samples.md)後，您就可以設定傳送。 在此使用案例中，前兩個傳送可讓您傳送不同的內容給母體A和B。第三個傳遞是後援傳遞：會傳送給不屬於A或B的收件者。其內容將由指令碼計算，並將與A或B相同，具體取決於哪一個的開啟率最高。 我們需要設定第三次傳送的等待時間，以找出傳送A和B的結果。這就是第三個傳遞包含&#x200B;**[!UICONTROL Wait]**&#x200B;活動的原因。
 

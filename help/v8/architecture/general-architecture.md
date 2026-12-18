@@ -50,12 +50,18 @@ topic_v2:
     internal-label: Personalization
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
+source-wordcount: '1220'
 ht-degree: 7%
 ---
 # 一般架構{#general-architecture}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解個人化使用者端環境、開發環境和資料庫容器的作用，以及哪些伺服器處理序執行Campaign，以便您瞭解分散式架構如何提供線性系統擴充能力，從數千封郵件擴充至數百萬封郵件。
+
+>[!ENDSHADEBOX]
 
 典型的Adobe Campaign解決方案部署包含下列元件：
 
@@ -141,4 +147,4 @@ Adobe Campaign模組分為三種型別：
 
 總儲存容量可在主要資料庫與（選擇性）Snowflake次要資料庫之間分配。 應根據客戶特定的使用案例，在實施或升級時間決定儲存資料的位置。
 
-在[Campaign控制面板檔案](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/database-monitoring/database-monitoring.html?lang=zh-Hant){target="_blank"}中瞭解如何監視您的資料庫使用情況。
+在[Campaign控制面板檔案](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/database-monitoring/database-monitoring.html){target="_blank"}中瞭解如何監視您的資料庫使用情況。

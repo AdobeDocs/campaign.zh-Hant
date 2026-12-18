@@ -5,6 +5,7 @@ feature: Federated Data Access
 role: Admin
 level: Beginner
 exl-id: 0259b3bd-9dc2-44f9-a426-c4af46b00a4e
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lM7a0NhOPSZsHW4X60S3-TTlnnuTMb1Ip30uRpBctEQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '734'
+source-wordcount: '767'
 ht-degree: 1%
 ---
 # 同盟資料存取 (FDA){#gs-fda}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用FDA聯結器將Campaign連線至外部資料庫、套用最佳實務和限制，以及在工作流程中使用外部資料，而不會影響您的Campaign Cloud資料庫資料。
+
+>[!ENDSHADEBOX]
 
 使用FDA聯結器（同盟資料存取）將Campaign連線至一或多個&#x200B;**外部資料庫**，並處理儲存在這些資料庫中的資訊，而不會影響您的Campaign雲端資料庫資料。 之後，您就可以存取外部資料，而不需變更Adobe Campaign資料的結構。
 
@@ -41,7 +48,7 @@ ht-degree: 1%
 >
 >* 在[企業(FFDA)部署](../../v8/architecture/enterprise-deployment.md)的內容中，有特定的外部帳戶可用來管理Campaign本機資料庫與Snowflake雲端資料庫之間的通訊。 此外部帳戶由Adobe為您設定，且&#x200B;**不得**&#x200B;修改。
 >
->* 作為Managed Cloud Services使用者，[請聯絡Adobe](../start/campaign-faq-comprehensive.md#support)以連線外部資料庫與Campaign。
+>* 以Managed Cloud Services使用者身分，[聯絡Adobe](../start/campaign-faq-comprehensive.md#support)以連線外部資料庫與Campaign。
 
 
 ## 最佳實務和限制
@@ -86,11 +93,11 @@ Campaign提供幾個工作流程活動，可用來與來自外部資料庫的資
 例如，在&#x200B;**[!UICONTROL Query]**&#x200B;活動中，您可以定義與外部資料庫的暫時連線，如下所示：
 
 1. 開啟活動並按一下&#x200B;**[!UICONTROL Add data...]**
-1. 選取&#x200B;**[!UICONTROL External data]**&#x200B;選項
-1. 選取&#x200B;**[!UICONTROL Locally defining the data source]**&#x200B;選項
-1. 在下拉式清單中選取目標資料庫引擎。 輸入伺服器的名稱並提供驗證引數。 同時指定外部資料庫的名稱。
-1. 選取儲存資料的表格。 您可以直接在對應欄位中輸入表格的名稱，或按一下編輯圖示來存取資料庫表格的清單。
+1. Select **[!UICONTROL External data]**&#x200B;選項
+1. Select **[!UICONTROL Locally defining the data source]**&#x200B;選項
+1. Select下拉式清單中的目標資料庫引擎。 輸入伺服器的名稱並提供驗證引數。 同時指定外部資料庫的名稱。
+1. Select儲存資料的表格。 您可以直接在對應欄位中輸入表格的名稱，或按一下編輯圖示來存取資料庫表格的清單。
 1. 按一下&#x200B;**[!UICONTROL Add]**&#x200B;按鈕，以定義外部資料庫資料與Adobe Campaign資料庫資料之間的一或多個調解欄位。 **[!UICONTROL Remote field]**&#x200B;和&#x200B;**[!UICONTROL Local field]**&#x200B;的&#x200B;**[!UICONTROL Edit expression]**&#x200B;圖示可讓您存取每個表格的欄位清單。
 1. 如有需要，請指定篩選條件和資料排序模式。
-1. 選取要在外部資料庫中收集的其他資料。 若要這麼做，請連按兩下要新增的欄位，以便在&#x200B;**[!UICONTROL Output columns]**&#x200B;中顯示。
+1. Select要在外部資料庫中收集的其他資料。 若要這麼做，請連按兩下要新增的欄位，以便在&#x200B;**[!UICONTROL Output columns]**&#x200B;中顯示。
 1. 按一下&#x200B;**[!UICONTROL Finish]**&#x200B;以確認此組態。

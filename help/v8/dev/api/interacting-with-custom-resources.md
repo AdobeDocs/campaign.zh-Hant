@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '145'
+source-wordcount: '180'
 ht-degree: 0%
 ---
 # 與自訂資源互動 {#interacting-with-custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用customResources端點在REST中公開Campaign自訂資源，以便您將自訂實體與外部端點整合，以及如何執行建立、更新或刪除。
+
+>[!ENDSHADEBOX]
 
 **/customResources**&#x200B;端點可讓您在REST中公開Campaign自訂資源。 根據此API，可整合自訂實體和外部端點。
 

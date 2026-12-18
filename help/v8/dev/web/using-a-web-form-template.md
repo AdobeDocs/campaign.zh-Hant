@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '293'
 ht-degree: 5%
 ---
 # 使用網路表單範本{#using-a-web-form-template}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何將現有的表單轉換為範本並建立新的表單範本，以便您可以重複使用其設定並建立新的表單。
+
+>[!ENDSHADEBOX]
 
 表單範本是可重複使用的設定，可讓您建立新表單。 依預設，表單範本與網頁應用程式範本一起儲存在&#x200B;**[!UICONTROL Resources > Templates > Web application templates]**&#x200B;節點中。
 

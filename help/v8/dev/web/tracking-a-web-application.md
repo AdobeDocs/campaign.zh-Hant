@@ -32,14 +32,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '511'
+source-wordcount: '548'
 ht-degree: 3%
 ---
 # 追蹤網站應用程式的瀏覽次數{#tracking-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用追蹤標籤追蹤造訪、識別流量來源，以及在使用數位內容編輯器設計的頁面中插入標籤，以便您可以定義數個導覽路徑並評估其成功與否。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您插入追蹤標籤，藉此追蹤及測量網站應用程式頁面上的造訪次數。 此功能可用於所有網頁應用程式型別（表單、網頁等）。
 

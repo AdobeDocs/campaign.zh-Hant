@@ -20,12 +20,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1331'
+source-wordcount: '1364'
 ht-degree: 3%
 ---
 # 建立及設定行銷活動範本 {#campaign-templates}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立行銷活動範本、選取模組，以及輸入範本屬性，以便在根據此範本建立的行銷活動中啟用您想要的功能。
+
+>[!ENDSHADEBOX]
 
 所有行銷活動都以儲存主要特性和功能的範本為基礎。 Campaign隨附建立行銷活動的內建範本。 此範本已啟用所有功能：檔案、種子地址、核准、傳遞大綱等。
 
@@ -84,7 +90,7 @@ ht-degree: 3%
 
   行銷活動控制面板會顯示：
 
-  &lbrack;只有[儀表板]和[編輯]索引標籤的[行銷活動]儀表板，以及[新增傳遞]和![新增檔案連結。](assets/campaign-template-dashboard-sample-1.png)
+  ![只有[儀表板]和[編輯]索引標籤的[行銷活動]儀表板，以及[新增傳遞]和[新增檔案連結。](assets/campaign-template-dashboard-sample-1.png)
 
   請注意，**[!UICONTROL Targeting and workflows]**&#x200B;索引標籤遺失。
 

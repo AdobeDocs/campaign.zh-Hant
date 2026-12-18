@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2149'
+source-wordcount: '2189'
 ht-degree: 3%
 ---
 # 分割{#split}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立子集、透過隨機抽樣、資料分組或透過分散式行銷附加元件限制子集記錄數目或資料分佈，以及產生補充，以便使用剩餘母體。
+
+>[!ENDSHADEBOX]
 
 **分割**&#x200B;型別的活動可讓您將目標分割成數個子集。 使用所有接收的結果建構目標：所有先前的活動都必須已完成，才能執行此活動。
 
@@ -64,7 +70,7 @@ ht-degree: 3%
 
    ![子集索引標籤包含子集1，限制所選記錄以及開啟限制精靈的編輯連結](assets/s_user_segmentation_partage4.png)
 
-1. 您也可以&#x200B;**使用&#x200B;**&#x200B;[!UICONTROL Add]&#x200B;**按鈕**&#x200B;新增其他子集。
+1. 您也可以&#x200B;**使用&#x200B;**[!UICONTROL Add]**按鈕**&#x200B;新增其他子集。
 
    ![子集索引標籤具有新增按鈕，且索引標籤底端有「子集1」、「子集2」和「子集3」](assets/s_user_segmentation_partage_add.png)
 

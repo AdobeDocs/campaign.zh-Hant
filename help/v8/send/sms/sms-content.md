@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '334'
+source-wordcount: '362'
 ht-degree: 1%
 ---
 # 定義簡訊內容 {#sms-content}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何輸入簡訊、插入個人化欄位，以及選取收件者以預覽訊息，讓您檢查個人化設定。
+
+>[!ENDSHADEBOX]
 
 若要設定SMS傳送的內容：
 

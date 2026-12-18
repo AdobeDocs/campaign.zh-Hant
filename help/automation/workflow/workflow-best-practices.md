@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1391'
+source-wordcount: '1420'
 ht-degree: 13%
 ---
 # 工作流程最佳實務{#workflow-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何組織、命名及監視工作流程、設定活動、更新工作流程及計畫執行，以最佳化行銷活動工作流程效能並改善工作流程設計。
+
+>[!ENDSHADEBOX]
 
 以下列出最佳化Campaign工作流程效能、改善工作流程設計和選取正確設定的一般准則。
 
@@ -140,7 +146,7 @@ JavaScript方法&#x200B;**[!UICONTROL logInfo()]**&#x200B;是偵錯工作流程�
 
 工作流程屬性的&#x200B;**[!UICONTROL Execution]**&#x200B;索引標籤中提供&#x200B;**日誌**&#x200B;中的Log SQL查詢選項。 此選項會記錄來自不同活動的所有SQL查詢，並提供檢視平台實際執行內容的方法。 但是，此選項只應在開發期間&#x200B;**暫時**&#x200B;使用，且&#x200B;**不在生產上啟用**。
 
-最佳實務是在不再需要記錄時清除記錄。 系統不會自動清除工作流程歷史記錄：預設會保留所有訊息。 您可以透過&#x200B;**[!UICONTROL File > Actions]**&#x200B;功能表或按一下位於清單上方工具列中的[動作]按鈕，清除歷史記錄。 Select清除歷史記錄。
+最佳實務是在不再需要記錄時清除記錄。 系統不會自動清除工作流程歷史記錄：預設會保留所有訊息。 您可以透過&#x200B;**[!UICONTROL File > Actions]**功能表或按一下位於清單上方工具列中的[動作]按鈕，清除歷史記錄。 Select清除歷史記錄。
 若要瞭解如何清除記錄檔，請參閱此[檔案](start-a-workflow.md)。
 
 ### 工作流程規劃 {#workflow-planning}

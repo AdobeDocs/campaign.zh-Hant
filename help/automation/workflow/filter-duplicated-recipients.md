@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '245'
 ht-degree: 2%
 ---
 # 篩選重複的收件者 {#filtering-duplicated-recipients}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用存在（例如運運算元）查詢收件者傳遞記錄，以及使用AND合併每個傳遞的一個條件，以便您可以復原在傳遞中出現兩次或更多次的收件者。
+
+>[!ENDSHADEBOX]
 
 在此範例中，我們要篩選在傳送中出現兩次或更多次的收件者，以復原重複的設定檔。
 

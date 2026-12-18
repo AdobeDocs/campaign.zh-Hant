@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: 16ad36b7-c13e-4b77-86ca-41c9ef174172
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/sCrSBuIMzs-KanEWOMDXuWTHjSnwNtkJe-PxOcumIBE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '688'
+source-wordcount: '726'
 ht-degree: 1%
 ---
 # 測試訊息追蹤 {#testing-tracking}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立和傳送測試傳遞、驗證追蹤工作流程和記錄，以及檢查收件者追蹤標籤，以便在行銷活動上線之前識別並修正追蹤問題。
+
+>[!ENDSHADEBOX]
 
 在將您的傳送傳送傳送傳送給整個對象之前，必須測試追蹤功能，以確保所有連結正確運作且正確擷取追蹤資料。 此驗證程式可協助您在行銷活動開始前識別並修正任何追蹤問題，防止連結重新導向、追蹤畫素載入或資料收集的潛在問題。
 

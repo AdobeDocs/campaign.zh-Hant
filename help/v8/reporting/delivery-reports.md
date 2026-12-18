@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1071'
+source-wordcount: '1106'
 ht-degree: 7%
 ---
 # 傳遞報告 {#delivery-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從傳遞概述存取傳遞報告，並閱讀追蹤指標、傳遞摘要、熱點點按和追蹤統計報告，以便您可以追蹤傳遞的執行。
+
+>[!ENDSHADEBOX]
 
 您可以透過傳遞概述中可存取的各種報告，追蹤傳遞的執行情況。
 
@@ -36,7 +42,7 @@ ht-degree: 7%
 
 1. 瀏覽至&#x200B;**[!UICONTROL Campaigns]**&#x200B;標籤，然後按一下&#x200B;**[!UICONTROL Delivery]**&#x200B;連結以顯示傳遞清單。
 1. 按一下您要存取其報告的傳送名稱。
-1. 選取「**[!UICONTROL Summary]**」標籤，然後按一下「**[!UICONTROL Reports]**」連結以存取傳遞的特定報告。
+1. 在「**[!UICONTROL Summary]**」索引標籤上Select，然後按一下「**[!UICONTROL Reports]**」連結以存取傳遞的特定報告。
 
    ![反白顯示[報告]連結的[傳遞摘要]索引標籤，列出可用的傳遞報告。](assets/detailed-report-2.png)
 

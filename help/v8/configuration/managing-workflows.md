@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 11%
+source-wordcount: '173'
+ht-degree: 8%
 ---
 # 管理工作流程{#managing-workflows}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何根據您的自訂收件者表格建立工作流程範本，以便根據範本的新工作流程中使用的所有活動都使用您的自訂表格，而不需要任何其他手動設定。
+
+>[!ENDSHADEBOX]
 
 依預設，您的新工作流程是以預先設定的工作流程範本為基礎，並以收件者表格(nms:recipient)為基礎。 若要讓收件者自動以&#x200B;**Nms_DefaultRcpSchema**&#x200B;選項中參考的收件者自訂表格為基礎（請參閱[設定介面](configuring-the-interface.md)區段），您必須建立新的工作流程範本。
 

@@ -17,15 +17,19 @@ feature_v2:
 subfeature_v2:
   - id: c3bf7e1e-1db5-4c72-9293-e2f0b1ab73d0
     internal-label: Triggers
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '373'
+source-wordcount: '412'
 ht-degree: 0%
 ---
 
 # 管線選項NmsPipeline_Config {#nmspipeline_config}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用觸發程式名稱或萬用字元設定NmsPipeline_Config選項，並為每個環境指派唯一的消費者引數，以便您將訊息復本傳送給每個執行個體。
+
+>[!ENDSHADEBOX]
 
 驗證工作完成後，[!DNL pipelined]可以擷取事件並加以處理。 它只會處理在Adobe Campaign中設定的觸發器，忽略其他觸發器。 觸發器必須預先從Analytics產生並推送至管道。
 也可以使用萬用字元設定選項，以擷取所有觸發程式，不論名稱為何。

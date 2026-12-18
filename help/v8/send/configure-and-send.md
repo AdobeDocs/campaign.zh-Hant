@@ -5,6 +5,7 @@ feature: Email
 role: User
 level: Beginner
 exl-id: 36033255-1e75-41c1-9816-126777f7330a
+version: Campaign v8, Campaign Classic v7
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -19,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1440'
+source-wordcount: '1473'
 ht-degree: 7%
 ---
 # 設定並傳送傳遞 {#configure-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定傳遞優先順序、使用多個批次傳送、確認傳遞及排程傳送，以便平衡負載並避免過度索取母體。
+
+>[!ENDSHADEBOX]
 
 存取傳遞參數以設定更多設定，並定義如何傳送訊息。 您可以定義傳遞[優先順序](#delivery-priority)、設定[波段](#sending-using-multiple-waves)，並測試您的傳遞傳送。 完成此設定後，您可以依照[確認傳遞](#confirm-delivery)中所述來確認傳送。 然後立即傳送訊息，或根據傳遞[排程](#schedule-delivery-sending)傳送訊息。
 
@@ -54,7 +61,7 @@ ht-degree: 7%
 >
 >* 此選項不得在中間來源中設定。
 >
->* 在[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/configure-delivery-settings.html?lang=zh-Hant#smtp-relay){target="_blank"}中進一步瞭解SMTP伺服器組態。
+>* 在[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/additional-configurations/configure-delivery-settings.html#smtp-relay){target="_blank"}中進一步瞭解SMTP伺服器組態。
 
 ## 使用多個波段傳送 {#sending-using-multiple-waves}
 

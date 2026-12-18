@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '688'
 ht-degree: 1%
 ---
 # 使用案例：針對線上調查的回答顯示報告{#use-case-displaying-report-on-answers-to-an-online-survey}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立工作流程，以收集清單中的意見調查答案、從清單建立Cube，以及建立包含樞紐分析表的報表，以便檢視答案的劃分。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

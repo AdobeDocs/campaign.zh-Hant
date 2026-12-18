@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '424'
 ht-degree: 1%
 ---
 # 結構描述特性{#schema-characteristics}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定檢視屬性，並強制使用資料表和資料行的SQL名稱，然後宣告索引欄位，以便在從使用者端主控台排序清單的記錄時，獲得更好的效能。
+
+>[!ENDSHADEBOX]
 
 參照現有表格的綱要特性如下：
 

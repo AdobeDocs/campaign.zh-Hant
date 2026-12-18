@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '467'
-ht-degree: 2%
+source-wordcount: '508'
+ht-degree: 1%
 ---
 # 傳送個人化警示給營運商{#sending-personalized-alerts-to-operators}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何將查詢母體儲存至執行個體變數、測試母體計數以及設定警示活動，以便在傳送給運運算元的警示中包含目標母體的欄位。
+
+>[!ENDSHADEBOX]
 
 在此範例中，我們想傳送警報給運運算元，該警報會包含開啟電子報但未點按其中所含連結的設定檔名稱。
 

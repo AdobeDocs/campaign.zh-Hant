@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1786'
+source-wordcount: '1820'
 ht-degree: 1%
 ---
 # 自訂多維度資料集{#cube-custom}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用資料量化、使用彙總，以及定義與自訂多維資料庫中的計量，以簡化資料顯示並處理大量資料。
+
+>[!ENDSHADEBOX]
 
 ## 資料量化 {#data-binning}
 
@@ -77,7 +83,7 @@ Adobe Campaign也提供自動量化的輔助程式：值可以細分為N個群�
 若要建立此型別的值量化，請套用下列步驟：
 
 1. 建立新維度並啟用量化。
-1. 選取&#x200B;**[!UICONTROL Dynamically link the values to an enumeration]**&#x200B;選項並選取相符的列舉。
+1. Select **[!UICONTROL Dynamically link the values to an enumeration]**&#x200B;選項並選取相符的列舉。
 
    ![將值動態連結至選取的列舉選項，並開啟可用的列舉清單。](assets/cube-link-to-enum.png)
 
@@ -153,7 +159,7 @@ Adobe Campaign也提供網域列舉，可讓您顯示資料庫中所有連絡人
 
 1. 按一下Cube的&#x200B;**[!UICONTROL Aggregates]**&#x200B;標籤，然後按一下&#x200B;**[!UICONTROL Add]**&#x200B;按鈕。
 1. 輸入彙總的標籤，然後新增要計算的維度。
-1. 選取維度和層級。 對每個維度和每個層級重複此程式。
+1. Select維度和層級。 對每個維度和每個層級重複此程式。
 1. 按一下&#x200B;**[!UICONTROL Workflow]**&#x200B;索引標籤以建立彙總工作流程。
 
    * **[!UICONTROL Scheduler]**&#x200B;活動可讓您定義計算更新的頻率。 排程器在[設定排程器活動](../../automation/workflow/scheduler.md#configuring-scheduler-activity)中有詳細說明。
@@ -241,9 +247,9 @@ Adobe Campaign也提供網域列舉，可讓您顯示資料庫中所有連絡人
 
    ![報表工具列的「每個公司的使用者端」樞紐分析表上方有反白顯示的「新增篩選器」圖示。](assets/cube_add_filter.png)
 
-1. 選取篩選器關注的維度
+1. Select此篩選器所關注的維度
 
-1. 選取篩選型別及其精確度等級。
+1. Select篩選型別及其精確度等級。
 
    ![新增包含核取方塊的篩選對話方塊，以選取要保留的值範圍，例如年齡範圍。](assets/cube_ceate_filter.png)
 

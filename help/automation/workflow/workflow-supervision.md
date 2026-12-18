@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '772'
+source-wordcount: '813'
 ht-degree: 0%
 ---
 # 使用案例：監督您的工作流程{#supervising-workflows}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用JavaScript查詢、測試活動和傳遞範本建立監視工作流程，以便您可以監視暫停、停止或發生錯誤的工作流程，並傳送訊息給主管。
+
+>[!ENDSHADEBOX]
 
 此使用案例詳細說明如何建立工作流程，以讓您監視一組「已暫停」、「已停止」或「發生錯誤」的工作流程的狀態。
 

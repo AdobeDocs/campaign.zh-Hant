@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '154'
+source-wordcount: '190'
 ht-degree: 3%
 ---
 # 執行設定{#execution-settings}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何根據優先順序排程低活動時間的模擬，並在日誌中記錄SQL查詢，以最佳化Adobe Campaign效能並偵測可能的故障。
+
+>[!ENDSHADEBOX]
 
 建立模擬時，您可以視需要指定執行設定。 這些設定可讓您在活動較少期間根據其優先順序執行模擬，或在記錄中記錄SQL查詢。 此階段為選填。
 

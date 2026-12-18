@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3138'
+source-wordcount: '3171'
 ht-degree: 0%
 ---
 # 新增欄位至網路表單{#adding-fields-to-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何新增輸入欄位、下拉式清單、核取方塊、選項按鈕、格線和註解字元至網路表單，讓使用者輸入資訊並選取選項。
+
+>[!ENDSHADEBOX]
 
 在Web表單中，欄位可讓使用者輸入資訊並選取選項。 網路表單可提供輸入欄位、選擇欄位、靜態和進階內容（字幕、訂閱等）。
 

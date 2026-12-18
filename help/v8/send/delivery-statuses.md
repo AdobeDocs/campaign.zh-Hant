@@ -35,12 +35,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '606'
 ht-degree: 4%
 ---
 # 傳遞狀態 {#delivery-statuses}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何讀取傳遞狀態，並找出傳遞保持擱置狀態的原因，以便您監視傳送是否成功。
+
+>[!ENDSHADEBOX]
 
 傳送傳送後，傳送控制面板會顯示狀態，讓您監視傳送是否成功。 可能的狀態會在下節中詳細說明。
 
@@ -122,7 +128,7 @@ ht-degree: 4%
 
   在&#x200B;**[!UICONTROL NmsOperation_LimitConcurrency]**&#x200B;選項中定義同時行銷活動的限制。 預設值為 10。
 
-  身為「受管理的Cloud Services」使用者，您可以視需要使用Adobe調整此限制。 在[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=zh-Hant){target="_blank"}中進一步瞭解選項。
+  身為Managed Cloud Services使用者，您可以視需要使用Adobe調整此限制。 在[Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html){target="_blank"}中進一步瞭解選項。
 
 * **資源可用性問題**
 
@@ -130,7 +136,7 @@ ht-degree: 4%
 
 >[!NOTE]
 >
->身為Campaign v8受管理的Cloud Services使用者，MTA基礎架構會由Adobe監控和管理。 如果您持續遇到傳送擱置的問題，請聯絡Adobe客戶服務。
+>身為Campaign v8 Managed Cloud Services使用者，MTA基礎架構會由Adobe監控和管理。 如果您持續遇到傳送擱置的問題，請聯絡Adobe客戶服務。
 
 **相關主題：**
 

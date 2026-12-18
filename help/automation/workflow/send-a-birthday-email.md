@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1036'
-ht-degree: 2%
+source-wordcount: '1074'
+ht-degree: 1%
 ---
 # 傳送生日電子郵件{#sending-a-birthday-email}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面：**&#x200B;瞭解如何識別目前日期為生日的收件者，包括2月29日出生的收件者，並建立循環傳遞，以便在收件者的生日當天傳送電子郵件給他們。
+
+>[!ENDSHADEBOX]
 
 此使用案例說明如何計畫於收件者生日當天傳送定期電子郵件給收件者清單。
 

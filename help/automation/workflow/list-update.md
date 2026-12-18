@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '573'
 ht-degree: 1%
 ---
 # 清單更新{#list-update}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何在收件者清單中儲存母體、使用計算名稱建立清單，以及將其清除或新增到清單中，以便在每次更新時控制清單的內容。
+
+>[!ENDSHADEBOX]
 
 **清單更新**&#x200B;活動會將轉換中指定的母體儲存在收件者清單中。
 
@@ -92,4 +96,4 @@ ht-degree: 1%
 
 >[!VIDEO](https://video.tv.adobe.com/v/25602/quality=12)
 
-[此處](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=zh-Hant){target="_blank"}提供其他Campaign操作說明影片。
+[此處](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}提供其他Campaign操作說明影片。

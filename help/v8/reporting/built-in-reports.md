@@ -5,6 +5,7 @@ feature: Reporting
 role: User
 level: Beginner
 exl-id: b63e6905-3bd4-4de4-9e7e-7638e5fc1192
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RhCg7xBGV7zT23x2WGHFHDPhk3mYF9YB8GPqWLI5Hcs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -30,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1322'
+source-wordcount: '1357'
 ht-degree: 1%
 ---
 # Adobe Campaign內建報告 {#ootb-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從Campaign首頁和[報告]索引標籤開啟內建報告，並瞭解資料新鮮度和電子郵件傳遞率，以便您可以快速存取傳遞資料。
+
+>[!ENDSHADEBOX]
 
 此頁面提供Adobe Campaign內建報告的清單、其內容與內容。 Adobe Campaign提供一系列內建報表，使用者可在使用者端主控台或網際網路瀏覽器中存取。
 
@@ -48,7 +55,7 @@ ht-degree: 1%
 
 首頁上提供主要報表的清單，可讓您快速存取傳遞資料。 您可以視需要變更此清單。 您也可以瞭解如何將自己的報告新增至「**[!UICONTROL Reports]**」索引標籤。
 
-如需這些自訂設定的詳細資訊，請參閱[設定報表存取權](configuring-access-to-the-report.md)。 正在編輯之報告上的其他可能動作已在報告[&#128279;](actions-on-reports.md)上的動作中詳細說明。
+如需這些自訂設定的詳細資訊，請參閱[設定報表存取權](configuring-access-to-the-report.md)。 正在編輯之報告上的其他可能動作已在報告](actions-on-reports.md)上的[動作中詳細說明。
 
 
 ## 存取內建報吿 {#access-ootb-reports}

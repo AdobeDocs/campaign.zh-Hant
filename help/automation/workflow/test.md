@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '210'
+source-wordcount: '243'
 ht-degree: 3%
 ---
 # 測試{#test}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何在測試活動中定義條件為JavaScript運算式，並在初始化指令碼中計算結果，以便在不同的條件下重複使用結果。
+
+>[!ENDSHADEBOX]
 
 **Test**&#x200B;型別活動會啟動滿足與其相關的條件的第一個轉變。 如果未滿足任何條件，且已啟動&#x200B;**[!UICONTROL Use the default fork]**&#x200B;選項，則將啟動預設轉變。
 

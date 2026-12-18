@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '128'
-ht-degree: 3%
+source-wordcount: '165'
+ht-degree: 2%
 ---
 # 行銷活動工作流程 {#campaign-workflows}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從行銷活動的Targeting和workflows標籤建立工作流程，並在行銷活動工作流程節點中找到它們，以便您為所有可用頻道建立和設定傳送。
+
+>[!ENDSHADEBOX]
 
 對於每個行銷活動，您可以建立要從&#x200B;**[!UICONTROL Targeting and workflows]**&#x200B;索引標籤執行的工作流程。 這些工作流程是行銷活動專屬的。
 

@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Security
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '869'
+source-wordcount: '899'
 ht-degree: 6%
 ---
 # 報告最佳實務{#best-practices-reporting}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何分析您的報告需求，然後最佳化資料量、查詢和效能，以便您可以改善報告的建立、使用和永續性。
+
+>[!ENDSHADEBOX]
 
 ## 分析您的需求{#analyzing-needs}
 
@@ -60,7 +64,7 @@ ht-degree: 6%
    * 探索資料庫中的資料並定義測量。 若要了解詳細資訊，請參閱[本章節](gs-cubes.md)
    * 新增指標至現有報表。 若要了解詳細資訊，請參閱[本章節](custom-reports.md)
    * 檢視資料庫中的資料。 若要了解詳細資訊，請參閱[本章節](about-descriptive-analysis.md)
-   * 建立新的傳遞報告。 在本節[&#128279;](custom-reports.md)瞭解更多，
+   * 建立新的傳遞報告。 在本節](custom-reports.md)瞭解更多[，
    * 從Adobe Campaign資料庫匯出資料(透過工作流程，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} （Campaign v8檔案）
    * 建立樞紐分析表。 若要了解詳細資訊，請參閱[本章節](creating-a-table.md#creating-a-breakdown-or-pivot-table)
    * 探索彙總的資料。 若要了解詳細資訊，請參閱[本章節](gs-cubes.md)
@@ -126,7 +130,7 @@ if(string(ctx@_historyId)!==""))
 
   若要快速尋找已編制索引的欄位，請檢視Adobe Campaign介面中的欄名稱：如果已為欄位編制索引，則排序箭頭會以紅色加底線。
 
-  如需索引的詳細資訊，請參閱[本區段](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}。
+  如需索引的詳細資訊，請參閱[本區段](https://experienceleague.adobe.com/en/docs/campaign-classic/using/configuring-campaign-classic/data-model/data-model-best-practices#indexes){target="_blank"}。
 
 * 請確定報表可擴充：資料量可能會隨著時間大幅增加。
 

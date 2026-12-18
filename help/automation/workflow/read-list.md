@@ -25,12 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '621'
+source-wordcount: '663'
 ht-degree: 0%
 ---
 # 讀取清單{#read-list}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用讀取清單活動，將清單中的資料複製到工作流程工作表中，篩選該清單並從傳遞目標排除電子郵件地址，以便在整個工作流程中使用資料。
+
+>[!ENDSHADEBOX]
 
 在工作流程中處理的資料可能來自已預先準備資料或將其結構化的清單（在先前的細分或檔案上傳後）。
 

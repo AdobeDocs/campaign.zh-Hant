@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '507'
+source-wordcount: '546'
 ht-degree: 1%
 ---
 # 子工作流程{#sub-workflow}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用Jump活動建立子工作流程、從主要工作流程呼叫它，並檢閱執行後會發生什麼情況，以便在使用簡化介面時可以使用複雜的工作流程。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Sub-workflow]**&#x200B;活動可讓您觸發另一個工作流程的執行，並復原結果。 此活動可讓您使用複雜的工作流程，同時使用簡化的介面。
 

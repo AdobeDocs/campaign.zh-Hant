@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1298'
+source-wordcount: '1331'
 ht-degree: 1%
 ---
 # 表單轉譯{#form-rendering}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何選取轉譯範本、自訂版面、頁首及頁尾、定義控制項設定，以及從現有表單匯入元素，以建立可重複使用區塊的程式庫。
+
+>[!ENDSHADEBOX]
 
 ## 選取表單轉譯範本 {#selecting-the-form-rendering-template}
 
@@ -62,7 +66,7 @@ ht-degree: 1%
 
 **[!UICONTROL Page headers]**&#x200B;和&#x200B;**[!UICONTROL Page footers]**&#x200B;區段的每一行都對應至HTML頁面中的一行。 按一下&#x200B;**[!UICONTROL Add]**&#x200B;以建立新行。
 
-選取現有的行，然後按一下&#x200B;**[!UICONTROL Detail]**&#x200B;按鈕以個人化它。
+Select現有的一行，然後按一下「**[!UICONTROL Detail]**」按鈕以個人化它。
 
 ![頁面標題詳細資訊對話方塊，包含頁面配置、框線與字型標籤，以及左右區域內容。](assets/s_ncs_admin_survey_render_edit_header_detail.png)
 
@@ -188,7 +192,7 @@ ht-degree: 1%
 
    ![頁面編輯器工具列上反白顯示[匯入現有區塊]按鈕。](assets/s_ncs_admin_survey_import_block.png)
 
-1. 選取包含要匯入欄位的Web表單，然後選擇要匯入的容器和欄位。
+1. Select包含要匯入的欄位的Web表單，並選擇要匯入的容器和欄位。
 
    ![使用來源Web應用程式匯入現有的區塊對話方塊，以及已檢查要匯入的區塊。](assets/s_ncs_admin_survey_import_block_selection.png)
 

@@ -30,20 +30,24 @@ topic_v2:
     internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '462'
-ht-degree: 3%
+source-wordcount: '496'
+ht-degree: 2%
 ---
 # 報吿屬性{#properties-of-the-report}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何編輯一般屬性、控制存取權、翻譯報告，以及個人化HTML呈現和錯誤頁面，以便您可以設定報告以符合您的需求。
+
+>[!ENDSHADEBOX]
 
 您可以完全個人化並設定報表，以符合您的需求。 若要這麼做，請編輯其屬性。 透過活動序列圖表上方的&#x200B;**[!UICONTROL Properties]**&#x200B;按鈕存取報告屬性。
 
 ![](assets/s_ncs_advuser_report_properties_01.png)
 
-一般屬性說明如下。 在&#x200B;**[!UICONTROL Parameters]**、**[!UICONTROL Variables]**&#x200B;和&#x200B;**[!UICONTROL Scripts]**&#x200B;索引標籤中設定的進階功能在此區段[&#128279;](advanced-functionalities.md)中說明。
+一般屬性說明如下。 在&#x200B;**[!UICONTROL Parameters]**、**[!UICONTROL Variables]**&#x200B;和&#x200B;**[!UICONTROL Scripts]**&#x200B;索引標籤中設定的進階功能在此區段](advanced-functionalities.md)中說明[。
 
 ## 一般屬性 {#overall-properties}
 
@@ -69,7 +73,7 @@ ht-degree: 3%
 
 * **[!UICONTROL Anonymous access]**：此選項可啟用報表的無限制存取。 但是，無法進行任何操作。
 
-  「webapp」技術運運算元的許可權用於顯示報表元素。 在本節[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}瞭解更多。
+  「webapp」技術運運算元的許可權用於顯示報表元素。 在本節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/native/access-management-operators){target="_blank"}瞭解更多[。
 
 * **[!UICONTROL Access control]**：此選項可讓Adobe Campaign運運算元在登入後存取它。
 * **[!UICONTROL Specific account]**：此選項可讓您使用在&#x200B;**[!UICONTROL Operator]**&#x200B;欄位中選取之運運算元的許可權來執行報告。
@@ -86,7 +90,7 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->如需Campaign網頁本地化的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} （Campaign v8檔案）。
+>如需Campaign網頁本地化的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} （Campaign v8檔案）。
 
 ## 個人化HTML呈現 {#personalizing-html-rendering}
 

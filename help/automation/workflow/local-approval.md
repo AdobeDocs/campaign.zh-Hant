@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
+source-wordcount: '861'
 ht-degree: 2%
 ---
 # 本地核准{#local-approval}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定目標核准通知和傳遞回饋意見報告的本機核准活動，以及核准工作流程傳遞，以便在傳送傳遞前設定收件者核准程式。
+
+>[!ENDSHADEBOX]
 
 整合至目標定位工作流程後，**[!UICONTROL Local approval]**&#x200B;活動可讓您在傳送傳遞前設定收件者核准程式。
 

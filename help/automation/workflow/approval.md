@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '609'
+source-wordcount: '646'
 ht-degree: 0%
 ---
 # 核准{#approval}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何將核准工作指派給操作者、自訂他們收到的訊息，以及定義可能的答案，以便讓工作流程在等待回覆時執行其他工作。
+
+>[!ENDSHADEBOX]
 
 **核准**&#x200B;任務需要運運算元的參與。 操作員會獲得一項任務，且可以透過電子郵件、使用電子郵件訊息中連結的網頁或透過主控台進行回應。
 

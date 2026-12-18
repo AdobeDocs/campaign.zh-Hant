@@ -33,16 +33,22 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1578'
+source-wordcount: '1613'
 ht-degree: 2%
 ---
 # 建立LINE傳遞
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定LINE頻道、建立傳遞、定義內容型別和存取報告，以便您可以傳送LINE訊息並評估傳遞的成效。
+
+>[!ENDSHADEBOX]
+
 LINE 是免費應用程式，可傳送即時訊息、進行語音與視訊通話，適用所有行動裝置與個人電腦。 您可以使用Adobe Campaign傳送LINE訊息。
 
-[!DNL LINE]也可以與交易式訊息模組結合，以在消費者行動裝置上安裝的[!DNL LINE]應用程式上傳送即時訊息。 如需詳細資訊，請參閱Campaign Classic v7檔案中的此[頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line)。
+[!DNL LINE]也可以與交易式訊息模組結合，以在消費者行動裝置上安裝的[!DNL LINE]應用程式上傳送即時訊息。 如需詳細資訊，請參閱Campaign Classic v7檔案中的此[頁面](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line)。
 
 ![LINE應用程式交談顯示從商店帳戶收到的文字訊息](assets/line_message.png)
 
@@ -120,7 +126,7 @@ LINE 是免費應用程式，可傳送即時訊息、進行語音與視訊通話
 
    ![在Campaigns索引標籤中傳遞清單，其建立按鈕反白顯示](assets/line_message_07.png)
 
-1. 選取&#x200B;**[!UICONTROL LINE V2 delivery]**&#x200B;傳遞範本。
+1. Select **[!UICONTROL LINE V2 delivery]**&#x200B;傳遞範本。
 
    ![已選取LINE V2傳遞範本的新傳遞對話方塊](assets/line_message_01.png)
 
@@ -140,7 +146,7 @@ LINE 是免費應用程式，可傳送即時訊息、進行語音與視訊通話
 
 1. 選擇您要直接鎖定[!DNL LINE]位訂閱者，或根據其[!DNL LINE]訂閱鎖定使用者，然後按一下&#x200B;**[!UICONTROL Next]**。 在此範例中，我們選取&#x200B;**[!UICONTROL By LINE V2 subscription]**。
 
-1. 在&#x200B;**[!UICONTROL Folder]**&#x200B;下拉式清單中選取&#x200B;**[!UICONTROL Line-V2]**，然後選取您的[!DNL LINE]服務。 按一下&#x200B;**[!UICONTROL Finish]**，然後按&#x200B;**[!UICONTROL Ok]**，開始個人化您的傳遞。
+1. 在&#x200B;**[!UICONTROL Folder]**&#x200B;下拉式清單中的Select **[!UICONTROL Line-V2]**，然後是您的[!DNL LINE]服務。 按一下&#x200B;**[!UICONTROL Finish]**，然後按&#x200B;**[!UICONTROL Ok]**，開始個人化您的傳遞。
 
    ![目標專案對話方塊，其中有LINE-V2資料夾及選取的LINESVC服務](assets/line_message_10.png)
 

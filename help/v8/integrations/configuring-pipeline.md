@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
+source-wordcount: '916'
 ht-degree: 2%
 ---
 # 設定管道 {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立Adobe Developer專案、設定管道選項和Consumer引數，以及驗證設定，好讓傳送電子郵件的行銷活動工作流程使用觸發器進行目標定位。
+
+>[!ENDSHADEBOX]
 
 在執行個體設定檔案中設定驗證引數，例如，客戶ID、私密金鑰和驗證端點。
 
@@ -56,7 +62,7 @@ ht-degree: 2%
 開始此設定前，請檢查您是否擁有：
 
 * Adobe Developer專案
-* 有效的組織ID — 若要尋找您的組織ID，請參閱[此頁面](https://experienceleague.adobe.com/zh-hant/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
+* 有效的組織ID — 若要尋找您的組織ID，請參閱[此頁面](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#concept_EA8AEE5B02CF46ACBDAD6A8508646255){_blank}
 * 開發人員對貴組織的存取權
 * Adobe Analytics中的有效觸發器設定
 
@@ -66,7 +72,7 @@ ht-degree: 2%
 
 您必須使用用於觸發器整合的Adobe Developer帳戶權杖來啟用組織。
 
-在[此頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}中瞭解如何建立您的Adobe技術帳戶。 請注意，將API新增至Adobe Developer認證時，您必須選取&#x200B;**[!UICONTROL Adobe Analytics]**。
+在[此頁面](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"}中瞭解如何建立您的Adobe技術帳戶。 請注意，將API新增至Adobe Developer認證時，您必須選取&#x200B;**[!UICONTROL Adobe Analytics]**。
 
 ## 步驟2：設定管道選項 {#configuring-nmspipeline}
 

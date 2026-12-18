@@ -19,12 +19,18 @@ subfeature_v2:
     internal-label: Workflows
   - id: ff84ab2f-a7c2-4ced-a3c8-5113f4348d99
     internal-label: Targeting Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 2%
+source-wordcount: '374'
+ht-degree: 1%
 ---
 # 聯合{#union}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將數個查詢的結果與Union活動結合、選擇Keys only調解方法，並限制最終母體的大小，以便您可以將結果群組在單一目標中。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Union]**&#x200B;會將數個入站活動的結果群組在單一目標中。 建立目標時會收到所有結果：因此，必須完成所有先前的活動才能執行聯合。
 

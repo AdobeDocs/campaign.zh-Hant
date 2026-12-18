@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2392'
+source-wordcount: '2431'
 ht-degree: 1%
 ---
 # 使用篩選器{#create-filters}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用預先定義的篩選器、快速篩選器和進階篩選器，讓您能夠快速存取定義的子集、在特定欄位上建立自訂篩選器，以及儲存並與其他Campaign使用者共用進階篩選器。
+
+>[!ENDSHADEBOX]
 
 資料篩選是將資料集縮小至符合特定條件的那些記錄的程式。 然後可將此子集用於目標動作（例如更新或建立對象）或分析。
 
@@ -121,7 +127,7 @@ Adobe Campaign中有以下型別的篩選器：
 >
 >對於所有其他資料清單，預先定義的篩選器會儲存在&#x200B;**[!UICONTROL Administration > Configuration > Predefined filters]**&#x200B;節點中。
 
-選取要顯示其定義的篩選器。
+Select篩選器以顯示其定義。
 
 ![總管中的預先定義篩選器節點已選取[已開啟]篩選器，且已顯示其篩選器條件](assets/predefined-filter-list.png)
 
@@ -263,7 +269,7 @@ Adobe Campaign中有以下型別的篩選器：
 
 1. 取消勾選目前預設預先定義篩選的相同選項。
 1. 按一下&#x200B;**[!UICONTROL Save]**&#x200B;以套用篩選。
-1. 瀏覽至收件者資料夾，然後按一下目前篩選器右側的&#x200B;**[!UICONTROL Remove this filter]**&#x200B;圖示：新的預設篩選器可供使用。
+1. 瀏覽至收件者資料夾，然後按一下目前篩選器右側的&#x200B;**[!UICONTROL Remove this filter]**圖示：新的預設篩選器可供使用。
    ![收件者清單，包含依訂閱預設的篩選器及其服務欄位下拉式清單](assets/updated-default-filter.png)
 
 
@@ -287,7 +293,7 @@ Adobe Campaign中有以下型別的篩選器：
 
    ![語言等於英文篩選器的收件者清單已新增至清單上方](assets/quick-filter-above-list.png)
 
-1. 選取篩選選項。
+1. Select篩選器選項。
 1. 如有需要，請使用篩選器右側的灰色圖示將其移除。
 1. 您可以結合篩選器來調整篩選器。
 
@@ -300,7 +306,7 @@ Adobe Campaign中有以下型別的篩選器：
 
    ![收件者清單，在清單右下角有[設定清單]圖示](assets/configure-list.png)
 
-1. 選取要顯示的欄，例如收件者的年齡，然後按一下[確定]。**&#x200B;**
+1. Select要顯示的欄，例如收件者的年齡，然後按一下&#x200B;**確定**。
 
    ![列出設定對話方塊，其中的Age欄位已新增至輸出資料行](assets/add-age-column.png)
 
@@ -407,9 +413,9 @@ Adobe Campaign中有以下型別的篩選器：
 
 瞭解如何在這些端對端範例中建置進階查詢：
 
-* 瞭解如何在[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html?lang=zh-Hant){target="_blank"}中鎖定簡單的收件者屬性。
-* 瞭解如何在[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/query-many-to-many-relationship.html?lang=zh-Hant){target="_blank"}中篩選過去7天期間未聯絡的收件者。
-* 瞭解如何在[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html?lang=zh-Hant){target="_blank"}中復原Active帳戶可篩選的運運算元清單。
+* 瞭解如何在[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html){target="_blank"}中鎖定簡單的收件者屬性。
+* 瞭解如何在[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/query-many-to-many-relationship.html){target="_blank"}中篩選過去7天期間未聯絡的收件者。
+* 瞭解如何在[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html){target="_blank"}中復原Active帳戶可篩選的運運算元清單。
 * 瞭解如何在[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/send-a-birthday-email.html?lang=zh-Hant){target="_blank"}中建立生日電子郵件對象。
 
 

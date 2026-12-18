@@ -19,12 +19,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1168'
+source-wordcount: '1205'
 ht-degree: 0%
 ---
 # 管理答案{#managing-answers}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在封存的欄位中儲存收集的答案、封存原始答案以及指派分數，以便您可以儲存所收集答案的原始復本，並在測試或指令碼中使用分數。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -76,7 +82,7 @@ ht-degree: 0%
 
 若要將不同型別的合約儲存在一個欄位中，請建立&#x200B;**[!UICONTROL Text]**&#x200B;輸入欄位並選取&#x200B;**[!UICONTROL Store answers to a question]**&#x200B;選項。
 
-按一下&#x200B;**[!UICONTROL New field...]**&#x200B;連結，然後輸入欄位內容。 選取&#x200B;**[!UICONTROL Multiple values]**&#x200B;選項，以儲存數個值。
+按一下&#x200B;**[!UICONTROL New field...]**&#x200B;連結，然後輸入欄位內容。 Select **[!UICONTROL Multiple values]**&#x200B;選項可啟用數個要儲存的值。
 
 ![為選取多重值選項的合約建立新的封存欄位對話方塊。](assets/s_ncs_admin_survey_storage_multi_ex1.png)
 
@@ -112,7 +118,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->針對其他型別的欄位，語法在[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"} （Campaign v8檔案）中有詳細說明。
+>針對其他型別的欄位，語法在[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/query/query-editor){target="_blank"} （Campaign v8檔案）中有詳細說明。
 
 ### 儲存設定 {#storage-settings}
 

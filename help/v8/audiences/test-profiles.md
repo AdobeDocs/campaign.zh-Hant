@@ -5,6 +5,7 @@ feature: Audiences, Profiles, Seed Address, Proofs
 role: User
 level: Beginner
 exl-id: 878b5963-100c-4dd7-97a0-c59a62c493b1
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/nyvDFDlFE4SS0MQrYlynmBvDcOQHL8U6Bed606p6mpE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -42,12 +43,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '920'
+source-wordcount: '955'
 ht-degree: 2%
 ---
 # 建立和管理測試輪廓 {#create-test-profiles}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立種子地址和種子地址範本，並將其新增至傳遞和行銷活動，以便在傳送傳遞之前預覽和測試個人化和呈現。
+
+>[!ENDSHADEBOX]
 
 ## 什麼是種子地址？ {#gs-seeds}
 

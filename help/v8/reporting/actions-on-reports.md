@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '572'
+source-wordcount: '606'
 ht-degree: 2%
 ---
 # 針對報吿的動作{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何以Excel、PDF或OpenOffice格式匯出報表、列印報表，以及建立報表封存檔，以便您在不同期間都能檢視報表。
+
+>[!ENDSHADEBOX]
 
 檢視報表時，工具列可讓您執行特定數量的動作。 下文將詳述這些內容。
 
@@ -102,9 +106,9 @@ document.nl_waitBeforeRender = true;
 
 若要套用對組態所做的變更，必須重新啟動&#x200B;**nlserver**&#x200B;服務。
 
-若要進一步瞭解&#x200B;**serverConf.xml**&#x200B;檔案，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}。
+若要進一步瞭解&#x200B;**serverConf.xml**&#x200B;檔案，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}。
 
-若要進一步瞭解&#x200B;**nlserver**&#x200B;服務，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}。
+若要進一步瞭解&#x200B;**nlserver**&#x200B;服務，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}。
 
 ## 列印報表 {#printing-a-report}
 

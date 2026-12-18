@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '428'
-ht-degree: 3%
+source-wordcount: '461'
+ht-degree: 2%
 ---
 # 追蹤網站應用程式{#translating-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何在DCE中標示HTML區塊、收集要翻譯的字串，以及翻譯和核准這些區塊，以便您可以選取想要的語言來預覽翻譯。
+
+>[!ENDSHADEBOX]
 
 您可以翻譯使用Adobe Campaign數位內容編輯器(DCE)建立的網頁應用程式頁面。
 
@@ -44,7 +48,7 @@ ht-degree: 3%
 
    ![網頁應用程式編輯器，其頁面活動在預先載入、頁面、儲存、結束流程中反白顯示](assets/dce_translation_3.png)
 
-1. 選取HTML區塊。
+1. Select和HTML區塊。
 1. 在右側的引數區塊中，**[!UICONTROL Localization]**&#x200B;選項可讓您標幟所選區塊的內容。 依預設，僅翻譯頁面標題。
 
    ![封鎖具有本地化區段的選項，並反白顯示其[翻譯是/否]切換按鈕](assets/dce_translation_1.png)

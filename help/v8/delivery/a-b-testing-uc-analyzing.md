@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '105'
+source-wordcount: '144'
 ht-degree: 2%
 ---
 # AB測試：分析結果 {#step-8--analyzing-the-result}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何檢查每個測試傳遞目標定位的收件者、檢視其是否已開啟，以及與其他傳遞進行比較，以便您找出哪些內容用於最終傳遞。
+
+>[!ENDSHADEBOX]
 
 傳送測試傳送後，您可以檢查傳送給哪些收件者，以及是否已開啟這些收件者。
 

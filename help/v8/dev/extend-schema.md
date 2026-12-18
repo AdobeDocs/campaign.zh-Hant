@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '386'
 ht-degree: 1%
 ---
 # 擴充綱要{#extend-schemas}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立擴充功能綱要、更新資料庫結構並調整輸入表單，以便您可以自訂Campaign資料模型以符合實作需求。
+
+>[!ENDSHADEBOX]
 
 身為技術使用者，您可以自訂Campaign資料模型以符合實作需求：新增元素至現有結構描述、修改結構描述中的元素或刪除元素。
 

@@ -31,12 +31,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1984'
+source-wordcount: '2020'
 ht-degree: 7%
 ---
 # 全域報告 {#global-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從[報告]索引標籤開啟全域報告、讀取報告（例如[傳遞]輸送量和[使用者]活動），以及使用[訂閱]追蹤，以便您監視傳遞活動和訂閱。
+
+>[!ENDSHADEBOX]
 
 這些報表會說明整個資料庫中的資料活動。 若要檢視報告儀表板，請前往&#x200B;**[!UICONTROL Reports]**&#x200B;標籤。
 
@@ -74,7 +80,7 @@ Adobe Campaign首頁的![報告標籤，顯示具有報告圖磚的全域報告�
 
 >[!NOTE]
 >
->您也可以使用[控制面板](https://experienceleague.adobe.com/docs/control-panel/using/sftp-management/sftp-storage-management.html?lang=zh-Hant){target="_blank"}監視每小時傳送的傳遞數目。
+>您也可以使用[控制面板](https://experienceleague.adobe.com/docs/control-panel/using/sftp-management/sftp-storage-management.html){target="_blank"}監視每小時傳送的傳遞數目。
 >
 >所有管理員使用者都可存取控制面板。 授予使用者管理員存取權限的步驟已詳載於[本頁](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/managing-permissions.html?lang=zh-Hant#discover-control-panel){target="_blank"}中。
 >
@@ -278,7 +284,7 @@ The following indicators are used:
 
 ![訂閱追蹤報告，包含訂閱表及訂閱演變曲線的整體演化](assets/service-report.png)
 
-按一下首頁或總管的&#x200B;**[!UICONTROL Profiles and targets > Services and subscriptions]**&#x200B;節點，即可顯示訂閱的連結。 選取所需的訂閱，然後按一下&#x200B;**[!UICONTROL Reports]**&#x200B;標籤。 **[!UICONTROL Subscriptions tracking]**&#x200B;報告預設為可用。 它可讓您檢視一段時間內的訂閱和取消訂閱趨勢以及熟客率。 您可以透過下拉式清單設定此資料的表示方式。 按一下&#x200B;**[!UICONTROL Refresh]**&#x200B;以驗證選取的組態。
+按一下首頁或總管的&#x200B;**[!UICONTROL Profiles and targets > Services and subscriptions]**&#x200B;節點，即可顯示訂閱的連結。 Select所需的訂閱，然後按一下「**[!UICONTROL Reports]**」標籤。 **[!UICONTROL Subscriptions tracking]**&#x200B;報告預設為可用。 它可讓您檢視一段時間內的訂閱和取消訂閱趨勢以及熟客率。 您可以透過下拉式清單設定此資料的表示方式。 按一下&#x200B;**[!UICONTROL Refresh]**&#x200B;以驗證選取的組態。
 
 如需詳細資訊，請參閱[在Campaign](../start/subscriptions.md)中管理訂閱和取消訂閱。
 

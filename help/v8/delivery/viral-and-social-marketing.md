@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '580'
-ht-degree: 2%
+source-wordcount: '621'
+ht-degree: 1%
 ---
 # 病毒式行銷及社交行銷{#viral-and-social-marketing}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增社交網路共用連結、設定訊息轉寄給朋友，以及追蹤社交網路共用，讓您能夠讓傳遞收件者或網站訪客與其網路共用資訊。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您設定鼓勵病毒式行銷的工具。
 
@@ -108,7 +114,7 @@ Adobe Campaign可讓您設定鼓勵病毒式行銷的工具。
    >
    >可調整此設定。 若要這麼做，您必須修改儲存在&#x200B;**[!UICONTROL Resources > Online > Web applications]**&#x200B;節點中的&#x200B;**收件者訂閱**&#x200B;網頁應用程式。
    >
-   >如需Web應用程式的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"} （Campaign v8檔案）。
+   >如需Web應用程式的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"} （Campaign v8檔案）。
 
    驗證後，系統會將確認訊息傳送給他們：只有當他們在確認訊息中啟用連結時，他們才會永久註冊。 此訊息是根據&#x200B;**[!UICONTROL Registration confirmation]**&#x200B;範本建立的，該範本儲存在&#x200B;**[!UICONTROL Administration > Campaign management > Technical delivery templates]**&#x200B;節點中。
 

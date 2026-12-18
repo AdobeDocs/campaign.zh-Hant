@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '822'
+source-wordcount: '854'
 ht-degree: 1%
 ---
 # 使用分項清單 {#enumerations}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用列舉型別並設定別名清除，以便您可以標準化欄位值，讓資料輸入更一致並簡化查詢。
+
+>[!ENDSHADEBOX]
 
 分項清單（也稱為分項清單）是預先定義的值清單，可用於填寫某些欄位。 列舉有助於標準化欄位值，使資料輸入更一致並簡化查詢。
 
@@ -102,14 +108,14 @@ ht-degree: 1%
 
    ![將值轉換為別名](assets/convert-into-aliases.png)
 
-1. 選取要轉換為別名的值，然後按一下&#x200B;**[!UICONTROL Next]**。
+1. Select要轉換為別名的值，然後按一下&#x200B;**[!UICONTROL Next]**。
 1. 按一下&#x200B;**[!UICONTROL Start]**&#x200B;以執行轉換。
 
    執行完成後，別名會新增至&#x200B;**別名**&#x200B;索引標籤的清單中。 您可以關聯正確的值來取代錯誤的專案。 若要執行此動作：
 
-1. 選取要清除的值。
+1. Select要清除的值。
 1. 按一下&#x200B;**詳細資料……**&#x200B;按鈕。
-1. 在下拉式清單中選取新值。
+1. Select下拉式清單中的新值。
 
    ![建立新別名](assets/define-new-alias.png)
 

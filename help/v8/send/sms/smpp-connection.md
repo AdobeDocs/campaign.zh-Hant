@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4448'
+source-wordcount: '4484'
 ht-degree: 0%
 ---
 # 驗證SMPP連線 {#validate-smpp-connection}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何檢查外部帳戶是否有衝突、執行真實環境和PDU測試，以及疑難排解連線、編碼和效能問題，以便在您上線之前驗證SMPP設定。
+
+>[!ENDSHADEBOX]
 
 以下是一些檢查，以確定您的SMPP連線是否正常。
 
@@ -201,7 +207,7 @@ SMS聯結器涉及3個實體：SMPP提供者、Adobe和您。
 
 如果提供者支援同一個登入/密碼組合的多個短程式碼，您必須詢問他們將哪個短程式碼放在BIND PDU中。 請注意，這段資訊必須放在BIND PDU中，而不是SUBMIT_SM中，因為BIND PDU是唯一允許正確路由MO的位置。
 
-請參閱上面各種PDU[&#128279;](#pdu)中的資訊，瞭解BIND PDU中可用的欄位。 通常您會將短程式碼放在&#x200B;*address_range*&#x200B;中，但這需要提供者的特殊支援。 請聯絡他們，瞭解他們期望如何獨立路由多個短程式碼。
+請參閱上面各種PDU](#pdu)中的[資訊，瞭解BIND PDU中可用的欄位。 通常您會將短程式碼放在&#x200B;*address_range*&#x200B;中，但這需要提供者的特殊支援。 請聯絡他們，瞭解他們期望如何獨立路由多個短程式碼。
 
 Adobe Campaign支援在相同的外部帳戶上處理多個短程式碼，因此通常只要針對所有流量使用單一帳戶即可正常運作。
 

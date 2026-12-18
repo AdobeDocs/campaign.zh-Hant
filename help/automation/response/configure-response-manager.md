@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '820'
+source-wordcount: '856'
 ht-degree: 0%
 ---
 # 設定Campaign回應管理員{#configuration}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定結構描述並管理Campaign回應管理員的指標，以便您可以改寫標準資料模型，以符合Adobe Campaign外部交易表的特定性質。
+
+>[!ENDSHADEBOX]
 
 本節適用於負責設定回應管理的人員。 它假定您有一定的知識來擴充結構描述、定義工作流程和SQL程式設計。
 

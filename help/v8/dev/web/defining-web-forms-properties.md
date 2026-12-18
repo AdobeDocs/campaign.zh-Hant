@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1710'
+source-wordcount: '1743'
 ht-degree: 0%
 ---
 # 定義網路表單屬性{#defining-web-forms-properties}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定表單資料儲存、錯誤頁面、轉譯、存取控制及URL引數，以便您可以完全設定並個人化網路表單，以符合您的需求。
+
+>[!ENDSHADEBOX]
 
 您可以完全設定並個人化網路表單，以符合您的需求。 必須在屬性視窗中輸入引數。
 
@@ -159,7 +163,7 @@ ht-degree: 0%
 
 ![具有[登入]與[密碼]欄位以及[登入]按鈕的驗證表單，在啟用存取控制時顯示](assets/s_ncs_admin_survey_access_login.png)
 
-登入和密碼為Adobe Campaign操作者所使用的專案。 如需詳細資訊，請參閱[本章節](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}。
+登入和密碼為Adobe Campaign操作者所使用的專案。 如需詳細資訊，請參閱[本章節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}。
 
 **[!UICONTROL Use a specific account]**&#x200B;選項可讓您限制存取表單之操作員的讀取或寫入許可權。 使用下拉式方塊來選取將負責授與這些許可權的運運算元或運運算元群組。
 

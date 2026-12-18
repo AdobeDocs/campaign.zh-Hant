@@ -30,14 +30,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '600'
+source-wordcount: '634'
 ht-degree: 1%
 ---
 # 匯入和匯出對象{#importing-and-exporting-audiences}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何從Audience Manager將對象匯入Adobe Campaign，並使用工作流程匯出Campaign對象，以便在同步後找到並使用新對象。
+
+>[!ENDSHADEBOX]
 
 ## 匯入客群 {#importing-an-audience}
 
@@ -69,7 +73,7 @@ ht-degree: 1%
 >
 >如果您要將對象從Adobe Analytics匯入至Adobe Campaign，首先需要在Audience Manager中共用這些對象。 此程式需要12到24小時，必須將其新增到與Campaign的24到36小時同步中。
 >
->在該特定情況下，對象共用時間範圍最長可達60小時。 如需Audience Manager中Adobe Analytics對象共用的詳細資訊，請參閱[Adobe Analytics檔案](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/seg-publish.html?lang=zh-Hant){target="_blank"}。
+>在該特定情況下，對象共用時間範圍最長可達60小時。 如需Audience Manager中Adobe Analytics對象共用的詳細資訊，請參閱[Adobe Analytics檔案](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/seg-publish.html){target="_blank"}。
 
 每次同步化時，對象資料都會完全取代。 只能匯入區段。 不支援包含鍵值組、特徵和規則的精細資料。
 
@@ -99,7 +103,7 @@ ht-degree: 1%
 
 然後會匯出對象。 儲存對象活動有兩個外站轉變。 主要轉變包含已成功匯出的收件者。 額外的轉變包含無法對應訪客ID或宣告ID的收件者。
 
-解決方案之間的同步化需要24到36小時的時間。 在此期間之後，您將能夠尋找新的對象，並在其他[!DNL CX Enterprise]解決方案中重複使用它。 如需使用Adobe Campaign共用對象的詳細資訊，請參閱此[檔案](https://experienceleague.adobe.com/zh-hant/docs/core-services/interface/services/audiences/create){target="_blank"}。
+解決方案之間的同步化需要24到36小時的時間。 在此期間之後，您將能夠尋找新的對象，並在其他[!DNL CX Enterprise]解決方案中重複使用它。 如需使用Adobe Campaign共用對象的詳細資訊，請參閱此[檔案](https://experienceleague.adobe.com/en/docs/core-services/interface/services/audiences/create){target="_blank"}。
 
 >[!NOTE]
 >

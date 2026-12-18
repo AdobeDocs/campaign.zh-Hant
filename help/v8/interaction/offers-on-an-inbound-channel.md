@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2989'
+source-wordcount: '3032'
 ht-degree: 1%
 ---
 # 傳入頻道上的產品建議{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何向匿名訪客呈現優惠方案，並切換到匿名環境以取得未識別的連絡人，以便在客戶登入後，您就可以向匿名瀏覽器顯示一般優惠方案，並向客戶顯示個人化優惠方案。
+
+>[!ENDSHADEBOX]
 
 ## 向匿名訪客展示優惠方案 {#presenting-an-offer-to-an-anonymous-visitor}
 
@@ -47,7 +51,7 @@ Neobank網站想要在其網站上針對瀏覽頁面的未識別訪客顯示選�
 
 ### 建立匿名環境 {#creating-an-anonymous-environment}
 
-請依照[建立優惠方案環境](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"} （Campaign v8檔案）中詳述的程式，根據&#x200B;**訪客**&#39;維度建立您的匿名環境。
+請依照[建立優惠方案環境](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"} （Campaign v8檔案）中詳述的程式，根據&#x200B;**訪客**&#39;維度建立您的匿名環境。
 
 您會獲得包含新環境的樹狀結構：
 
@@ -116,7 +120,7 @@ Neobank網站想要在其網站上針對瀏覽頁面的未識別訪客顯示選�
 
    在開啟新優惠方案對話方塊的Financial產品類別優惠方案清單中的![新按鈕](assets/offer_inbound_anonymous_example_013.png)
 
-1. 選取現成可用的匿名優惠方案範本或先前建立的範本。
+1. Select現成的匿名優惠方案範本或先前建立的範本。
 
    ![包含新匿名選件(emptyAnonOffer)和新選件(emptyOfferVisitor)的選件範本清單](assets/offer_inbound_anonymous_example_014.png)
 
@@ -147,7 +151,7 @@ Neobank網站想要在其網站上針對瀏覽頁面的未識別訪客顯示選�
 
 ### 設定網站上的Web優惠方案空間 {#configure-the-web-offer-space-on-the-website}
 
-若要將您剛設定的選件顯示在網站上，請將JavaScript程式碼插入網站的HTML頁面。 此程式碼會呼叫互動引擎。 如需詳細資訊，請參閱[關於傳入頻道](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/offers/inbound/interaction-present-offers){target="_blank"} （Campaign v8檔案）。
+若要將您剛設定的選件顯示在網站上，請將JavaScript程式碼插入網站的HTML頁面。 此程式碼會呼叫互動引擎。 如需詳細資訊，請參閱[關於傳入頻道](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/inbound/interaction-present-offers){target="_blank"} （Campaign v8檔案）。
 
 1. 前往HTML頁面，插入一個值符合先前建立之匿名優惠方案空間內部名稱的@id屬性（請參閱[建立匿名優惠方案空間](#creating-anonymous-offer-spaces)），前面加上&#x200B;**i_**。
 
@@ -211,7 +215,7 @@ Neobank公司想要針對兩個不同的目標建立行銷優惠方案。 想要
 
 ### 建立匿名連絡人的環境 {#creating-an-environment-for-anonymous-contacts}
 
-1. 透過傳遞對應助理（**訪客**&#x200B;對應），為匿名傳入互動建立優惠方案環境。 如需詳細資訊，請參閱[建立優惠方案環境](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"} （Campaign v8檔案）。
+1. 透過傳遞對應助理（**訪客**&#x200B;對應），為匿名傳入互動建立優惠方案環境。 如需詳細資訊，請參閱[建立優惠方案環境](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env#create-an-offer-environment){target="_blank"} （Campaign v8檔案）。
 
    ![提供設計樹狀結構和環境 — 訪客屬性，用於傳入匿名互動的環境](assets/offer_env_anonymous_003.png)
 
@@ -253,7 +257,7 @@ Neobank公司想要針對兩個不同的目標建立行銷優惠方案。 想要
 
 1. 建立以&#x200B;**合作夥伴**&#x200B;為標籤的第二個類別。
 
-   在環境 — 訪客![&#128279;](assets/offer_inbound_fallback_example_028.png)下的最佳優惠方案旁邊建立優惠方案類別合作夥伴
+   在環境 — 訪客](assets/offer_inbound_fallback_example_028.png)下的最佳優惠方案旁邊建立![優惠方案類別合作夥伴
 
 ### 建立匿名訪客的優惠 {#creating-offers-for-anonymous-visitors}
 
@@ -318,7 +322,7 @@ Neobank公司想要針對兩個不同的目標建立行銷優惠方案。 想要
 在此範例中，聯絡人識別是因為Adobe Campaign資料庫中的電子郵件地址。 若要將收件者電子郵件新增至空間，請套用下列程式：
 
 1. 在已識別的環境中，前往優惠方案空間資料夾。
-1. 選取&#x200B;**最佳選件**&#x200B;選件空間，然後按一下&#x200B;**[!UICONTROL Advanced parameters]**。
+1. Select **最佳選件**&#x200B;選件空間，然後按一下&#x200B;**[!UICONTROL Advanced parameters]**。
 
    ![使用進階引數連結開啟目標識別標籤](assets/offer_inbound_fallback_example_044.png)的Web最佳選件識別空間
 

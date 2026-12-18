@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '97'
-ht-degree: 4%
+source-wordcount: '130'
+ht-degree: 3%
 ---
 # 建立篩選器{#creating-filters}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何為您的新收件者表格建立預先定義的篩選器，以便目標選擇視窗中可以使用與收件者區段相同的功能。
+
+>[!ENDSHADEBOX]
 
 就像Adobe Campaign提供的內建收件者表格一樣，新的收件者表格可能會收到一批預先定義的篩選器。
 

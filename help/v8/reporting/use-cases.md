@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1329'
+source-wordcount: '1364'
 ht-degree: 1%
 ---
 # 分析報告使用案例 {#use-cases}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用描述性分析輔助程式來探索母體、分析定性和定量資料，以及分析收件者追蹤記錄，以便您在其他工作表中產生報告。
+
+>[!ENDSHADEBOX]
 
 ## 分析人口 {#analyzing-a-population}
 

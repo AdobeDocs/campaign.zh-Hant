@@ -34,14 +34,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
+source-wordcount: '905'
 ht-degree: 1%
 ---
 # 使用實例：建立電子郵件傳遞{#use-case-creating-an-email-delivery}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用數位內容編輯器設計電子郵件傳遞，方法是選取內容、設計郵件並新增映象頁面連結，讓您的收件者可以在網頁瀏覽器中檢視您的傳遞內容。
+
+>[!ENDSHADEBOX]
 
 在此使用案例中，您將瞭解使用Adobe Campaign數位內容編輯器(DCE)設計電子郵件傳送的步驟。
 
@@ -60,13 +64,13 @@ ht-degree: 1%
 
 ## 步驟1 — 建立傳遞 {#step-1---creating-a-delivery}
 
-若要建立新的傳遞，請將游標置於&#x200B;**行銷活動**&#x200B;索引標籤中，然後按一下&#x200B;**傳遞**。 接著，按一下現有傳遞清單上方的&#x200B;**建立**&#x200B;按鈕。 如需建立傳遞的詳細資訊，請參閱[此頁面](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/sending-messages/about-email-channel){target="_blank"}。
+若要建立新的傳遞，請將游標置於&#x200B;**行銷活動**&#x200B;索引標籤中，然後按一下&#x200B;**傳遞**。 接著，按一下現有傳遞清單上方的&#x200B;**建立**&#x200B;按鈕。 如需建立傳遞的詳細資訊，請參閱[此頁面](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/about-email-channel){target="_blank"}。
 
 ![在Campaigns索引標籤中的傳遞清單，其建立按鈕可用來開始新的傳遞。](assets/delivery_step_1.png)
 
 ## 步驟2 — 選取範本 {#step-2---selecting-a-template}
 
-選取傳遞範本，然後為您的傳遞命名。 此名稱僅對Adobe Campaign主控台的使用者可見，不會對您的收件者可見；不過，此標題將顯示在您的傳遞清單中。 按一下 **[!UICONTROL Continue]**。
+Select傳送範本，然後為您的傳送命名。 此名稱僅對Adobe Campaign主控台的使用者可見，不會對您的收件者可見；不過，此標題將顯示在您的傳遞清單中。 按一下 **[!UICONTROL Continue]**。
 
 ![傳遞建立對話方塊，包含電子郵件傳遞範本、[標籤]欄位及[繼續]按鈕。](assets/dce_delivery_model.png)
 
@@ -74,7 +78,7 @@ ht-degree: 1%
 
 數位內容編輯器提供各種現成可用的範本，其結構各異（欄、文字區域等）。
 
-選取您要使用的內容範本，然後按一下「**[!UICONTROL Start with the selected content]**」按鈕，以在建立的傳遞中顯示範本。
+Select您要使用的內容範本，然後按一下「**[!UICONTROL Start with the selected content]**」按鈕，以在建立的傳遞中顯示範本。
 
 ![傳遞內容步驟列出內容範本，其開頭為選取的內容按鈕。](assets/dce_select_model.png)
 
@@ -92,7 +96,7 @@ ht-degree: 1%
 
 * 顯示收件者的第一和第二個名稱
 
-  若要將收件者的第一和第二個名稱插入傳遞中的文字欄位，請按一下您選擇的文字欄位，然後將游標放在您要顯示它們的位置。 按一下彈出式工具列中的第一個圖示，然後按一下&#x200B;**[!UICONTROL Personalization block]**。 選取&#x200B;**[!UICONTROL Greetings]**，然後按一下&#x200B;**[!UICONTROL OK]**。
+  若要將收件者的第一和第二個名稱插入傳遞中的文字欄位，請按一下您選擇的文字欄位，然後將游標放在您要顯示它們的位置。 按一下彈出式工具列中的第一個圖示，然後按一下&#x200B;**[!UICONTROL Personalization block]**。 Select **[!UICONTROL Greetings]**，然後按一下&#x200B;**[!UICONTROL OK]**。
 
   ![插入選取了Greetings個人化區塊的元素對話方塊，從工具列功能表開啟。](assets/dce_personalizationblock_greetings.png)
 
@@ -132,7 +136,7 @@ ht-degree: 1%
 
   數位內容編輯器可讓您從Adobe Campaign主控台整合至Web應用程式的連結，例如登入頁面或表單頁面。 如需詳細資訊，請參閱[網頁應用程式的連結](editing-content.md#link-to-a-web-application)。
 
-  選取連結至Web應用程式的文字欄位，然後按一下第一個圖示。 選擇&#x200B;**[!UICONTROL Link to a Web application]**，然後按一下&#x200B;**網頁應用程式**&#x200B;欄位結尾的圖示來選取所需的應用程式。
+  Select會有一個文字欄位供您連結至Web應用程式，然後按一下第一個圖示。 選擇&#x200B;**[!UICONTROL Link to a Web application]**，然後按一下&#x200B;**網頁應用程式**&#x200B;欄位結尾的圖示來選取所需的應用程式。
 
   ![插入連結對話方塊，其中包含[標籤]和[Web應用程式]欄位以及[確定]按鈕。](assets/dce_webapp.png)
 

@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1246'
+source-wordcount: '1288'
 ht-degree: 1%
 ---
 # 建立摘要清單{#creating-a-summary-list}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何載入檔案、透過參考表格的連結擴充資料、在調解後更新資料庫，以及建立摘要清單，以便您建立擴充資料的全域檢視。
+
+>[!ENDSHADEBOX]
 
 此使用案例詳細說明如何建立工作流程，收集檔案並完成數個擴充功能後，即可建立摘要清單。 此範例是根據在商店中進行購買的聯絡人清單。
 

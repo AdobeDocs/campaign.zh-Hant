@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 4%
+source-wordcount: '322'
+ht-degree: 3%
 ---
 # 定義條件式內容{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定報告專案的可見性條件，並使用測試活動來變更頁面順序，以便您可以根據條件控制顯示哪些專案和頁面。
+
+>[!ENDSHADEBOX]
 
 您可以設定顯示特定報表專案或頁面的條件。
 
@@ -49,7 +53,7 @@ ht-degree: 4%
 
 可視性條件可能取決於運運算元狀態、在報告頁面中選取或輸入的專案。
 
-[本區段](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} （Campaign v8檔案）提供顯示頁面上專案條件顯示的範例。
+[本區段](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} （Campaign v8檔案）提供顯示頁面上專案條件顯示的範例。
 
 在下列範例中，顯示條件取決於語言：
 
@@ -72,6 +76,6 @@ ht-degree: 4%
 
 1. Select **[!UICONTROL Enable default transition]**&#x200B;以新增轉變，以防不滿足其中一個設定的條件。
 
-   如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/content/web-forms/defining-web-forms-page-sequencing#conditional-page-display){target="_blank"} （Campaign v8檔案）。
+   如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/defining-web-forms-page-sequencing#conditional-page-display){target="_blank"} （Campaign v8檔案）。
 
 **[!UICONTROL Test]**&#x200B;活動可放置在圖表開頭，以根據執行個體的內容或運運算元設定檔來設定顯示的條件。

@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '684'
-ht-degree: 31%
+source-wordcount: '724'
+ht-degree: 29%
 ---
 # 工作流程屬性{#workflow-properties}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何依優先順序或低活動期間排程行銷活動工作流程、在日誌中記錄SQL查詢，以及設定錯誤管理，以便在工作流程狀態變更為「失敗」時，您可以透過電子郵件通知主管。
+
+>[!ENDSHADEBOX]
 
 ## 執行標籤 {#execution-tab}
 

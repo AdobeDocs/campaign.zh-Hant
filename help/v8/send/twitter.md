@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '895'
+source-wordcount: '937'
 ht-degree: 2%
 ---
 # 透過Adobe Campaign在X (Twitter)上發佈訊息 {#post-tw-messages}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立並發佈X貼文、使用校樣檢查、傳送直接訊息給關注者，以及存取追蹤資料，以便在發佈前於私人X測試頁面上取得精確轉譯。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign隨附&#x200B;**社交行銷**&#x200B;模組，可讓您透過X （先前稱為Twitter）與客戶和潛在客戶互動。
 
@@ -63,7 +69,7 @@ Adobe Campaign隨附&#x200B;**社交行銷**&#x200B;模組，可讓您透過X �
    1. 選取 **[!UICONTROL A Twitter account]**。
    1. 在&#x200B;**[!UICONTROL Folder]**&#x200B;欄位中，選取包含X帳戶的服務資料夾。 然後選取您要傳送推文的X帳戶。
 
-1. 選取校訂目標
+1. Select為證明目標
 
    **[!UICONTROL Target of the proofs]**&#x200B;索引標籤可讓您定義要在最終傳遞之前用於測試傳遞的X帳戶。
 
@@ -124,11 +130,11 @@ Adobe Campaign隨附&#x200B;**社交行銷**&#x200B;模組，可讓您透過X �
 
    1. 選擇目標定位型別
 
-      * 選取&#x200B;**[!UICONTROL Twitter subscribers]**&#x200B;以傳送直接訊息給所有追隨者。
+      * Select **[!UICONTROL Twitter subscribers]**&#x200B;傳送直接訊息給所有追隨者。
 
-      * 選取&#x200B;**[!UICONTROL Filter conditions]**&#x200B;以定義查詢並檢視其結果。 瞭解如何在[進階篩選器](../audiences/create-filters.md#advanced-filters)中建立篩選器。
+      * Select **[!UICONTROL Filter conditions]**&#x200B;定義查詢並檢視其結果。 瞭解如何在[進階篩選器](../audiences/create-filters.md#advanced-filters)中建立篩選器。
 
-1. 從&#x200B;**[!UICONTROL Target of the proofs]**&#x200B;索引標籤選取校訂目標：此帳戶將收到您直接郵件的校訂。
+1. 從&#x200B;**[!UICONTROL Target of the proofs]**&#x200B;索引標籤Select校訂目標：此帳戶將收到您直接郵件的校訂。
 
    如[設定步驟](../connect/ac-tw.md#tw-test-account)所詳述，您必須建立專用於傳送校樣的私人測試X帳戶。
 
@@ -160,7 +166,7 @@ Adobe Campaign隨附&#x200B;**社交行銷**&#x200B;模組，可讓您透過X �
 1. 傳送直接訊息
 
    1. 內容核准後，按一下&#x200B;**[!UICONTROL Send]**&#x200B;按鈕。
-   1. 選取&#x200B;**[!UICONTROL Deliver as soon as possible]**&#x200B;並按一下&#x200B;**[!UICONTROL Analyze]**&#x200B;按鈕。
+   1. Select **[!UICONTROL Deliver as soon as possible]**&#x200B;並按一下&#x200B;**[!UICONTROL Analyze]**&#x200B;按鈕。
    1. 分析完成後，檢查結果。
    1. 按一下&#x200B;**[!UICONTROL Confirm delivery]**，然後按一下&#x200B;**[!UICONTROL Yes]**。
 

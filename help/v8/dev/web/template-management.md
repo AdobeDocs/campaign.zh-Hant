@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '148'
-ht-degree: 4%
+source-wordcount: '181'
+ht-degree: 3%
 ---
 # 範本管理{#template-management}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何為登入頁面型別Web應用程式選擇標準範本，並將傳遞儲存為範本，以便日後重複使用它。
+
+>[!ENDSHADEBOX]
 
 數位內容編輯器為Web應用程式和傳遞提供&#x200B;**標準範本**。
 

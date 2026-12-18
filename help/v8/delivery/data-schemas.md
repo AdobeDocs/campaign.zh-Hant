@@ -39,16 +39,22 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '571'
+source-wordcount: '611'
 ht-degree: 1%
 ---
 # 在Campaign中使用資料結構{#data-schemas}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用資料型別、屬性、集合元素和元素參照來建構內容管理結構描述，以便您可以分解元素的定義，並在具有相同結構的其他元素上重複使用它。
+
+>[!ENDSHADEBOX]
+
 以下是有關在Adobe Campaign中使用資料結構描述的一些一般原則。
 
-如需在Adobe Campaign中建立和設定資料結構的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} （Campaign v8檔案）。
+如需在Adobe Campaign中建立和設定資料結構的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} （Campaign v8檔案）。
 
 ## 方案結構 {#schema-structure}
 

@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '524'
+source-wordcount: '563'
 ht-degree: 6%
 ---
 # Select SMS傳送的對象 {#sms-audience}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從Adobe Campaign資料庫選取目標並新增限制篩選器，或使用外部檔案傳送不在資料庫中的對象。
+
+>[!ENDSHADEBOX]
 
 在選取您的對象之前，[在此瞭解更多有關對象的資訊](../../audiences/gs-audiences.md)。
 

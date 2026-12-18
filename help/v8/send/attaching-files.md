@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1290'
+source-wordcount: '1321'
 ht-degree: 3%
 ---
 # 將檔案附加到電子郵件{#attaching-files}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何遵循附件護欄、附加本機檔案及建立計算的附件，以便您為每個收件者個人化附件內容。
+
+>[!ENDSHADEBOX]
 
 ## 關於電子郵件附件 {#about-email-attachments}
 
@@ -34,11 +40,11 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->為避免出現效能問題，建議每封電子郵件不要包含多個附件。 您可以從Campaign選項清單設定建議的臨界值。 請參閱[Campaign Classic檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=zh-Hant#delivery)。
+>為避免出現效能問題，建議每封電子郵件不要包含多個附件。 您可以從Campaign選項清單設定建議的臨界值。 請參閱[Campaign Classic檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery)。
 
 有兩種可能的情況：
 
-* 選取檔案並按原樣將其附加至傳送。
+* Select檔案並將其附加至傳送的原樣。
 * 為每位收件者個人化附件內容。 在此情況下，您需要建立&#x200B;**計算的附件**：根據收件者，會在每封郵件傳遞時計算附件的名稱。 如果您有&#x200B;**可變數位列印**&#x200B;選項，內容也可以在傳遞時個人化並轉換為PDF格式。
 
 >[!NOTE]
@@ -51,7 +57,7 @@ ht-degree: 3%
 
 Adobe也建議限制附加檔案的大小和數量。 依預設，您只能新增一個檔案作為電子郵件的附件。 此臨界值可從`NmsDelivery_MaxRecommendedAttachments`選項設定。
 
-在[Campaign Classic檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html?lang=zh-Hant#delivery)的Campaign選項清單中瞭解更多。
+在[Campaign Classic檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/appendices/configuring-campaign-options.html#delivery)的Campaign選項清單中瞭解更多。
 
 ## 附加本機檔案 {#attaching-a-local-file}
 
@@ -85,7 +91,7 @@ Adobe也建議限制附加檔案的大小和數量。 依預設，您只能新�
 
 1. 按一下&#x200B;**[!UICONTROL Attachments]**&#x200B;連結。
 1. 按一下&#x200B;**[!UICONTROL Add]**&#x200B;按鈕，然後選取&#x200B;**[!UICONTROL Calculated attachment]**。
-1. 從&#x200B;**[!UICONTROL Type]**&#x200B;下拉式清單中選取計算型別：
+1. 從&#x200B;**[!UICONTROL Type]**&#x200B;下拉式清單中Select計算型別：
 
 ![附件定義對話方塊，其中的[型別]下拉式清單顯示四個已計算的附件選項](assets/s_ncs_user_wizard_email01_136.png)
 
@@ -100,7 +106,7 @@ Adobe也建議限制附加檔案的大小和數量。 依預設，您只能新�
 
 如果附件是本機檔案，請選取選項： **[!UICONTROL File name is specified when creating the delivery template]**。 檔案會在本機選取並上傳至伺服器。 請遵循以下步驟：
 
-1. 在&#x200B;**[!UICONTROL Local file]**&#x200B;欄位中選取要上傳的檔案。
+1. 在&#x200B;**[!UICONTROL Local file]**&#x200B;欄位中Select要上傳的檔案。
 1. 必要時指定標籤。 在傳訊系統中檢視時，標籤會取代檔案名稱。 如果未指定任何專案，預設會使用檔案名稱。
 
    ![附件定義[一般]索引標籤，包含[型別]、[標籤]和[本機檔案]欄位，以及伺服器上的[上傳檔案]選項](assets/s_ncs_user_wizard_email_calc_attachement_02.png)
@@ -119,9 +125,9 @@ Adobe也建議限制附加檔案的大小和數量。 依預設，您只能新�
 
 對於此類附件，請套用下列設定步驟：
 
-1. 選取要上傳的檔案。
+1. Select要上傳的檔案。
 1. 必要時指定標籤。
-1. 選取&#x200B;**[!UICONTROL Upload file on the server]**，然後按一下&#x200B;**[!UICONTROL Update on server]**&#x200B;開始傳輸。
+1. Select **[!UICONTROL Upload file on the server]**，然後按一下&#x200B;**[!UICONTROL Update on server]**&#x200B;開始傳輸。
 1. 您可以顯示預覽。 若要這麼做，請選取收件者。
 
    ![附件定義對話方塊，預覽從預覽清單選取之收件者的個人化PDF](assets/s_ncs_user_wizard_email_calc_attachement_07.png)

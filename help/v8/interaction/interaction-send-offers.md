@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: d39b1768-4c39-4d64-b9b6-d9c9424a2b0d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/K-eSL7fzZ0mPQgyumhnWSDBPbvkEml80n0aGrJWazd8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1565'
+source-wordcount: '1606'
 ht-degree: 2%
 ---
 # 傳送產品建議{#send}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將優惠插入傳送、選取類別或主題，以便您可以調整引擎的優惠方案選擇，並透過擴充功能、優惠方案引擎和依儲存格活動的優惠方案，在工作流程中顯示優惠方案。
+
+>[!ENDSHADEBOX]
 
 為了讓優惠方案引擎選取優惠方案，優惠方案必須經過核准，並可在&#x200B;**即時**&#x200B;環境中使用。 [了解更多](interaction-offer.md#approve-offers)
 
@@ -43,7 +50,7 @@ ht-degree: 2%
 
    ![使用[選件]按鈕傳送電子郵件，以空白的[選件空間]欄位開啟[選件管理]對話方塊](assets/offer_delivery_001.png)
 
-1. 選取符合優惠方案環境的空間。
+1. Select和您的優惠方案環境相符的空間。
 
    ![優惠方案管理對話方塊中的優惠方案空間下拉式清單，列出可用的電子郵件優惠方案空間](assets/offer_delivery_002.png)
 
@@ -57,7 +64,7 @@ ht-degree: 2%
 
    ![優惠方案管理對話方塊，其中每個訊息欄位的建議數量設為2](assets/offer_delivery_005.png)
 
-1. 選取&#x200B;**[!UICONTROL Exclude non-eligible recipients]**&#x200B;選項（如有必要）。 [了解更多](#parameters-for-calling-offer-engine)
+1. 如有必要，請Select **[!UICONTROL Exclude non-eligible recipients]**&#x200B;選項。 [了解更多](#parameters-for-calling-offer-engine)
 
    ![已選取[排除不符合資格的收件者]選項的優惠方案管理對話方塊](assets/offer_delivery_006.png)
 
@@ -93,7 +100,7 @@ ht-degree: 2%
 
 ### 擴充 {#enrichment}
 
-**擴充**&#x200B;活動可讓您新增優惠或連結至傳遞收件者的優惠。[了解更多資訊](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/enrichment.html?lang=zh-Hant){target="_blank"}。
+**擴充**&#x200B;活動可讓您新增優惠或連結至傳遞收件者的優惠。[了解更多資訊](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/enrichment.html){target="_blank"}。
 
 例如，您可以在傳遞前擴充收件者查詢的資料。
 
@@ -110,7 +117,7 @@ ht-degree: 2%
 
 1. 新增並開啟&#x200B;**擴充**&#x200B;活動。
 1. 在&#x200B;**[!UICONTROL Enrichment]**&#x200B;索引標籤中，選取&#x200B;**[!UICONTROL Add data]**。
-1. 在要新增的資料型別中選取&#x200B;**[!UICONTROL An offer proposition]**。
+1. 要新增的資料型別中的Select **[!UICONTROL An offer proposition]**。
 
    ![其他資料精靈，已選取優惠方案主張選項](assets/int_enrichment_offer2.png)
 
@@ -180,7 +187,7 @@ ht-degree: 2%
 
 **[!UICONTROL Offer engine]**&#x200B;活動也可讓您指定在傳遞前對優惠方案引擎的呼叫。
 
-如需&#x200B;**優惠方案引擎**&#x200B;活動的詳細資訊，請參閱[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offer-engine.html?lang=zh-Hant){target="_blank"}。
+如需&#x200B;**優惠方案引擎**&#x200B;活動的詳細資訊，請參閱[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offer-engine.html){target="_blank"}。
 
 此活動的運作原則與引擎呼叫的&#x200B;**擴充**&#x200B;活動相同，方法是在傳遞前，使用引擎計算的優惠擴充入站母體資料。
 
@@ -203,7 +210,7 @@ ht-degree: 2%
 
 **[!UICONTROL Offers by cell]**&#x200B;活動可讓您將入站母體（例如從查詢）分配至數個區段，並指定要針對每個區段呈現的選件。
 
-如需&#x200B;**依儲存格**&#x200B;優惠方案的詳細資訊，請參閱[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offers-by-cell.html?lang=zh-Hant){target="_blank"}。
+如需&#x200B;**依儲存格**&#x200B;優惠方案的詳細資訊，請參閱[此頁面](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offers-by-cell.html){target="_blank"}。
 
 要執行此操作，請使用下列程式：
 

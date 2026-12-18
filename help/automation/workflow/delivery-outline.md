@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '260'
+source-wordcount: '298'
 ht-degree: 1%
 ---
 # 傳遞大綱{#delivery-outline}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選取傳遞大網和計畫的聯絡日期、新增型別規則，以及呼叫優惠方案引擎，以便您呈現目前行銷活動中傳遞大網參照的優惠方案。
+
+>[!ENDSHADEBOX]
 
 **傳遞大綱**&#x200B;可讓您在行銷活動工作流程中使用大綱。 必須預先在行銷活動中建立大綱。
 

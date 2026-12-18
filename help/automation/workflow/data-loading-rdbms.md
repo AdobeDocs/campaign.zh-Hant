@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '232'
+source-wordcount: '270'
 ht-degree: 2%
 ---
 # 資料載入 (RDBMS){#data-loading-rdbms}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何選取資料來源和資料表、選擇要收集的資料以及定義篩選器，以便您可以直接存取外部資料庫並僅收集定位所需的資料。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Data loading (RDBMS)]**&#x200B;活動可讓您直接存取此外部資料庫，並僅收集定位所需的資料。
 

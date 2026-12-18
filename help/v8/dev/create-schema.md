@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '515'
+source-wordcount: '557'
 ht-degree: 0%
 ---
 # 建立新結構描述 {#create-new-schema}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何開啟[資料結構描述]節點、在[編輯]、[預覽]和[檔案]索引標籤中檢閱結構描述，以及建立新資料表的結構描述，以便您可以更新資料庫結構來產生對應的資料表。
+
+>[!ENDSHADEBOX]
 
 若要編輯、建立及設定結構描述，請按一下Adobe Campaign使用者端主控台的&#x200B;**[!UICONTROL Administration > Configuration > Data schemas]**&#x200B;節點。
 

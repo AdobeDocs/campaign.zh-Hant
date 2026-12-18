@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: aac46a68179f8261bd6a985beee8eb9853e5ebca
 workflow-type: tm+mt
-source-wordcount: '659'
+source-wordcount: '693'
 ht-degree: 0%
 ---
 # 篩選規則{#filtering-rules}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立篩選規則，以根據查詢中定義的條件排除訊息、在連結的傳遞或傳遞大網中設定條件，以及使用篩選型別。
+
+>[!ENDSHADEBOX]
 
 使用篩選規則，根據查詢中定義的條件來選取要排除的訊息。 這些規則會連結至目標維度。
 

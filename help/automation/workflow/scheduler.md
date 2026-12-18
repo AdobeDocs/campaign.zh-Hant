@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '473'
-ht-degree: 7%
+source-wordcount: '509'
+ht-degree: 6%
 ---
 # 排程器 {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何套用「排程器」最佳實務，例如限制頻率以避免系統效能降低和資料庫阻塞，以及設定「排程器」活動的啟動頻率和有效期間。
+
+>[!ENDSHADEBOX]
 
 **排程器**&#x200B;是持續性工作，會在排程所指定的時間啟動其轉換。
 

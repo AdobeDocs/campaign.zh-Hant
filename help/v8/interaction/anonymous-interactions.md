@@ -22,12 +22,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '448'
+source-wordcount: '483'
 ht-degree: 0%
 ---
 # 匿名互動 {#anonymous-interactions}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立匿名環境、從瀏覽器的記錄中識別訪客，以及儲存未識別訪客的資料，以便您可以建議特別針對此型別訪客的優惠。
+
+>[!ENDSHADEBOX]
 
 ## 匿名互動的環境 {#environment-for-anonymous-interactions}
 

@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '329'
-ht-degree: 3%
+source-wordcount: '367'
+ht-degree: 2%
 ---
 # 使用分組管理進行查詢 {#querying-using-grouping-management}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何開啟一般查詢編輯器、選取具有主索引鍵計數的輸出欄，以及套用「分組依據+擁有」，以便您能夠將資料分組，並選取已分組的專案。
+
+>[!ENDSHADEBOX]
 
 在此範例中，我們要執行查詢以尋找在先前傳送期間超過30次鎖定的所有電子郵件網域。
 

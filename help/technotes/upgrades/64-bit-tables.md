@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '176'
-ht-degree: 7%
+source-wordcount: '216'
+ht-degree: 6%
 ---
 # 64位元結構描述 {#sixty-four-bit-tables}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解哪些限制適用於64位元結構描述，以及哪些結構描述和屬性從32位元變更為64位元，以便您可以識別哪些表格在從Campaign Standard轉變為Campaign v8時發生了變更。
+
+>[!ENDSHADEBOX]
 
 為了方便從Campaign Standard轉換到Campaign v8，有幾個表格已從32位元變更為64位元。 事實上，Campaign Standard在數個現成可用的綱要中支援64位元的PK，而Campaign v8在大部分綱要中支援32位元的PK。
 

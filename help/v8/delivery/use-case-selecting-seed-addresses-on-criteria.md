@@ -30,13 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
+source-wordcount: '901'
 ht-degree: 3%
 ---
 # 使用實例：依條件選取種子地址{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何擴充種子地址資料結構描述、更新輸入表單，以及定義動態條件以根據條件選擇種子地址，並節省設定和更新地址的時間。
+
+>[!ENDSHADEBOX]
 
 在傳遞或行銷活動的框架中，**[!UICONTROL Edit the dynamic condition...]**&#x200B;連結可讓您根據特定的選取條件選擇種子地址。
 
@@ -53,7 +58,7 @@ ht-degree: 3%
 
 ## 步驟1 — 建立傳遞 {#step-1---creating-a-delivery}
 
-建立傳遞的步驟已詳載於[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/email.html?lang=zh-Hant){target="_blank"}。
+建立傳遞的步驟已詳載於[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/email.html){target="_blank"}。
 
 在此範例中，傳遞管理員已建立電子報並選取收件者。
 
@@ -65,7 +70,7 @@ ht-degree: 3%
 
 ### 擴充資料架構 {#extending-the-data-schema}
 
-如需結構描述擴充功能的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/developer/schemas-forms/extend-schema){target="_blank"} （Campaign v8檔案）。
+如需結構描述擴充功能的詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/extend-schema){target="_blank"} （Campaign v8檔案）。
 
 1. 在&#x200B;**[!UICONTROL Administration > Configuration > Data schemas]**&#x200B;節點中，按一下&#x200B;**[!UICONTROL New]**&#x200B;圖示。
 1. 在&#x200B;**[!UICONTROL Creation of a data schema]**&#x200B;視窗中，選取&#x200B;**[!UICONTROL Extension of a schema]**&#x200B;選項並按一下&#x200B;**[!UICONTROL Next]**。

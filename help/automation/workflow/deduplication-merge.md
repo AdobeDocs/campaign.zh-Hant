@@ -23,14 +23,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '745'
-ht-degree: 10%
+source-wordcount: '785'
+ht-degree: 9%
 ---
 # 使用重複資料刪除活動的合併功能 {#deduplication-merge}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何啟動合併功能、設定要合併之欄位的規則，以及檢閱合併的記錄，以便定義要合併成單一結果資料記錄的一組欄位。
+
+>[!ENDSHADEBOX]
 
 ## 關於此使用實例 {#about-this-use-case}
 

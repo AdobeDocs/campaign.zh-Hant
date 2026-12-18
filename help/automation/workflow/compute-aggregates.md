@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '317'
 ht-degree: 0%
 ---
 # 執行彙總計算 {#performing-aggregate-computing}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在資料中定義計數和群組以擷取、依條件篩選資料以及預覽結果，以便您根據欄位（例如性別）計算收件者。
+
+>[!ENDSHADEBOX]
 
 在此範例中，我們要根據性別計算生活在倫敦的收件者人數。
 

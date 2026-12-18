@@ -6,6 +6,7 @@ feature: Email, Push, SMS, Direct Mail, Cross Channel Orchestration
 role: User
 level: Beginner
 exl-id: 3a4de36e-ba24-49ec-8113-f32f12c8ecdd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/bgnDExQAdWAsulXRjLGA46VthqPYWfNZRJ66C4ppF9M'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -39,12 +40,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1153'
-ht-degree: 16%
+source-wordcount: '1188'
+ht-degree: 15%
 ---
 # 使用傳遞範本 {#work-with-delivery-template}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何複製內建範本、轉換傳遞、從頭開始建立範本，以及使用範本，讓您能夠重複使用設定，以方便並標準化您的實作。
+
+>[!ENDSHADEBOX]
 
 ## 開始使用傳遞範本
 
@@ -85,7 +92,7 @@ Campaign為每個頻道提供一組內建範本：電子郵件、推播、簡訊
 若要複製傳遞範本，請依照以下步驟進行：
 
 1. 在Adobe Campaign總管中瀏覽至&#x200B;**[!UICONTROL Resources > Templates > Delivery templates]**。
-1. 選取內建傳遞範本。 內建範本會以粗體顯示在清單中。
+1. Select內建傳遞範本。 內建範本會以粗體顯示在清單中。
 1. 按一下滑鼠右鍵並選取&#x200B;**[!UICONTROL Duplicate]**。
 
    ![傳遞範本清單，其右鍵功能表已開啟並在內建範本上選取重複](assets/duplicate-built-in-template.png)
@@ -104,7 +111,7 @@ Campaign為每個頻道提供一組內建範本：電子郵件、推播、簡訊
 
 若要將傳遞轉換為範本，請依照以下步驟進行：
 
-1. 從傳遞清單選取傳遞，可透過Campaign總管的&#x200B;**[!UICONTROL Campaign management]**&#x200B;節點存取。
+1. 從傳遞清單Select傳遞，可透過Campaign檔案總管的&#x200B;**[!UICONTROL Campaign management]**&#x200B;節點存取。
 
 1. 按一下滑鼠右鍵並選取&#x200B;**[!UICONTROL Actions > Save as template...]**。
 
@@ -123,14 +130,14 @@ Campaign為每個頻道提供一組內建範本：電子郵件、推播、簡訊
 若要從頭設定傳遞範本，請依照以下步驟進行：
 
 1. 瀏覽至Campaign檔案總管中的&#x200B;**資源**&#x200B;資料夾，並選取&#x200B;**範本**&#x200B;然後&#x200B;**傳遞範本**。
-1. 按一下工具列中的「新增&#x200B;**&#x200B;**」以建立新的傳遞範本。
+1. 按一下工具列中的「新增&#x200B;****」以建立新的傳遞範本。
 1. 設定資料夾的&#x200B;**標籤**&#x200B;和&#x200B;**內部名稱**。
 1. 儲存範本並重新開啟。
 1. 從&#x200B;**屬性**&#x200B;按鈕，調整設定。
 1. 在&#x200B;**一般**&#x200B;索引標籤中，確認或變更&#x200B;**執行資料夾**、**資料夾**&#x200B;及&#x200B;**路由**&#x200B;下拉式功能表中選取的位置。
 1. 使用您的電子郵件主旨和目標母體完成&#x200B;**電子郵件引數**&#x200B;類別。
 1. 新增您的&#x200B;**HTML內容**&#x200B;以個人化您的範本，您可以顯示[映象頁面連結](../send/mirror-page.md)和取消訂閱連結。
-1. 選取&#x200B;**預覽**&#x200B;索引標籤。 在&#x200B;**測試個人化**&#x200B;下拉式功能表中，選取&#x200B;**收件者**&#x200B;以預覽您的範本作為所選設定檔。
+1. Select **預覽**&#x200B;索引標籤。 在&#x200B;**測試個人化**&#x200B;下拉式功能表中，選取&#x200B;**收件者**&#x200B;以預覽您的範本作為所選設定檔。
 1. 按一下「**儲存**」。 您的範本現在已準備好用於傳遞。
 
 
@@ -146,17 +153,17 @@ Campaign為每個頻道提供一組內建範本：電子郵件、推播、簡訊
 
 顯示傳遞範本的![資料夾選擇對話方塊，從傳遞範本欄位](assets/browse-templates.png)開啟
 
-從&#x200B;**[!UICONTROL Folder]**&#x200B;欄位選取所要的目錄，或按一下&#x200B;**[!UICONTROL Display sub-levels]**&#x200B;圖示以顯示目前目錄子樹狀結構中的目錄內容。
+從&#x200B;**[!UICONTROL Folder]**&#x200B;欄位Select所需的目錄，或按一下&#x200B;**[!UICONTROL Display sub-levels]**&#x200B;圖示以顯示目前目錄子樹狀結構中的目錄內容。
 
-選取要使用的傳遞範本，然後按一下&#x200B;**[!UICONTROL Ok]**。
+Select要使用的傳遞範本，然後按一下&#x200B;**[!UICONTROL Ok]**。
 
 ### 執行範本 {#execute-a-template}
 
-您可以直接從範本清單中啟動範本執行，而不需要先建立傳遞。 傳遞範本可以手動執行（如下所述），或由事件觸發（在設定時間執行，當伺服器中有檔案可用時，等等），如[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/automation/workflows/wf-activities/action-activities/delivery)所述。
+您可以直接從範本清單中啟動範本執行，而不需要先建立傳遞。 傳遞範本可以手動執行（如下所述），或由事件觸發（在設定時間執行，當伺服器中有檔案可用時，等等），如[本節](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/wf-activities/action-activities/delivery)所述。
 
 若要手動執行範本，請執行下列步驟：
 
-1. 選取要執行的範本，然後按一下滑鼠右鍵。 選取 **[!UICONTROL Actions>Execute the delivery template...]**。
+1. Select要執行的範本，然後按一下右鍵。 選取 **[!UICONTROL Actions>Execute the delivery template...]**。
 
    您也可以使用&#x200B;**[!UICONTROL File>Actions>Execute the delivery template...]**。
 
@@ -178,12 +185,12 @@ Campaign為每個頻道提供一組內建範本：電子郵件、推播、簡訊
 
 以下影片說明如何設定傳遞範本屬性，並詳細說明每個屬性。
 
->[!VIDEO](https://video.tv.adobe.com/v/3443412?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/338969?quality=12)
 
 ### 如何部署隨選傳遞範本
 
 此影片說明如何部署隨選電子郵件傳遞範本，並說明電子郵件傳遞與傳遞工作流程之間的差異。
 
->[!VIDEO](https://video.tv.adobe.com/v/3444968?captions=chi_hant&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/338965?quality=12)
 
-[此處](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=zh-Hant){target="_blank"}提供其他Campaign操作說明影片。
+[此處](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html){target="_blank"}提供其他Campaign操作說明影片。

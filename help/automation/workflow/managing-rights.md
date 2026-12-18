@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '369'
 ht-degree: 1%
 ---
 # 管理工作流程許可權{#managing-rights}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用工作流程運運算元群組和名為許可權的工作流程，來建立、啟動和停止工作流程，以及設定執行帳戶，以便您能夠對應授權，而無論開始執行的運運算元為何。
+
+>[!ENDSHADEBOX]
 
 如果不是管理員，Adobe Campaign操作員需要存取許可權才能建立、執行或修改工作流程。
 

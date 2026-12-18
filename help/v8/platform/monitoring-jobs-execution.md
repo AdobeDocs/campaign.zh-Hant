@@ -32,14 +32,18 @@ subfeature_v2:
     internal-label: Access management
   - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
     internal-label: Monitoring guidelines
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '184'
-ht-degree: 36%
+source-wordcount: '225'
+ht-degree: 29%
 ---
 # 監視作業執行 {#monitoring-job-execution}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何讀取工作的記錄訊息和拒絕記錄，並檢查其狀態，以便您可以直接從匯入/匯出工作清單追蹤匯入和匯出工作的執行。
+
+>[!ENDSHADEBOX]
 
 您可以直接從匯入/匯出作業清單追蹤匯入和匯出作業的執行。
 

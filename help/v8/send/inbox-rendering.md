@@ -26,12 +26,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '793'
-ht-degree: 8%
+source-wordcount: '834'
+ht-degree: 7%
 ---
 # 收件匣轉譯{#inbox-rendering}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用收件匣轉譯、瞭解Litmus Token以及閱讀收件匣轉譯報告，讓您能夠檢查您的郵件是否以最佳方式顯示在各種Web使用者端、網頁郵件與裝置上。
+
+>[!ENDSHADEBOX]
 
 ## 關於收件匣轉譯 {#about-inbox-rendering}
 
@@ -85,7 +91,7 @@ Litmus是功能豐富的電子郵件驗證和預覽應用程式。 它可讓電�
 
 1. 在傳遞的頂端列上，按一下&#x200B;**[!UICONTROL Inbox rendering]**&#x200B;按鈕。
 
-1. 選取&#x200B;**[!UICONTROL Analyze]**&#x200B;以啟動擷取處理作業。
+1. Select **[!UICONTROL Analyze]**&#x200B;以啟動擷取處理作業。
 
    傳遞工具列中的![收件匣轉譯按鈕，以及收件匣轉譯對話方塊的[分析]按鈕](assets/s_tn_inbox_rendering_button.png)
 

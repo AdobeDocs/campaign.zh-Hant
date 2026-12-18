@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3322'
+source-wordcount: '3354'
 ht-degree: 41%
 ---
 # Campaign安全性最佳做法 {#ac-security}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用安全性檢查清單、處理隱私權和追蹤，以及套用存取管理和編碼准則，讓您的設定與建議的安全預設值保持一致。
+
+>[!ENDSHADEBOX]
 
 Adobe非常重視您數位體驗的安全性。 安全性實務已深深植入我們的內部軟體開發和作業流程及工具，我們的跨職能團隊也嚴格遵循這些實務准則，以迅速預防、偵測和回應事件。
 
@@ -170,7 +176,7 @@ Adobe Campaign 可讓您收集資料，包括個人和敏感資訊。 因此，�
 Adobe Campaign 提供專屬於隱私權管理的各種功能：
 * 同意管理、資料保留和使用者角色。 請參閱[同意、保留和角色](#consent)。
 * 隱私權要求（存取權限與被遺忘的權利）。 請參閱[隱私權要求](#privacy-requests)。
-* 選擇退出個人資訊銷售（專屬於 CCPA）。 請參閱選擇退出個人資訊銷售(CCPA) [&#128279;](../start/privacy-ccpa.md)。
+* 選擇退出個人資訊銷售（專屬於 CCPA）。 請參閱選擇退出個人資訊銷售(CCPA)](../start/privacy-ccpa.md)。[
 
 Adobe Campaign為確保隱私權法規整備而提供的五大功能為&#x200B;**存取許可權**、**刪除許可權**、**同意管理**、**資料保留**&#x200B;以及&#x200B;**許可權管理**。
 
@@ -241,7 +247,7 @@ Adobe Campaign 的追蹤功能讓您得以使用三種 Cookie 來追蹤傳遞收
 * **工作階段** Cookie：**nlid** Cookie 包含傳送到聯絡人之電子郵件的識別碼 (**broadlogId**)，以及訊息範本的識別碼 (**deliveryId**)。 連絡人按一下由 Adobe Campaign 傳送的電子郵件中包含的 URL 後即可添加識別碼，並且允許您追蹤他們在網路上的行為。 瀏覽器關閉時，將自動清除工作階段 Cookie。 連絡人可以將其瀏覽器設定為拒絕 Cookie。
 
 * 兩個&#x200B;**永久** Cookie：
-  * **UUID** （通用唯一識別碼） Cookie在[!DNL CX Enterprise]個解決方案之間共用。 它會設定一次，直到產生新值時，從用戶端瀏覽器消失為止。 此Cookie可讓您識別造訪網站時與[!DNL CX Enterprise]解決方案互動的使用者。 您可以透過登陸頁面 (將未知的客戶活動與收件者建立關聯) 或傳遞來儲存。 此 Cookie 的說明可在[此頁面](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-mc.html?lang=zh-Hant#ec-cookies)取得。
+  * **UUID** （通用唯一識別碼） Cookie在[!DNL CX Enterprise]個解決方案之間共用。 它會設定一次，直到產生新值時，從用戶端瀏覽器消失為止。 此Cookie可讓您識別造訪網站時與[!DNL CX Enterprise]解決方案互動的使用者。 您可以透過登陸頁面 (將未知的客戶活動與收件者建立關聯) 或傳遞來儲存。 此 Cookie 的說明可在[此頁面](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-mc.html#ec-cookies)取得。
   * **nllastdelid** Cookie (在 Campaign Classic 20.3 中推出) 是永久 Cookie，包含使用者點按連結的上次傳遞之 **deliveryId**。 當工作階段 Cookie 遺失時，會使用此 Cookie 來識別將要使用的追蹤表格。
 
 《一般資料保護規範》(GDPR) 等法規規定，公司必須先取得網站使用者的同意，才能安裝 Cookie。
@@ -313,7 +319,7 @@ Adobe Campaign可讓您追蹤已傳送的電子郵件和傳遞收件者的行為
 * **驗證並整理輸入** — 驗證並整理網頁應用程式和工作流程引數中的使用者輸入，以降低插入和XSS風險。
 * **對SQL使用允許清單** — 當需要SQL或指令碼執行時，請對允許的SQL函式使用允許清單，並避免透過字串串串連從使用者輸入建立查詢。
 
-進一步瞭解[Adobe Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/security-privacy/scripting-coding-guidelines.html?lang=zh-Hant#installing-campaign-classic){target="_blank"}。
+進一步瞭解[Adobe Campaign Classic v7檔案](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/security-privacy/scripting-coding-guidelines.html#installing-campaign-classic){target="_blank"}。
 
 
 ## 個人化

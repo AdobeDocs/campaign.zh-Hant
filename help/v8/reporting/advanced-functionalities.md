@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 3%
+source-wordcount: '649'
+ht-degree: 2%
 ---
 # 進階功能{#advanced-functionalities}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何參考外部指令碼、新增指令碼活動以及新增URL引數，以便您可以處理資料、建立複雜查詢以及讓報表更易於存取。
+
+>[!ENDSHADEBOX]
 
 作為技術使用者，除了[一般屬性](properties-of-the-report.md)之外，您還可以運用進階功能來設定您的報告，例如：
 
@@ -67,7 +71,7 @@ ht-degree: 3%
 
    ![](assets/reporting_custom_js.png)
 
-若要在使用者端正常執行，參照的指令碼必須以JavaScript撰寫，且必須和常見瀏覽器相容。 如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/content/web-forms/web-forms-answers){target="_blank"} （Campaign v8檔案）。
+若要在使用者端正常執行，參照的指令碼必須以JavaScript撰寫，且必須和常見瀏覽器相容。 如需詳細資訊，請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/web-forms-answers){target="_blank"} （Campaign v8檔案）。
 
 ### 新增指令碼活動 {#script-activity}
 

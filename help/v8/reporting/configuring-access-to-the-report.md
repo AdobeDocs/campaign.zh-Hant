@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '777'
+source-wordcount: '819'
 ht-degree: 2%
 ---
 # 設定報告存取權{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定顯示內容與存取授權、建立報告的連結、預覽及發佈，以便與其他操作者共用並在可用報告清單中顯示它。
+
+>[!ENDSHADEBOX]
 
 ## 報表顯示內容 {#report-display-context}
 
@@ -141,7 +145,7 @@ ht-degree: 2%
 
 特定設定可讓您控制錯誤。 在報告的URL中找到&#x200B;**_uuid**&#x200B;設定。 您可以新增&#x200B;**&amp;_preview**&#x200B;或&#x200B;**&amp;_debug**&#x200B;設定至其中。
 
-若要深入瞭解這些設定，請參閱[網路表單](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"} （Campaign v8檔案）章節的&#x200B;**定義網路表單屬性**&#x200B;區段。
+若要深入瞭解這些設定，請參閱[網路表單](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"} （Campaign v8檔案）章節的&#x200B;**定義網路表單屬性**&#x200B;區段。
 
 ## 發佈報表 {#publishing-the-report}
 

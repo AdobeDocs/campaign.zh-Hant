@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '166'
+source-wordcount: '202'
 ht-degree: 1%
 ---
 # 儲存格{#cells}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用「儲存格」活動，以資料欄的形式檢視子集，並使用額外的索引標籤來自訂其輸入表單，以便您能促進子集操作並運用個人化功能。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Cells]**&#x200B;活動提供各種子集的檢視作為資料欄。 它有助於子集操控，也設計為利用個人化功能。
 

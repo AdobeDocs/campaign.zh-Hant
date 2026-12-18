@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1375'
+source-wordcount: '1411'
 ht-degree: 2%
 ---
 # 建立假設{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何在傳遞上建立假設、參考行銷活動傳遞中的假設，以便在傳送傳遞後自動啟動，以及在優惠方案上建立假設。
+
+>[!ENDSHADEBOX]
 
 建立/將假設連結至行銷活動選件或傳送有多種可能性：
 
@@ -173,7 +177,7 @@ ht-degree: 2%
 
    >[!NOTE]
    >
-   >如需詳細資訊，請參閱 [Campaign v8 文件](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html?lang=zh-Hant#add-a-control-group){target="_blank"}。
+   >如需詳細資訊，請參閱 [Campaign v8 文件](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-target.html#add-a-control-group){target="_blank"}。
 
 1. 開啟&#x200B;**[!UICONTROL Direct mail delivery]**&#x200B;並按一下&#x200B;**[!UICONTROL Delivery measurement]**&#x200B;圖示，然後按一下&#x200B;**[!UICONTROL Add]**。
 
@@ -195,7 +199,7 @@ ht-degree: 2%
 
    ![促銷活動測量區段，測量假設標籤，列出傳遞購買假設](assets/response_hypothesis_delivery_example_008.png)
 
-1. 啟動您的目標定位工作流程，並執行必要的檢查，直到行銷活動完成為止。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-deliveries.html?lang=zh-Hant#start-a-delivery){target=_blank}。
+1. 啟動您的目標定位工作流程，並執行必要的檢查，直到行銷活動完成為止。 請參閱[Campaign v8檔案](https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/marketing-campaign-deliveries.html#start-a-delivery){target=_blank}。
 
    ![具有進行中直接郵件傳遞的行銷活動儀表板，及其狀態、目標母體與校樣](assets/response_hypothesis_delivery_example_009.png)
 

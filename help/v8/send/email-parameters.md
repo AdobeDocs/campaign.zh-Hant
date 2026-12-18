@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 8%
+source-wordcount: '1084'
+ht-degree: 7%
 ---
 # 電子郵件參數 {#email-parameters}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選取訊息格式、設定字元編碼以及啟用一鍵式清單取消訂閱，以便您可以正確顯示特殊字元並降低投訴率，同時協助保護您的聲譽。
+
+>[!ENDSHADEBOX]
 
 本節介紹專屬於電子郵件傳送的傳送屬性中可用的選項和引數。
 
@@ -33,13 +39,13 @@ ht-degree: 8%
 
 您可以設定Adobe Campaign以保留從您的平台傳送的電子郵件副本。 此選項在[將郵件副本傳送至密件副本地址](email-bcc.md)中有詳細說明。
 
-## 選取訊息格式 {#selecting-message-formats}
+## Select訊息格式 {#selecting-message-formats}
 
 您可以變更已傳送電子郵件訊息的格式。 若要這麼做，請編輯傳遞屬性，然後按一下&#x200B;**[!UICONTROL Delivery]**&#x200B;標籤。
 
 ![傳遞屬性的[郵件格式]區段反白顯示的[傳遞]索引標籤，以及三個格式選項](assets/email-message-format.png)
 
-在視窗的下半部分選取電子郵件的格式：
+Select視窗下方的電子郵件格式：
 
 * **[!UICONTROL Use recipient preferences]** （預設模式）
 
@@ -91,7 +97,7 @@ ht-degree: 8%
 
 ## 啟用一鍵式清單取消訂閱 {#one-click-list-unsubscribe}
 
-一鍵式清單取消訂閱URL是顯示在電子郵件寄件者資訊旁邊的連結或按鈕，可讓收件者只要按一下即可立即選擇退出您的郵寄清單。<!--[Learn more](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations.html?lang=zh-Hant#list-unsubscribe){target="_blank"}-->
+一鍵式清單取消訂閱URL是顯示在電子郵件寄件者資訊旁邊的連結或按鈕，可讓收件者只要按一下即可立即選擇退出您的郵寄清單。<!--[Learn more](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations.html#list-unsubscribe){target="_blank"}-->
 
 它在ISP的電子郵件介面中顯示為&#x200B;**取消訂閱**&#x200B;連結。 例如：
 
@@ -131,7 +137,7 @@ ht-degree: 8%
 
 >[!NOTE]
 >
->您也可以手動設定[One-Click List-Unsubscribe](https://experienceleague.adobe.com/zh-hant/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations?lang=en#one-click-list-unsubscribe){target="_blank"}和[&quot;mailto&quot; List-Unsubscribe](https://experienceleague.adobe.com/zh-hant/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations?lang=en#mailto-list-unsubscribe){target="_blank"}方法。 Experience Cloud [傳遞能力最佳實務指南](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations.html?lang=zh-Hant#list-unsubscribe){target="_blank"}中會說明詳細步驟。
+>您也可以手動設定[One-Click List-Unsubscribe](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations?lang=en#one-click-list-unsubscribe){target="_blank"}和[&quot;mailto&quot; List-Unsubscribe](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations?lang=en#mailto-list-unsubscribe){target="_blank"}方法。 Experience Cloud [傳遞能力最佳實務指南](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations.html#list-unsubscribe){target="_blank"}中會說明詳細步驟。
 
 
 ## 新增SMTP標頭 {#adding-smtp-headers}

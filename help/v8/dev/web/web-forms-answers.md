@@ -21,13 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1069'
+source-wordcount: '1107'
 ht-degree: 0%
 ---
 # 網路表單答案{#web-forms-answers}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將答案儲存在資料庫欄位或本機變數中，重複使用欄位和標籤中收集的資訊，並使用儲存方塊儲存答案，以便您可以跨頁面使用表單資料。
+
+>[!ENDSHADEBOX]
 
 ## 回應儲存欄位 {#response-storage-fields}
 
@@ -153,4 +158,4 @@ ht-degree: 0%
 >
 >可能的操作包括： **[!UICONTROL Simple reconciliation]**、**[!UICONTROL Update or insertion]**、**[!UICONTROL Insertion]**、**[!UICONTROL Update]**、**[!UICONTROL Deletion]**。\
 >操作員的預設資料夾是操作員具有寫入許可權的第一個資料夾。\
->請參閱[本節](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}。
+>請參閱[本節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/getting-started/permissions/access-management){target="_blank"}。

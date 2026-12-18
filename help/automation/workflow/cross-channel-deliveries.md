@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '337'
+source-wordcount: '378'
 ht-degree: 2%
 ---
 # 跨頻道傳遞{#cross-channel-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立行銷活動工作流程，以查詢活動鎖定收件者、將收件者分割為分割活動，並選取傳送，同時加入等待活動，讓收件者不會一次收到太多傳送。
+
+>[!ENDSHADEBOX]
 
 跨頻道傳遞可在[行銷活動工作流程](campaign-workflows.md)活動的&#x200B;**[!UICONTROL Deliveries]**&#x200B;索引標籤中使用。
 
