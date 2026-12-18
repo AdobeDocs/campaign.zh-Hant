@@ -126,7 +126,7 @@ Adobe Target可使用下列型別的資料：
 
    ![Adobe Target建立重新導向選件表單，其[名稱]欄位設為[法文]對象，且[重新導向URL]欄位設為](assets/target_6.png)
 
-1. 對其餘的重新導向選件遵循相同程式。 如需詳細資訊，請參閱此[Adobe Target檔案](https://experienceleague.adobe.com/docs/target/using/experiences/offers/offer-redirect.html#experiences){target="_blank"}。
+1. 對其餘的重新導向選件遵循相同程式。 如需詳細資訊，請參閱此[Adobe Target檔案](https://experienceleague.adobe.com/docs/target/using/experiences/offers/offer-redirect.html?lang=zh-Hant#experiences){target="_blank"}。
 
 ### 建立客群 {#audiences-target}
 
