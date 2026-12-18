@@ -30,14 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '498'
 ht-degree: 7%
 ---
 # 使用實例：設定欄位替代{#use-case-configuring-the-field-substitution}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何編輯種子地址的資料結構描述並設定個人化，以設定種子地址的隨機欄位替代，以便在建立傳遞時節省時間。
+
+>[!ENDSHADEBOX]
 
 隨機欄位替代可讓您將收件者清單中的值歸因於使用者在傳送中使用此值時為空的種子地址（例如：名稱、城市等）。
 

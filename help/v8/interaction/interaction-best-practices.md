@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1269'
+source-wordcount: '1302'
 ht-degree: 0%
 ---
 # 互動最佳實務 {#interaction-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何遵循適用性規則和主張表格的最佳實務，以及如何設定電子郵件中的優惠方案空間，以避免任何問題並提高效能。
+
+>[!ENDSHADEBOX]
 
 ## 一般性建議 {#general-recommendations}
 

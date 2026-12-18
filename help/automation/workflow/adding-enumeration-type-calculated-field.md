@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '566'
-ht-degree: 1%
+source-wordcount: '603'
+ht-degree: 0%
 ---
 # 新增分項清單型別計算欄位 {#adding-an-enumeration-type-calculated-field}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將Enumerations型別計算欄位新增到查詢中，並處理遺失的列舉值是否有警告或錯誤，以便您可以讓查詢結果更易於閱讀。
+
+>[!ENDSHADEBOX]
 
 在此處，我們要建立具有&#x200B;**[!UICONTROL Enumerations]**&#x200B;型別計算欄位的查詢。 此欄位將在資料預覽視窗中產生額外的欄。 此欄會指定每個收件者（0、1和2）傳回的結果數值。 會將性別指派給新欄中的每個值：如果值等於「0」，則會將「男性」指派給「1」，將「女性」指派給「2」，或將「未指示」指派給「0」。
 

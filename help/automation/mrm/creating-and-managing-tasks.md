@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4562'
+source-wordcount: '4600'
 ht-degree: 0%
 ---
 # 建立及管理設定檔{#creating-and-managing-tasks}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立工作、指派參與者和稽核者，以及使用不同型別的工作，以便您能夠將方案和行銷活動實作細分為指派給操作員或外部服務提供者的工作。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您直接在應用程式中建立任務並管理其完整的生命週期。 方案和行銷活動實作可以細分為指派給Adobe Campaign操作員或外部服務提供者的任務。 此作業模式可讓您建立包含所有方案參與者和外部參與者的開放式共同作業環境。
 

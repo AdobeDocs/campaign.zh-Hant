@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '457'
+source-wordcount: '499'
 ht-degree: 1%
 ---
 # 控制規則{#control-rules}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用現成可用的規則執行一般檢查、建立控制規則，以及在SQL中輸入控制公式，以便在傳遞前保證訊息的有效性和品質。
+
+>[!ENDSHADEBOX]
 
 控制規則可讓您在傳送之前保證訊息的有效性和品質：字元顯示、簡訊大小、位址格式等。
 

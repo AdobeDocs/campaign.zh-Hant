@@ -22,12 +22,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '888'
+source-wordcount: '924'
 ht-degree: 0%
 ---
 # 循環和定期行銷活動 {#recurring-and-periodic-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立週期性行銷活動的範本、建立週期性行銷活動，以及建立週期性行銷活動，以便您可以根據排程自動建立工作流程和行銷活動執行個體。
+
+>[!ENDSHADEBOX]
 
 **週期性行銷活動**&#x200B;是基於特定範本的行銷活動，其工作流程已設定為根據關聯的排程執行。 目標定位會在每次執行時重複，並追蹤各種流程和目標母體。  設定之後，循環行銷活動會自動建立新工作流程（透過複製工作流程範本）並執行它。 例如，如果您需要傳送每月提醒至對象區段，請設定循環行銷活動，以便在每年年初建立12個工作流程，每個月一個。 [了解更多](#create-a-recurring-campaign)
 

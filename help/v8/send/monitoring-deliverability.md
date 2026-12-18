@@ -25,12 +25,18 @@ topic_v2:
     internal-label: Data quality
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '616'
 ht-degree: 5%
 ---
 # 監視您的傳遞能力{#monitoring-deliverability}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用傳遞能力監視工具，例如收件匣轉譯、廣播統計資料和SpamAssassin測試，並套用監視准則，以便您可以追蹤可能影響傳遞能力的資料品質和信譽度量。
+
+>[!ENDSHADEBOX]
 
 在下方，您會找到Adobe Campaign所提供各種監控工具的詳細資訊，以及運用Adobe Campaign所提供功能來監控平台傳遞能力的一些其他准則。
 
@@ -74,7 +80,7 @@ Adobe Campaign可讓您存取下列傳遞工具。
 
 >[!NOTE]
 >
->「控制面板」適用於Campaign v8 Managed Cloud Services使用者。 深入瞭解[控制面板](../config/self-service.md)。
+>控制面板適用於Campaign v8 Managed Cloud Services使用者。 深入瞭解[控制面板](../config/self-service.md)。
 
 Campaign [控制面板](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=zh-Hant){target="_blank"}提供傳遞能力的監視功能，包括子網域和憑證管理、作用中設定檔監視，以及傳遞輸送量和延遲量度。
 

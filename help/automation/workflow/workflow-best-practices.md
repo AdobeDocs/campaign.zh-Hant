@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1391'
+source-wordcount: '1420'
 ht-degree: 13%
 ---
 # 工作流程最佳實務{#workflow-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何組織、命名及監視工作流程、設定活動、更新工作流程及計畫執行，以最佳化行銷活動工作流程效能並改善工作流程設計。
+
+>[!ENDSHADEBOX]
 
 以下列出最佳化Campaign工作流程效能、改善工作流程設計和選取正確設定的一般准則。
 

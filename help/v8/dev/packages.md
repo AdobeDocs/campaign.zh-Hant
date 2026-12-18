@@ -47,12 +47,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2026'
+source-wordcount: '2060'
 ht-degree: 1%
 ---
 # 使用資料套件{#data-packages}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選擇封裝型別、匯出封裝、管理封裝定義及匯入封裝，以便您可以匯出資料設定並將其整合到另一個Adobe Campaign環境。
+
+>[!ENDSHADEBOX]
 
 ## 開始使用封裝 {#gs-data-packages}
 

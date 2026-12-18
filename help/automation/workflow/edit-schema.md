@@ -25,14 +25,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '149'
+source-wordcount: '184'
 ht-degree: 2%
 ---
 # 編輯結構描述{#edit-schema}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何重新命名輸出資料行、修改其內容，以及透過[連結]索引標籤與[編輯結構描述]活動建立聯結，讓您可以在工作流程中標準化資料結構。
+
+>[!ENDSHADEBOX]
 
 資料可以使用&#x200B;**[!UICONTROL Edit schema]**&#x200B;活動在工作流程中進行轉換、正規化及擴充（如有需要）。 它通常用於標準化資料結構：例如，您可以計算欄位或彙總的平均值，重新命名輸出欄或修改其內容。
 

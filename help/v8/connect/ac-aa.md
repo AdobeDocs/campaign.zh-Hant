@@ -5,6 +5,7 @@ feature: Analytics Integration, Reporting
 role: Admin, User
 level: Beginner
 exl-id: 11370fb6-e192-4626-944e-b80a7496e50d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/AdMAot4jNWYNIbQVxEYvvodsffQ-kc405Dk8D5FwHFk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1833'
-ht-degree: 44%
+source-wordcount: '1873'
+ht-degree: 43%
 ---
 # 合作使用Campaign與Adobe Analytics {#ac-aa}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Analytics中建立報告套裝、轉換變數、成功事件和分類集，然後設定您的行銷活動外部帳戶，以便您將電子郵件行銷活動指標和屬性傳送至Adobe Analytics。
+
+>[!ENDSHADEBOX]
 
 您可以設定Adobe Analytics以整合Campaign和Analytics。
 
@@ -315,7 +322,7 @@ Adobe Campaign提供個人化傳遞範本，供您使用或據以準備行銷活
 1. 個人化範本以符合您的需求並加以儲存。
 1. 建立新行銷活動，並從下拉式清單中選取&#x200B;**[!UICONTROL Re-marketing campaign]**&#x200B;範本。
 1. 按一下&#x200B;**[!UICONTROL Configure...]**&#x200B;連結，以指定連結至行銷活動的區段和傳送範本。
-1. 選取Analytics e[外部帳戶](#external-account-ac)及相關區段。
+1. Select Analytics e[外部帳戶](#external-account-ac)及相關區段。
 1. 選取要用於此再次行銷活動的傳送範本，然後按一下&#x200B;**[!UICONTROL Finish]**&#x200B;以關閉視窗。
 1. 按一下&#x200B;**[!UICONTROL OK]**&#x200B;以關閉行銷活動視窗。
 

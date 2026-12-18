@@ -30,13 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '866'
+source-wordcount: '901'
 ht-degree: 3%
 ---
 # 使用實例：依條件選取種子地址{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何擴充種子地址資料結構描述、更新輸入表單，以及定義動態條件以根據條件選擇種子地址，並節省設定和更新地址的時間。
+
+>[!ENDSHADEBOX]
 
 在傳遞或行銷活動的框架中，**[!UICONTROL Edit the dynamic condition...]**&#x200B;連結可讓您根據特定的選取條件選擇種子地址。
 

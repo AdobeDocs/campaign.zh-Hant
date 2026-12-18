@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1339'
+source-wordcount: '1372'
 ht-degree: 1%
 ---
 # 管理行銷資源{#managing-marketing-resources}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增、鎖定、核准及發佈行銷資源，並將其連結至行銷活動，以便您隨時可以追蹤每個資源的狀態和歷史記錄。
+
+>[!ENDSHADEBOX]
 
 使用Adobe Campaign管理和追蹤行銷活動生命週期中涉及的行銷資源。 這些行銷資源可以是白皮書、資料檔案、標誌或與行銷活動相關的任何其他資產。
 

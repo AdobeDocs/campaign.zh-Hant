@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '482'
-ht-degree: 50%
+source-wordcount: '525'
+ht-degree: 46%
 ---
 # 連結至鏡像頁面 {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增連結至映象頁面、管理其產生，以及檢查收件者的連結，這樣如果使用者在收件匣中遇到轉譯問題或損壞的影像，您可以讓使用者線上上檢視您的電子郵件。
+
+>[!ENDSHADEBOX]
 
 ## 關於映象頁面 {#about-mirror-page}
 
@@ -81,7 +87,7 @@ Adobe Campaign 產生的鏡像頁面包含所有個人化資料。
 
 1. 傳送傳遞後，請開啟並瀏覽至其&#x200B;**[!UICONTROL Delivery]**&#x200B;標籤。
 
-1. 選取收件者並按一下&#x200B;**[!UICONTROL Display the mirror page for this message...]**&#x200B;連結。
+1. Select收件者並按一下&#x200B;**[!UICONTROL Display the mirror page for this message...]**&#x200B;連結。
 
    ![已選取記錄檔的傳遞記錄，並在左下角顯示此訊息連結的映象頁面](assets/mirror-page-display.png){width="800"}
 

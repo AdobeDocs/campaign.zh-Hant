@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '534'
+source-wordcount: '569'
 ht-degree: 0%
 ---
 # 假設追蹤{#hypothesis-tracking}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何讀取假設的指標、檢視收件者回應以及開啟「假設」報告，以便您可以檢視對行銷活動和傳遞執行的假設的結果。
+
+>[!ENDSHADEBOX]
 
 假設計算的結果可在Adobe Campaign平台的各個層級取得：透過實際假設以及透過行銷活動和傳遞提供的假設報告中，可以看到由假設計算出的指標和目標母體反應。
 

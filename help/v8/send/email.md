@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '704'
-ht-degree: 7%
+source-wordcount: '740'
+ht-degree: 6%
 ---
 # 設計和傳送電子郵件
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用個人化資料、追蹤的連結和映象頁面來建立電子郵件傳遞，然後測試及驗證它，以便您能夠將個人化電子郵件傳送給目標母體。
+
+>[!ENDSHADEBOX]
 
 使用Adobe Campaign建立電子郵件傳遞，以傳送個人化電子郵件給目標群體。 [了解更多](../send/send.md)
 
@@ -59,9 +65,9 @@ ht-degree: 7%
 
    ![在Campaigns索引標籤中的傳遞清單，其傳遞節點和建立按鈕反白顯示](assets/delivery_step_1.png)
 
-1. **選取範本**
+1. **Select範本**
 
-   選取傳遞範本，然後為您的傳遞命名。 此名稱將僅對Adobe Campaign主控台的使用者可見，不會由您的收件者可見，不過此標題將顯示在您的傳遞清單中。 按一下 **[!UICONTROL Continue]**。
+   Select傳送範本，然後為您的傳送命名。 此名稱將僅對Adobe Campaign主控台的使用者可見，不會由您的收件者可見，不過此標題將顯示在您的傳遞清單中。 按一下 **[!UICONTROL Continue]**。
 
    ![已選取電子郵件傳遞範本並輸入標籤的新傳遞對話方塊，然後繼續](assets/dce_delivery_model.png)
 
@@ -117,7 +123,7 @@ ht-degree: 7%
 >
 >* [建立傳遞](../start/create-message.md)
 >* [建立並使用電子郵件範本](create-templates.md)
->* [選取您電子郵件的對象](../audiences/gs-audiences.md)
+>* [Select您的電子郵件對象](../audiences/gs-audiences.md)
 >* [驗證傳遞並傳送證明](preview-and-proof.md)
 >* [設定並傳送傳遞](configure-and-send.md)
 >* [傳遞最佳實務](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/delivery-best-practices.html?lang=zh-Hant){target="_blank"}

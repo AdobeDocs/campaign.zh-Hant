@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2288'
+source-wordcount: '2314'
 ht-degree: 2%
 ---
 # 監視工作流程的執行 {#monitoring-workflow-execution}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何顯示進度、讀取記錄、處理錯誤、防止同時執行和刪除過時資料，以避免資料庫呈指數增長。
+
+>[!ENDSHADEBOX]
 
 本節提供如何監視工作流程執行的資訊。
 

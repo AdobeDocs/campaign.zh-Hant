@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '462'
-ht-degree: 3%
+source-wordcount: '496'
+ht-degree: 2%
 ---
 # 報吿屬性{#properties-of-the-report}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何編輯一般屬性、控制存取權、翻譯報告，以及個人化HTML呈現和錯誤頁面，以便您可以設定報告以符合您的需求。
+
+>[!ENDSHADEBOX]
 
 您可以完全個人化並設定報表，以符合您的需求。 若要這麼做，請編輯其屬性。 透過活動序列圖表上方的&#x200B;**[!UICONTROL Properties]**&#x200B;按鈕存取報告屬性。
 

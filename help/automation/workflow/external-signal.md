@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 2%
+source-wordcount: '235'
+ht-degree: 1%
 ---
 # 外部訊號{#external-signal}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用外部訊號活動、透過PostEvent呼叫啟動其轉變，以及定義未收到訊號時的到期事件，以便在工作流程中觸發執行一組工作。
+
+>[!ENDSHADEBOX]
 
 **外部訊號**&#x200B;活動可讓您觸發執行工作流程中的一組工作至排程。
 

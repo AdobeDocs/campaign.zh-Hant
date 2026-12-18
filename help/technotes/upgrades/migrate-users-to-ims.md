@@ -7,12 +7,18 @@ product_v2:
     internal-label: Campaign
   - id: d0e9f0b2-1f2b-4134-9844-49cd4e950f27
     internal-label: Campaign v8
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1592'
+source-wordcount: '1628'
 ht-degree: 2%
 ---
 # 將Campaign運運算元移轉至Adobe Identity Management系統(IMS) {#migrate-users-to-ims}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何找出您是否受到影響、遵循重要移轉步驟，以及新增電子郵件至原生運運算元，讓您的環境在Adobe Identity Management系統上安全且標準化。
+
+>[!ENDSHADEBOX]
 
 自Campaign v8.6開始，改善對Campaign v8的驗證流程。 所有操作員都將使用[Adobe Identity Management System (IMS)](https://helpx.adobe.com/tw/enterprise/using/identity.html){target="_blank"} **only**&#x200B;連線至Campaign。 不再允許以使用者/密碼（亦稱為原生驗證）連線。 Adobe建議您在Campaign v8.5.2中執行此移轉，以便能夠順利移轉至Campaign v8.6。
 

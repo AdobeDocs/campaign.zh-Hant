@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '367'
+source-wordcount: '400'
 ht-degree: 2%
 ---
 # 關於產品建議模擬{#about-offers-simulation}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用執行設定、範圍和報告軸建立模擬，以便測試和調整優惠方案主張，而不需要過度或過少徵求目標。
+
+>[!ENDSHADEBOX]
 
 **Simulation**&#x200B;模組可讓您在將您的主張傳送給收件者之前，先測試屬於類別或環境的優惠方案分佈。
 

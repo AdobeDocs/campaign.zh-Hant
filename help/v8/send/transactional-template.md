@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 858c9216-c5a0-4bf9-b4b0-91e403293f73
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uHf2o7h-iEwuPhNgjT-sAOES0A-uzpye9UGgZkgxdOA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1489'
+source-wordcount: '1525'
 ht-degree: 0%
 ---
 # 建立並發佈您的異動訊息範本{#template-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立範本及其內容、使用種子地址進行測試、預覽和校樣，然後發佈，以便您可以傳送連結到即時和批次事件的訊息。
+
+>[!ENDSHADEBOX]
 
 每個事件都可以觸發個人化訊息。 為了做到這點，您需要建立符合每個事件型別的訊息範本。 範本包含個人化交易式訊息的必要資訊。 您也可以使用範本來測試訊息預覽，並在傳送給最終目標之前使用種子地址傳送校樣。
 
@@ -113,7 +120,7 @@ ht-degree: 0%
 
    ![種子地址對話方塊，標籤、電子郵件和外部識別碼欄位已填入](assets/messagecenter_create_seed_2.png)
 
-1. 插入測試資料。 [在Campaign Classic v7檔案中進一步瞭解個人化資料](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
+1. 插入測試資料。 [在Campaign Classic v7檔案中進一步瞭解個人化資料](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}
 
    ![種子位址對話方塊，其內容區段中的測試資料是以XML格式寫入的事件內容](assets/messagecenter_create_custo_3.png)
 

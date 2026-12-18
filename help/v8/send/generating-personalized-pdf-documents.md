@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '517'
+source-wordcount: '552'
 ht-degree: 4%
 ---
 # 產生個人化 PDF 文件{#generating-personalized-pdf-documents}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何產生電子郵件附件的變數PDF檔案、建置動態表格和插入外部影像，以便您可以使用與電子郵件個人化相同的JavaScript功能來個人化檔案。
+
+>[!ENDSHADEBOX]
 
 ## 關於變數PDF檔案 {#about-variable-pdf-documents}
 

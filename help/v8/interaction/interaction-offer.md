@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 4dc2008d-681c-4a79-8fc8-c270c9224ab9
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RcdMeKFZIeitseKyZb72sz6O1y7lhtwajxwAr5V9vLo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -29,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1151'
 ht-degree: 2%
 ---
 # 建立產品建議
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立優惠方案、設定其適用期間和篩選器、指派權重，讓引擎能夠決定多個優惠方案、定義其內容並預覽。
+
+>[!ENDSHADEBOX]
 
 若要建立選件，請遵循下列步驟：
 
@@ -178,7 +185,7 @@ ht-degree: 2%
 
    ![優惠方案的預覽索引標籤，列出要為每個優惠方案空間預覽的宣告。](assets/offer_preview_create_001.png)
 
-1. 選取您要檢視之優惠方案的呈現方式。
+1. Select代表您要檢視的優惠。
 
    ![預覽索引標籤，並展開Email /clients表示以顯示演算後的選件內容。](assets/offer_preview_create_002.png)
 

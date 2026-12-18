@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 1526048d-9f02-4853-948f-8fb618670dbd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/A1EyDmVc2Y7okJFeFT7lsckZm8-IFDD-XFIqpb-Q7v8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '748'
+source-wordcount: '779'
 ht-degree: 5%
 ---
 # 傳遞分析 {#analyze-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何開始傳遞分析、讀取其結果，以及設定分析設定和核准模式，以便您可以無風險地開始或取消分析。
+
+>[!ENDSHADEBOX]
 
 分析是傳送準備步驟。 一旦定義目標對象，且訊息內容準備好並進行測試後，即可啟動它。 在傳遞分析期間，會計算目標母體並準備傳遞內容。 完成傳遞後，便可傳送內容。
 
@@ -39,7 +46,7 @@ ht-degree: 5%
 若要準備傳送，請確定已定義傳送內容和目標，然後遵循下列步驟：
 
 1. 在傳遞視窗中，按一下&#x200B;**[!UICONTROL Send]**&#x200B;按鈕。
-1. 選取&#x200B;**[!UICONTROL Deliver as soon as possible]**&#x200B;以執行對象計算，並準備立即傳送的內容。 您也可以將傳送延遲到較晚的日期，或是在未準備內容的情況下取得母體預估值。
+1. Select **[!UICONTROL Deliver as soon as possible]**&#x200B;來執行對象計算，以及即時傳送的內容準備。 您也可以將傳送延遲到較晚的日期，或是在未準備內容的情況下取得母體預估值。
 
    ![傳送至主要傳遞目標對話方塊，並選取儘快傳遞，加上分析按鈕](assets/delivery-analysis-start.png)
 
@@ -98,7 +105,7 @@ ht-degree: 5%
 
   如果在分析期間產生警告（例如，如果傳送主題中的某些字元強調等），您可以設定傳送以定義是否仍應執行。 依預設，使用者必須在分析階段結束時確認傳送訊息：這是&#x200B;**手動**&#x200B;驗證。
 
-  從適當欄位的下拉式清單中選取其他核准模式。
+  Select是適當欄位中下拉式清單的另一個核准模式。
 
   可使用下列核准模式：
 

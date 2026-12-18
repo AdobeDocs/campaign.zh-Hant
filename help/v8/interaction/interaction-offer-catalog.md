@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: Developer
 level: Beginner
 exl-id: 911096e2-0307-46a8-873c-ee2248b8e3e8
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/mEif2EAPpb8XtjHY-eWxEfnRS-zdx5ezYI1Td9JPbG0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -22,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '500'
 ht-degree: 1%
 ---
 # 建立產品建議目錄
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立具備資格日期的優惠方案類別，並新增遞補類別，以便在沒有較高權重的優惠方案時，收件者將至少收到此類別的一個優惠方案。
+
+>[!ENDSHADEBOX]
 
 作為&#x200B;**優惠方案管理員**，您負責建立優惠方案目錄。
 

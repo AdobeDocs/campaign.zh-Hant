@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '501'
+source-wordcount: '536'
 ht-degree: 4%
 ---
 # 設定Campaign-AEM整合{#configuring-the-integration}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何安裝AEM整合套件、設定外部帳戶及篩選AEM資源，以便擷取特別設計用於Adobe Campaign的Experience Manager內容。
+
+>[!ENDSHADEBOX]
 
 ## Adobe Campaign中的設定步驟 {#configuring-in-adobe-campaign}
 

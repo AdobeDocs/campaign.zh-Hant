@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '838'
+source-wordcount: '867'
 ht-degree: 2%
 ---
 # 傳送及監視您的電子郵件  {#send-and-monitor-emails}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何監視您的電子郵件傳遞、瞭解Campaign MTA，以及遵循電子郵件回饋服務狀態，以便您可以確認訊息已正確傳送。
+
+>[!ENDSHADEBOX]
 
 當傳送已設定好並準備好傳送時，請確定您已執行傳送分析。 [了解更多](delivery-analysis.md)
 

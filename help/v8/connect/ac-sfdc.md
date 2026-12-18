@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '403'
+source-wordcount: '433'
 ht-degree: 2%
 ---
 # 使用 Campaign 及 SFDC{#crm-sfdc}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立Salesforce外部帳戶、選取要同步處理的資料表，以及同步列舉，以便將Salesforce資料匯入並匯出至Adobe Campaign。
+
+>[!ENDSHADEBOX]
 
 瞭解如何設定Campaign CRM聯結器，將Campaign v8連線至&#x200B;**Salesforce.com**。
 
@@ -67,7 +73,7 @@ ht-degree: 2%
    * 輸入您的Salesforce密碼。
    * 您可以忽略&#x200B;**[!UICONTROL Client identifier]**&#x200B;欄位。
    * 複製/貼上您的Salesforce **[!UICONTROL Security token]**
-   * 選取您的&#x200B;**[!UICONTROL API version]**。 支援的SFDC API版本列於Campaign [相容性矩陣](../start/compatibility-matrix.md)。
+   * Select您的&#x200B;**[!UICONTROL API version]**。 支援的SFDC API版本列於Campaign [相容性矩陣](../start/compatibility-matrix.md)。
 
 1. 使用&#x200B;**啟用**&#x200B;選項Select，在Campaign中啟用帳戶。
 
@@ -92,7 +98,7 @@ ht-degree: 2%
 建立結構描述後，您就可以從Salesforce自動將分項清單同步到Adobe Campaign。
 
 1. 從&#x200B;**[!UICONTROL Synchronizing enumerations...]**&#x200B;連結開啟助理。
-1. 選取符合Adobe Campaign分項清單的Salesforce分項清單。
+1. Select：與Salesforce分項清單相符的Adobe Campaign分項清單。
 您可以將Adobe Campaign列舉的所有值取代為CRM的值：若要這麼做，請在&#x200B;**[!UICONTROL Replace]**&#x200B;欄中選取&#x200B;**[!UICONTROL Yes]**。
 
    ![使用「取代」欄同步化將CRM列舉對應到Campaign列舉的列舉對話方塊](assets/sfdc-enum.png)

@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '678'
-ht-degree: 2%
+source-wordcount: '710'
+ht-degree: 1%
 ---
 # 稽核軌跡{#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取稽核軌跡、檢查對您的實體進行的最後修改，以及針對特定活動啟用或停用它以節省資料庫空間。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign中的&#x200B;**[!UICONTROL Audit trail]**&#x200B;功能提供您對執行個體內重要實體所做的所有修改的詳細記錄，通常是對執行個體的順利作業產生重大影響的修改。 它可作為即時記錄，在發生動作和事件時擷取詳細的清單。
 
@@ -109,7 +115,7 @@ Adobe Campaign中的&#x200B;**[!UICONTROL Audit trail]**&#x200B;功能提供您�
 
 1. **[!UICONTROL Audit trail]**&#x200B;視窗會開啟，其中包含您的實體清單。 Adobe Campaign將稽核其他實體的建立、編輯和刪除動作。
 
-   選取其中一個實體以深入瞭解最後的修改。
+   Select其中一個實體，以進一步瞭解最後的修改。
 
 1. **[!UICONTROL Audit entity]**&#x200B;視窗會提供您所選實體的詳細資訊，例如：
 
@@ -135,7 +141,7 @@ Adobe Campaign中的&#x200B;**[!UICONTROL Audit trail]**&#x200B;功能提供您�
 
 1. 在&#x200B;**[!UICONTROL Administration]**&#x200B;功能表下，選取&#x200B;**[!UICONTROL Platform]**&#x200B;然後&#x200B;**[!UICONTROL Options]**。
 
-1. 根據您想要啟動/取消啟動的實體，選取下列選項之一：
+1. 根據您想要啟用/停用的實體，Select會提供下列其中一個選項：
 
    * 針對工作流程： **[!UICONTROL XtkAudit_Workflows]**
    * 針對結構描述： **[!UICONTROL XtkAudit_DataSchema]**

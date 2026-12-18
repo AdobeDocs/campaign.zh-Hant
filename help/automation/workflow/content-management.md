@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '566'
+source-wordcount: '600'
 ht-degree: 1%
 ---
 # 內容管理{#content-management}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選取內容、更新其主旨或XML內容，以及儲存或產生內容，以便您可以根據此內容來建立和操作內容並產生檔案。
+
+>[!ENDSHADEBOX]
 
 **內容管理**&#x200B;活動可讓您建立和操作內容，並根據此內容產生檔案。 然後可以透過「傳送」活動傳遞此內容。
 

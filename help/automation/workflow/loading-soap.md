@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '281'
+source-wordcount: '324'
 ht-degree: 3%
 ---
 # 載入 (SOAP){#loading-soap}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用XML範例或WSDL、檢閱已識別的資料行，並輸入初始化、反複和最終化指令碼，以便在無法透過外部資料庫中的FDA直接收集資料時可以收集資料。
+
+>[!ENDSHADEBOX]
 
 >[!CAUTION]
 >

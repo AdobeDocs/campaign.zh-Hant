@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '793'
+source-wordcount: '831'
 ht-degree: 1%
 ---
 # 管理資料夾和檢視 {#folders-and-views}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何套用資料夾的最佳實務、建立資料夾，以及將資料夾轉換為檢視，以便您可以顯示實際儲存在相同型別之其他資料夾中的資料。
+
+>[!ENDSHADEBOX]
 
 Campaign資料夾是瀏覽器樹狀結構中的節點。 根據它們的型別，它們包含特定型別的資料。
 

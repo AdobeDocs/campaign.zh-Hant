@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '797'
+source-wordcount: '834'
 ht-degree: 1%
 ---
 # 跨頻道傳遞工作流程{#cross-channel-delivery-workflow}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立對象、建立包含優惠方案的電子郵件，以及依行為來區隔收件者，以便您可以傳送電子郵件給群組，以及傳送簡訊給其他群組。
+
+>[!ENDSHADEBOX]
 
 此使用案例提供的範例涉及跨通道傳送工作流程。 跨通道傳遞的一般概念在[本節](cross-channel-deliveries.md)中呈現。
 

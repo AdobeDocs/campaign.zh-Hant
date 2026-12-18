@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '788'
+source-wordcount: '825'
 ht-degree: 1%
 ---
 # 簡訊傳遞設定 {#sms-settings}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在傳遞範本中設定簡訊索引標籤欄位，例如寄件者地址、傳輸模式及每則訊息的簡訊數目上限，以避免每則簡訊傳遞重複設定。
+
+>[!ENDSHADEBOX]
 
 簡訊傳送所需的技術設定如下：
 

@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '173'
-ht-degree: 6%
+source-wordcount: '211'
+ht-degree: 5%
 ---
 # 依儲存格列出的產品建議{#offers-by-cell}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何選取優惠方案空間、使用篩選和限制規則定義子集，以及在「互動」中選擇每個子集的優惠方案，以便您可以指定呈現給每個區段的優惠方案。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Offers by cell]**&#x200B;活動可讓您將入站母體（例如從查詢）分配至數個區段，並指定要針對每個區段呈現的選件。
 

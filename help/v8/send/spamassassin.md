@@ -19,12 +19,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '315'
+source-wordcount: '354'
 ht-degree: 2%
 ---
 # SpamAssassin{#spamassassin}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在[預覽]索引標籤中選取收件者，並閱讀[點數/規則/說明]區段，以便您可以對電子郵件評分，並檢視郵件是否具有被視為垃圾郵件的風險。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可設定為搭配[SpamAssassin](https://spamassassin.apache.org){target="_blank"} （用於電子郵件垃圾郵件篩選的協力廠商服務）使用。 這可讓您對電子郵件評分，以判斷郵件是否在收到時遭到的反垃圾郵件工具視為垃圾郵件的風險。
 
@@ -50,7 +56,7 @@ SpamAssassin運用各種垃圾郵件偵測技術，包括：
 
 
 1. 移至 **[!UICONTROL Preview]** 索引標籤。
-1. 選取收件者以預覽您的傳遞。
+1. Select收件者以預覽您的傳遞。
 
    ![開啟收件者清單的[傳遞預覽]索引標籤，以選擇反垃圾郵件檢查的收件者](assets/s_tn_del_preview_spamassassin_recipient.png)
 

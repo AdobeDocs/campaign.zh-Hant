@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1332'
+source-wordcount: '1370'
 ht-degree: 11%
 ---
 # 重複資料刪除{#deduplication}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何將傳入流程與Union活動統一、設定重複資料刪除方法以排除重複專案，以及將欄位合併為單一記錄，以避免將傳遞多次傳送給相同的收件者。
+
+>[!ENDSHADEBOX]
 
 重複資料刪除會從入站活動的結果中刪除重複專案。 可在電子郵件地址、電話號碼或其他欄位上執行重複資料刪除。
 

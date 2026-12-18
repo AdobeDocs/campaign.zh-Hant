@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 54%
+source-wordcount: '858'
+ht-degree: 52%
 ---
 # 傳送時間最佳化和預測性參與計分{#optimize-message-delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解「預測性傳送時間最佳化」和「預測性參與計分」模型可為Managed Cloud Services客戶提供哪些服務，以便您預測最佳傳送時間以及收件者參與訊息或選擇退出的可能性。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign的傳送時間最佳化和預測性參與計分功能採用AI和機器學習，可以根據歷史參與量度來分析和預測開放率、最佳傳送時間和可能的流失率。
 

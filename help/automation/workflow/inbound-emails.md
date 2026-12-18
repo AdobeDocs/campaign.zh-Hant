@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '382'
-ht-degree: 1%
+source-wordcount: '419'
+ht-degree: 0%
 ---
 # 傳入電子郵件{#inbound-emails}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何輸入POP3伺服器引數、編寫處理每封郵件的指令碼，以及設定排程和到期日，以便從POP3郵件伺服器下載和處理電子郵件訊息。
+
+>[!ENDSHADEBOX]
 
 **傳入電子郵件**&#x200B;活動可讓您從POP3郵件伺服器下載及處理電子郵件訊息。
 

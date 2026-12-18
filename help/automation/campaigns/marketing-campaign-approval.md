@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2636'
+source-wordcount: '2662'
 ht-degree: 1%
 ---
 # 設定及管理核准流程 {#approval-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何啟用核准、選取稽核者以及檢閱和核准傳遞，以便在需要動作時通知操作員。
+
+>[!ENDSHADEBOX]
 
 每個組織都必須有專屬的行銷活動建立與核准方法與人員。 行銷活動核准流程涉及協調多個利害關係人：數位行銷人員、傳遞經理、內容經理以及外部擁有者，例如合作夥伴或供應商。
 

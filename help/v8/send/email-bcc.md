@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
+source-wordcount: '423'
 ht-degree: 1%
 ---
 # 將郵件副本傳送至密件副本地址 {#bcc}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在傳遞範本上啟用電子郵件密件副本，並遵循護欄，以便您可以在密件副本地址中保留已傳送電子郵件的復本，以供外部系統處理和封存。
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!NOTE]
@@ -51,7 +57,7 @@ Adobe Campaign本身不會管理封存的檔案。 與已傳送電子郵件相�
 
 >[!NOTE]
 >
->作為Managed Cloud Services使用者，[聯絡Adobe](../start/campaign-faq-comprehensive.md#support){target="_blank"}以傳達要用於封存的密件副本電子郵件地址。
+>以Managed Cloud Services使用者身分，[聯絡Adobe](../start/campaign-faq-comprehensive.md#support){target="_blank"}以傳達要用於封存的密件副本電子郵件地址。
 
 ## 啟用電子郵件密件副本 {#enable-bcc}
 

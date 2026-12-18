@@ -17,12 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '117'
-ht-degree: 3%
+source-wordcount: '155'
+ht-degree: 2%
 ---
 # 時間限制{#time-constraint}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定「時間」限制活動的時間範圍，並選擇是否在該時間範圍之外重新啟動工作，以便您可以延遲或捨棄工作。
+
+>[!ENDSHADEBOX]
 
 **時間限制**&#x200B;活動可讓您延遲執行任務或捨棄該任務。
 

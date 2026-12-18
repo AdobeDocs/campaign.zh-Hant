@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '320'
+source-wordcount: '350'
 ht-degree: 5%
 ---
 # 種子地址{#seed-addresses}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何擴充nms:seedMember結構描述並修改seedMember表單，以便在種子地址中參考自訂收件者表格的欄位。
+
+>[!ENDSHADEBOX]
 
 如果收件者表格是自訂表格，則需要其他設定。 **[!UICONTROL nms:seedMember]**&#x200B;結構描述必須延伸。 種子地址會新增一個標籤，用於定義適當的欄位，如下所示：
 

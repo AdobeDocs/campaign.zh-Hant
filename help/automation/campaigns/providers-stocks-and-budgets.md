@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2173'
+source-wordcount: '2211'
 ht-degree: 1%
 ---
 # 供應商、庫存和預算{#providers-stocks-and-budgets}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立服務提供者及其成本結構、設定存貨與訂單管理，以及計算預算，以便您可以決定與交貨相關的成本並管理相關存貨。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您定義服務提供者，讓他們參與促銷活動內所執行的工作。 有關服務提供者與相關成本結構的資訊，由Adobe Campaign管理員從主檢視中定義。 服務提供者會從交貨中參考，其成本結構可讓您計算與此交貨相關的成本以及相關的存貨管理。
 

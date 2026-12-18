@@ -36,12 +36,18 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
+source-wordcount: '295'
 ht-degree: 2%
 ---
 # 關於內容管理{#about-content-management}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解內容管理模組提供哪些功能，包括以多種格式編輯結構化訊息及產生檔案，以及其限制，以便您可以建立、驗證及發佈訊息。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Content Manager模組是特定的[內建套件](../architecture/built-in-packages.md)，您可以安裝它來建立週期性電子報或網站。 它可以協助您建立、驗證及發佈訊息。
 

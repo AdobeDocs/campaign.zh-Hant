@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '796'
+source-wordcount: '834'
 ht-degree: 2%
 ---
 # 傳送報吿至清單{#send-a-report-to-a-list}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立收件者清單、傳遞範本和工作流程，以便您每月能夠產生PDF格式的追蹤指標報告，並將其傳送給收件者清單。
+
+>[!ENDSHADEBOX]
 
 此使用案例詳細說明如何以PDF格式產生每月立即可用的&#x200B;**[!UICONTROL Tracking indicators]**&#x200B;報告，以及如何將其傳送給收件者清單。
 

@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1850'
+source-wordcount: '1882'
 ht-degree: 1%
 ---
 # 選取行銷活動的客群 {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何傳送至群組、在行銷活動工作流程中建立對象，以及新增控制群組，以便在訊息傳遞後監視收件者的行為。
+
+>[!ENDSHADEBOX]
 
 在行銷活動中，您可以針對每次傳送定義：
 

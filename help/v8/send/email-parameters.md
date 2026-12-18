@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1048'
-ht-degree: 8%
+source-wordcount: '1084'
+ht-degree: 7%
 ---
 # 電子郵件參數 {#email-parameters}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選取訊息格式、設定字元編碼以及啟用一鍵式清單取消訂閱，以便您可以正確顯示特殊字元並降低投訴率，同時協助保護您的聲譽。
+
+>[!ENDSHADEBOX]
 
 本節介紹專屬於電子郵件傳送的傳送屬性中可用的選項和引數。
 
@@ -33,13 +39,13 @@ ht-degree: 8%
 
 您可以設定Adobe Campaign以保留從您的平台傳送的電子郵件副本。 此選項在[將郵件副本傳送至密件副本地址](email-bcc.md)中有詳細說明。
 
-## 選取訊息格式 {#selecting-message-formats}
+## Select訊息格式 {#selecting-message-formats}
 
 您可以變更已傳送電子郵件訊息的格式。 若要這麼做，請編輯傳遞屬性，然後按一下&#x200B;**[!UICONTROL Delivery]**&#x200B;標籤。
 
 ![傳遞屬性的[郵件格式]區段反白顯示的[傳遞]索引標籤，以及三個格式選項](assets/email-message-format.png)
 
-在視窗的下半部分選取電子郵件的格式：
+Select視窗下方的電子郵件格式：
 
 * **[!UICONTROL Use recipient preferences]** （預設模式）
 

@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '892'
+source-wordcount: '935'
 ht-degree: 3%
 ---
 # 輸入表單{#input-forms}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建構輸入表單，讓您可以取得自動調整成對應資料型別的編輯控制項，並使用結構描述中定義的標籤，然後設定其格式，並使用清單型別控制項和容器。
+
+>[!ENDSHADEBOX]
 
 以下是有關在Adobe Campaign中使用輸入表單的一些一般原則。
 

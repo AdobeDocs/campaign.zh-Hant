@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1775'
+source-wordcount: '1815'
 ht-degree: 1%
 ---
 # 查詢傳遞資訊 {#querying-delivery-information}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何計算特定傳遞的點按次數、尋找已開啟或未開啟傳遞的收件者，以及依行為分割收件者，以便您可以根據收件者行為追蹤第一個傳遞。
+
+>[!ENDSHADEBOX]
 
 ## 特定傳送的點按次數 {#number-of-clicks-for-a-specific-delivery}
 

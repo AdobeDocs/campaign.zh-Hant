@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '80'
-ht-degree: 12%
+source-wordcount: '113'
+ht-degree: 8%
 ---
 # 控管工作流程 {#controlling-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用包含工作流程ID的POST要求來啟動、暫停、恢復和停止工作流程，以便您可以直接從REST API控制工作流程。
+
+>[!ENDSHADEBOX]
 
 您可以透過包含工作流程ID和所需執行命令的POST請求，直接從REST API控制工作流程：
 

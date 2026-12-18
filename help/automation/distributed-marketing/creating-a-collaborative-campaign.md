@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1151'
+source-wordcount: '1189'
 ht-degree: 2%
 ---
 # 建立協作行銷活動{#creating-a-collaborative-campaign-intro}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何透過表單、行銷活動、目標核准或簡單的行銷活動來建立合作行銷活動，以及建立行銷活動套件，讓行銷活動可供本機實體使用。
+
+>[!ENDSHADEBOX]
 
 中央實體會從&#x200B;**分散式行銷**&#x200B;行銷活動範本建立合作行銷活動。 請參閱[開始使用分散式行銷](about-distributed-marketing.md)。
 

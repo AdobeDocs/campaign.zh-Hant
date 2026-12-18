@@ -5,6 +5,7 @@ feature: Schema Extension
 role: Developer
 level: Intermediate, Experienced
 exl-id: e8ad021c-ce2e-4a74-b9bf-a989d8879fd1
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/2T0OxjyVTM9-lzsOfcaqv81YVtVvrNpprpyC0VLoWgU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '401'
+source-wordcount: '437'
 ht-degree: 2%
 ---
 # 篩選結構{#filter-schemas}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用系統篩選器篩選結構描述存取權、保護內建結構描述，以及修改其系統篩選器，以便您可以管理結構描述中詳述的實體的讀取和寫入許可權。
+
+>[!ENDSHADEBOX]
 
 ## 系統篩選器 {#system-filters}
 

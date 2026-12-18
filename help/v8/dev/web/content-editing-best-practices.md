@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '599'
+source-wordcount: '634'
 ht-degree: 3%
 ---
 # 內容編輯最佳實務{#content-editing-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解HTML範本應遵循哪些准則、數位內容編輯器支援的格式和程式碼頁面，以及狀態訊息的意義，讓您以最佳方式維持編輯器運作。
+
+>[!ENDSHADEBOX]
 
 為確保編輯器最佳化操作，我們建議遵循以下准則：
 

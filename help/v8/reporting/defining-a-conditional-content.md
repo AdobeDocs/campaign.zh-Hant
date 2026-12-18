@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 4%
+source-wordcount: '322'
+ht-degree: 3%
 ---
 # 定義條件式內容{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定報告專案的可見性條件，並使用測試活動來變更頁面順序，以便您可以根據條件控制顯示哪些專案和頁面。
+
+>[!ENDSHADEBOX]
 
 您可以設定顯示特定報表專案或頁面的條件。
 

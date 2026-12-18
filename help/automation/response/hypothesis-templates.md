@@ -29,14 +29,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1828'
+source-wordcount: '1864'
 ht-degree: 1%
 ---
 # 假設範本{#hypothesis-templates}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何建立假設範本，並設定其執行設定、交易和範圍，以便您可以定義測量回應的內容，無論是傳遞或選件。
+
+>[!ENDSHADEBOX]
 
 ## 建立假設模型 {#creating-a-hypothesis-model}
 

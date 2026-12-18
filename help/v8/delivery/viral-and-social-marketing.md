@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '580'
-ht-degree: 2%
+source-wordcount: '621'
+ht-degree: 1%
 ---
 # 病毒式行銷及社交行銷{#viral-and-social-marketing}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增社交網路共用連結、設定訊息轉寄給朋友，以及追蹤社交網路共用，讓您能夠讓傳遞收件者或網站訪客與其網路共用資訊。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您設定鼓勵病毒式行銷的工具。
 

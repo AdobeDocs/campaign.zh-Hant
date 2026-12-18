@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '355'
+source-wordcount: '391'
 ht-degree: 2%
 ---
 # 變更資料來源 {#change-data-source}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將工作表格移至預設的Campaign本機資料庫，並切換回雲端資料庫，讓您能夠更靈活地管理不同資料來源的資料。
+
+>[!ENDSHADEBOX]
 
 使用&#x200B;**[!UICONTROL Change data source]**&#x200B;活動變更[工作流程工作表](use-workflow-data.md#work-table)的資料來源。 此活動可提供更大的彈性，用於管理不同資料來源(例如同盟資料存取(FDA)、Campaign Cloud資料庫(FFDA)和Campaign本機資料庫)的資料。
 

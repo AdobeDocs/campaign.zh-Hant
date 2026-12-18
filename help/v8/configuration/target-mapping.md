@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '506'
+source-wordcount: '544'
 ht-degree: 2%
 ---
 # 目標對應{#target-mapping}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立連結至自訂資料表的結構描述、執行目標對應建立助理，以及使用對應作為傳遞的目標，以便您可以使用自訂資料表。
+
+>[!ENDSHADEBOX]
 
 在以下兩種情況下，需要建立目標對應：
 

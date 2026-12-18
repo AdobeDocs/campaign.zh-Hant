@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
+source-wordcount: '916'
 ht-degree: 2%
 ---
 # 設定管道 {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立Adobe Developer專案、設定管道選項和Consumer引數，以及驗證設定，好讓傳送電子郵件的行銷活動工作流程使用觸發器進行目標定位。
+
+>[!ENDSHADEBOX]
 
 在執行個體設定檔案中設定驗證引數，例如，客戶ID、私密金鑰和驗證端點。
 

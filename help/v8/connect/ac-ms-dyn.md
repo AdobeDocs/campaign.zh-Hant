@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1472'
+source-wordcount: '1509'
 ht-degree: 2%
 ---
 # 合作使用Campaign與Microsoft Dynamics 365{#crm-ms-dynamics}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定Microsoft Dynamics 365、建立Campaign外部帳戶、選取要同步處理的資料表，以及同步列舉，以便將連絡人傳遞至Adobe Campaign，並傳回共用行銷活動績效資料。
+
+>[!ENDSHADEBOX]
 
 在跨頻道通訊上啟用您的CRM資料：瞭解如何將聯絡人從&#x200B;**Microsoft Dynamics 365**&#x200B;傳遞到Adobe Campaign，並從Adobe Campaign將行銷活動績效資料（傳送、開啟、點按和退回）分享回Microsoft Dynamics 365。
 
@@ -120,15 +126,15 @@ ht-degree: 2%
 
 1. 導覽至&#x200B;**Azure Active Directory >應用程式註冊**，然後選取先前建立的應用程式。
 1. 按一下左上方的&#x200B;**設定**。
-1. 在&#x200B;**必要的許可權**&#x200B;上，按一下&#x200B;**新增**&#x200B;和&#x200B;**選取API > Dynamics CRM Online**。
-1. 按一下&#x200B;**選取**，啟用&#x200B;**以組織使用者身分存取Dynamics 365**&#x200B;核取方塊，然後按一下&#x200B;**選取**。
+1. 在&#x200B;**必要的許可權**&#x200B;上，按一下&#x200B;**新增**&#x200B;和&#x200B;**Select an API > Dynamics CRM Online**。
+1. 按一下&#x200B;**Select**，啟用&#x200B;**以組織使用者身分存取Dynamics 365**&#x200B;核取方塊，然後按一下&#x200B;**Select**。
 1. 然後，從您的應用程式中，選取&#x200B;**管理**&#x200B;功能表下的&#x200B;**資訊清單**。
 1. 從&#x200B;**資訊清單**&#x200B;編輯器中，將`allowPublicClient`屬性從`null`設定為`true`，然後按一下&#x200B;**儲存**。
 
 **步驟2**：授予管理員同意
 
 1. 導覽至&#x200B;**Azure Active Directory >企業應用程式**。
-1. 選取您要授與租使用者範圍管理同意的應用程式。
+1. Select您要授予租使用者範圍管理員同意的應用程式。
 1. 從左窗格功能表，選取&#x200B;**安全性**&#x200B;下的&#x200B;**許可權**。
 1. 按一下&#x200B;**授予管理員同意**。
 
@@ -170,8 +176,8 @@ ht-degree: 2%
 首先，您必須建立Microsoft Dynamics 365外部帳戶。
 
 1. 瀏覽Campaign檔案總管的&#x200B;**[!UICONTROL Administration > Platform > External accounts]**&#x200B;節點並建立外部帳戶。
-1. 在&#x200B;**型別**&#x200B;區段中選取&#x200B;**[!UICONTROL Microsoft Dynamics CRM]**&#x200B;外部帳戶。
-1. 在&#x200B;**[!UICONTROL CRM O-Auth type]**&#x200B;下拉式清單中選取驗證方法。
+1. **型別**&#x200B;區段中的Select **[!UICONTROL Microsoft Dynamics CRM]**&#x200B;外部帳戶。
+1. Select **[!UICONTROL CRM O-Auth type]**&#x200B;下拉式清單中的驗證方法。
 
    ![具有伺服器、帳戶、CRM O-Auth型別、密碼和CRM版本](assets/ms-dyn-external-account.png)的Microsoft Dynamics CRM外部帳戶
 
@@ -192,18 +198,18 @@ ht-degree: 2%
       * **使用者端識別碼**：可從Microsoft Azure管理入口網站找到的應用程式（使用者端）識別碼，如[取得Dynamics 365使用者端ID](#get-client-id-microsoft)中所述。
       * **CRM版本**：選擇Dynamics CRM 365 CRM版本。
 
-1. 選取&#x200B;**啟用**&#x200B;選項，以在Campaign中啟用帳戶。
+1. 使用&#x200B;**啟用**&#x200B;選項Select，在Campaign中啟用帳戶。
 
 >[!NOTE]
 >
 >若要核准此設定，請先登出再重新登入Adobe Campaign使用者端主控台。
 
-### 選取要同步的資料表{#ms-dyn-create-tables}
+### 要同步的Select表格{#ms-dyn-create-tables}
 
 您現在可以設定要同步處理的表格。
 
 1. 按一下&#x200B;**[!UICONTROL Microsoft CRM configuration wizard...]**。
-1. 選取要同步處理的資料表並啟動程式。
+1. Select要同步和啟動程式的表格。
 1. 檢查&#x200B;**[!UICONTROL Administration > Configuration > Data schemas]**&#x200B;節點中Adobe Campaign產生的結構描述。
 
 >[!NOTE]
@@ -215,7 +221,7 @@ ht-degree: 2%
 建立結構描述後，您就可以自動將列舉從Dynamics 365同步至Adobe Campaign。
 
 1. 從&#x200B;**[!UICONTROL Synchronizing enumerations...]**&#x200B;連結開啟助理。
-1. 選取符合Dynamics 365列舉的Adobe Campaign列舉。
+1. Select符合Dynamics 365列舉的Adobe Campaign列舉。
 您可以將Adobe Campaign列舉的所有值取代為CRM的值：若要這麼做，請在&#x200B;**[!UICONTROL Replace]**&#x200B;欄中選取&#x200B;**[!UICONTROL Yes]**。
 1. 按一下&#x200B;**[!UICONTROL Next]**，然後按&#x200B;**[!UICONTROL Start]**&#x200B;開始匯入分項清單。
 1. 瀏覽&#x200B;**[!UICONTROL Administration > Platform > Enumerations]**&#x200B;節點以檢查匯入的值。

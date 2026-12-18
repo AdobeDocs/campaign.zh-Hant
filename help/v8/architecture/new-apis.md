@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '492'
+source-wordcount: '535'
 ht-degree: 3%
 ---
 # 特定FFDA Campaign API{#gs-new-api}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在工作流程或SOAP呼叫中使用xtk.session.ingest和xtk.session.ingestExt API來插入、更新或刪除資料，以便您可以在Enterprise (FFDA)部署中的Campaign本機資料庫和雲端資料庫之間管理資料。
+
+>[!ENDSHADEBOX]
 
 在[企業(FFDA)部署](enterprise-deployment.md)的內容中，Campaign v8提供兩個特定API，用於管理Campaign本機資料庫和雲端資料庫之間的資料。 使用這些功能的先決條件是在架構上啟用準備機制。 [了解更多](staging.md)
 

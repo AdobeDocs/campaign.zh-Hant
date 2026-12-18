@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1612'
 ht-degree: 0%
 ---
 # 編輯內容{#editing-content}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何定義可見性條件、將表單欄位連結至資料庫欄位，以及新增動作和連結，以便您根據條件顯示頁面元素。
+
+>[!ENDSHADEBOX]
 
 ## 定義可見度條件 {#defining-a-visibility-condition}
 
@@ -173,7 +177,7 @@ ht-degree: 0%
 
 ![插入具有Web應用程式和目標欄位的Web應用程式連結對話方塊](assets/dce_toolbar_imgblock_appweb.png)
 
-從對應的欄位中選取Web應用程式。
+從對應欄位Select網頁應用程式。
 
 建議的Web應用程式清單對應至&#x200B;**[!UICONTROL Resources > Online > Web Applications]**&#x200B;節點中的可用應用程式。
 
@@ -237,7 +241,7 @@ ht-degree: 0%
 
 ![影像區塊工具列，其反白顯示影像圖示以插入影像](assets/dce_insert_image.png)
 
-選取本機儲存的影像檔案。
+Select本機儲存的影像檔案。
 
 ![影像選取對話方塊，其中包含[瀏覽]按鈕，以挑選本機影像檔案](assets/dce_popup_imgupload.png)
 

@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3612'
+source-wordcount: '3647'
 ht-degree: 6%
 ---
 # 壓力規則{#pressure-rules}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立壓力規則、定義臨界值和權數，以及設定期間，以避免過度向資料庫中的母體索取（也稱為行銷疲勞）。
+
+>[!ENDSHADEBOX]
 
 實作銷售壓力管理可讓您避免過度向資料庫中的人口行銷（也稱為行銷疲勞）。 若要這麼做，您可以定義每個收件者的訊息數目上限。 它也可讓您在行銷活動之間實施仲裁規則，以將最佳訊息傳送給目標對象。
 

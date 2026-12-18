@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '347'
+source-wordcount: '379'
 ht-degree: 3%
 ---
 # 設計網站應用程式{#designing-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用[預覽]子索引標籤來檢查網頁應用程式設計期間的錯誤、插入圖表和表格，以及識別概觀型別和編輯表單型別的Web應用程式。
+
+>[!ENDSHADEBOX]
 
 Web應用程式是依照與[網路表單](about-web-forms.md)相同的原則建立及管理。
 

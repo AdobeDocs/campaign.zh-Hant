@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1201'
+source-wordcount: '1238'
 ht-degree: 0%
 ---
 # 管理優惠方案簡報{#managing-offer-presentation}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何建立和參考優惠方案呈現規則，並將其應用程式條件、期間和主張設定為計數，以便您可以根據已建立的主張歷史記錄排除優惠方案。
+
+>[!ENDSHADEBOX]
 
 ## 簡報規則概觀 {#presentation-rules-overview}
 

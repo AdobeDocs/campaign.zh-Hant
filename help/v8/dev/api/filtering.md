@@ -18,12 +18,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '444'
+source-wordcount: '475'
 ht-degree: 0%
 ---
 # 篩選 {#filtering}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何擷取篩選器中繼資料、讀取篩選器中繼資料結構，以及使用篩選器（包括自訂篩選器），以便在單一請求中組合多個篩選器。
+
+>[!ENDSHADEBOX]
 
 ## 擷取篩選器中繼資料
 

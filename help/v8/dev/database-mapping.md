@@ -30,12 +30,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '372'
-ht-degree: 1%
+source-wordcount: '411'
+ht-degree: 0%
 ---
 # 資料庫對應{#database-mapping}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何產生結構描述的SQL名稱和欄位條件約束，以及如何以XML儲存欄位，讓您不需要修改資料庫的實體結構即可新增欄位。
+
+>[!ENDSHADEBOX]
 
 範例結構描述的SQL對應提供下列XML檔案：
 

@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '241'
 ht-degree: 0%
 ---
 # 等待{#wait}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何將「等待」活動延遲從幾秒設定為數月，並以您選擇的單位輸入持續時間，而不會封鎖其他工作的執行。
+
+>[!ENDSHADEBOX]
 
 **等待**&#x200B;活動會在延遲數秒到幾個月之間的任何時間後啟動其轉變。 等待任務不會阻礙其他任務的執行；當此任務擱置時，工作流程可以並行執行任務。
 

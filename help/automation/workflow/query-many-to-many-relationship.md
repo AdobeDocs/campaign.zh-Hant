@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '541'
+source-wordcount: '583'
 ht-degree: 0%
 ---
 # 使用多對多關係進行查詢 {#querying-using-a-many-to-many-relationship}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何以doe not exist作為運運算元篩選集合元素、將名稱切換為大寫並新增計算欄位，以便擷取已定義期間沒有追蹤記錄的設定檔。
+
+>[!ENDSHADEBOX]
 
 在此範例中，我們要復原過去7天期間未聯絡的收件者。 此查詢與所有傳送有關。
 

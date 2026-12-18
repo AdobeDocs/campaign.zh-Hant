@@ -5,6 +5,7 @@ description: 瞭解如何在網頁中新增優惠方案
 feature: Interaction, Offers
 role: User, Admin
 exl-id: 1eb0775a-5da9-4a27-aa7b-339372748f9c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KBMGNRM-vmeYoar4Bdr2uILvjiIBHA3KlkELyirtuvk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1566'
+source-wordcount: '1605'
 ht-degree: 0%
 ---
 # 在網頁中新增優惠方案{#add-an-offer-in-web}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何以HTML模式或XML模式，並透過SOAP呼叫優惠方案引擎，以便在目標元素中傳回優惠方案內容，並顯示或更新指定連絡人的優惠方案。
+
+>[!ENDSHADEBOX]
 
 若要在網頁中呼叫優惠方案引擎，請直接在頁面中插入對JavaScript程式碼的呼叫。 此呼叫會傳回目標元素中的選件內容。
 

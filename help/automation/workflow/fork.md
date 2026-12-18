@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '376'
+source-wordcount: '411'
 ht-degree: 2%
 ---
 # 分支{#fork}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定Fork活動、以AND-join聯結其外站轉變，以及區隔查詢結果，以便您可以在相同工作流程中獨立執行數個活動。
+
+>[!ENDSHADEBOX]
 
 您可以使用&#x200B;**[!UICONTROL Fork]**&#x200B;活動來建立多個外站轉變，並在相同工作流程中獨立執行數個活動。
 

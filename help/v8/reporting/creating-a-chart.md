@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '554'
+source-wordcount: '592'
 ht-degree: 2%
 ---
 # 建立圖表{#creating-a-chart}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何建立圖表、選擇圓餅圖、曲線與區域、長條圖和funnel型別，以及計算統計資料，以便收集並顯示資料庫中圖表內的資料。
+
+>[!ENDSHADEBOX]
 
 資料庫中的資料也可以收集並顯示在圖表中。 Adobe Campaign提供一組圖形化表示法。 其設定詳述如下。
 

@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1364'
+source-wordcount: '1403'
 ht-degree: 2%
 ---
 # 網路表單中的靜態元素{#static-elements-in-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何插入HTML內容、連結和影像、個人化HTML內容，以及使用文字變數，以便您僅能定義一次網路表單文字，並使用整合式翻譯工具管理翻譯。
+
+>[!ENDSHADEBOX]
 
 您可以在表單的頁面中加入使用者不會互動的元素；這些是靜態元素，例如影像、HTML內容、橫條圖或超文字連結。 這些元素是透過工具列中的第一個按鈕建立，方法是選取&#x200B;**[!UICONTROL Static elements]**。
 
@@ -187,9 +191,9 @@ HTML編輯器可讓您輸入要插入表單頁面的內容。 若要開啟編輯
 
 若要將影像包含在表單中，影像必須儲存在可從外部存取的伺服器上。
 
-選取&#x200B;**[!UICONTROL Static elements]** > **[!UICONTROL Image]**&#x200B;功能表。
+Select **[!UICONTROL Static elements]** > **[!UICONTROL Image]**&#x200B;功能表。
 
-選取要插入的影像來源：它可以來自公用資源庫，或儲存在可從外部存取的外部伺服器上。
+Select要插入的影像來源：可來自公用資源庫，或儲存在可從外部存取的外部伺服器上。
 
 ![標誌的影像元素屬性，包含影像來源清單提供資料庫和外部](assets/s_ncs_admin_survey_add_img.png)
 

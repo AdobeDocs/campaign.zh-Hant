@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d7b0f2882114b0d5c88e438af5018a962deeb141
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1354'
+source-wordcount: '1389'
 ht-degree: 1%
 ---
 # 簡訊管道特性 {#sms-channel}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解什麼是SMS MT、MO和SR、SMS攜帶哪些資訊，以及文字編碼和多部分SMS如何運作，以便您可以透過區分確認和SR來疑難排解錯誤。
+
+>[!ENDSHADEBOX]
 
 ## 簡訊型別 {#sms-types}
 

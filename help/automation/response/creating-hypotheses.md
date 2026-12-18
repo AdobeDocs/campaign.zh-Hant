@@ -27,14 +27,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1375'
+source-wordcount: '1411'
 ht-degree: 2%
 ---
 # 建立假設{#creating-hypotheses}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何在傳遞上建立假設、參考行銷活動傳遞中的假設，以便在傳送傳遞後自動啟動，以及在優惠方案上建立假設。
+
+>[!ENDSHADEBOX]
 
 建立/將假設連結至行銷活動選件或傳送有多種可能性：
 

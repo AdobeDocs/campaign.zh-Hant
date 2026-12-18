@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '664'
 ht-degree: 0%
 ---
 # Personalization資料來源{#personalization-data}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用Campaign資料庫、外部檔案和FDA來源的個人化資料，並最佳化個人化，以便在處理大量資料時提高傳遞分析效能。
+
+>[!ENDSHADEBOX]
 
 Personalization資料可從各種型別的來源擷取：Campaign資料庫資料來源、外部檔案資料來源或外部資料庫資料來源。
 

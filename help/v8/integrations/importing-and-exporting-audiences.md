@@ -30,14 +30,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '600'
+source-wordcount: '634'
 ht-degree: 1%
 ---
 # 匯入和匯出對象{#importing-and-exporting-audiences}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何從Audience Manager將對象匯入Adobe Campaign，並使用工作流程匯出Campaign對象，以便在同步後找到並使用新對象。
+
+>[!ENDSHADEBOX]
 
 ## 匯入客群 {#importing-an-audience}
 

@@ -26,12 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1044'
+source-wordcount: '1082'
 ht-degree: 1%
 ---
 # 設定登陸頁面{#creating-a-landing-page}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在Adobe Campaign主控台中建立登入頁面Web應用程式、載入HTML範本、連結表單欄位至資料庫欄位，以及發佈內容，以便您儲存所提供的資訊。
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -54,7 +60,7 @@ ht-degree: 1%
 若要建立新的登入頁面型別Web應用程式，請使用下列步驟：
 
 1. 前往&#x200B;**[!UICONTROL Campaigns]**&#x200B;標籤，按一下&#x200B;**[!UICONTROL Web application]**&#x200B;連結，然後按一下&#x200B;**[!UICONTROL Create]**&#x200B;按鈕。
-1. 選取&#x200B;**[!UICONTROL New landing page]**&#x200B;範本並輸入標籤，然後按一下&#x200B;**[!UICONTROL Save]**。
+1. Select **[!UICONTROL New landing page]**&#x200B;範本並輸入標籤，然後按一下&#x200B;**[!UICONTROL Save]**。
 
    ![新增Web應用程式對話方塊，其中包含新登入頁面範本、標籤和Web應用程式資料夾](assets/dce_uc1_newlandingpage.png)
 
@@ -88,11 +94,11 @@ ht-degree: 1%
 若要在第一頁載入範本，請套用下列步驟：
 
 1. 開啟網頁應用程式的前&#x200B;**[!UICONTROL Page]**&#x200B;個活動。
-1. 選取&#x200B;**[!UICONTROL From a file]**&#x200B;以擷取您的內容範本。
+1. Select **[!UICONTROL From a file]**&#x200B;以擷取您的內容範本。
 
    ![選擇內容對話方塊列出範本：從檔案、連絡人、詳細點進、點進和贏取](assets/dce_uc1_selectmodel.png)
 
-1. 選取要使用的HTML檔案。
+1. Select要使用的HTML檔案。
 1. 按一下&#x200B;**開啟**&#x200B;開始匯入。
 
    在載入期間，會顯示共用檔案的清單。 匯入系統會檢查所有連結至選定HTML的檔案是否都存在（CSS、影像等）。
@@ -129,7 +135,7 @@ ht-degree: 1%
 1. 開啟&#x200B;**[!UICONTROL Collection]**&#x200B;頁面。
 1. 按一下背景。
 1. 按一下右側的&#x200B;**背景顏色**。
-1. 選取新的背景顏色。
+1. Select為新的背景顏色。
 1. 按一下&#x200B;**確定**&#x200B;以確認變更。
 
    ![頁面編輯器使用檢色器對話方塊，變更選取的超文字連結按鈕的背景顏色](assets/dce_uc1_changecolor.png)
@@ -170,8 +176,8 @@ ht-degree: 1%
 
 1. 開啟&#x200B;**[!UICONTROL Thank you]**&#x200B;頁面。
 1. 將游標放在您要插入收件者名字的文字區域中。
-1. 在工具列的&#x200B;**[!UICONTROL Insert]**&#x200B;功能表中選取&#x200B;**[!UICONTROL Personalization field]**。
-1. 選取名字。
+1. 工具列&#x200B;**[!UICONTROL Insert]**&#x200B;功能表中的Select **[!UICONTROL Personalization field]**。
+1. Select的名字。
 
    ![已選取Personalization欄位且在[插入專案]對話方塊中選取名字欄位的[插入]功能表](assets/dce_uc1_persochamp.png)
 

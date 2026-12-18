@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2989'
+source-wordcount: '3032'
 ht-degree: 1%
 ---
 # 傳入頻道上的產品建議{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何向匿名訪客呈現優惠方案，並切換到匿名環境以取得未識別的連絡人，以便在客戶登入後，您就可以向匿名瀏覽器顯示一般優惠方案，並向客戶顯示個人化優惠方案。
+
+>[!ENDSHADEBOX]
 
 ## 向匿名訪客展示優惠方案 {#presenting-an-offer-to-an-anonymous-visitor}
 
@@ -116,7 +120,7 @@ Neobank網站想要在其網站上針對瀏覽頁面的未識別訪客顯示選�
 
    在開啟新優惠方案對話方塊的Financial產品類別優惠方案清單中的![新按鈕](assets/offer_inbound_anonymous_example_013.png)
 
-1. 選取現成可用的匿名優惠方案範本或先前建立的範本。
+1. Select現成的匿名優惠方案範本或先前建立的範本。
 
    ![包含新匿名選件(emptyAnonOffer)和新選件(emptyOfferVisitor)的選件範本清單](assets/offer_inbound_anonymous_example_014.png)
 
@@ -318,7 +322,7 @@ Neobank公司想要針對兩個不同的目標建立行銷優惠方案。 想要
 在此範例中，聯絡人識別是因為Adobe Campaign資料庫中的電子郵件地址。 若要將收件者電子郵件新增至空間，請套用下列程式：
 
 1. 在已識別的環境中，前往優惠方案空間資料夾。
-1. 選取&#x200B;**最佳選件**&#x200B;選件空間，然後按一下&#x200B;**[!UICONTROL Advanced parameters]**。
+1. Select **最佳選件**&#x200B;選件空間，然後按一下&#x200B;**[!UICONTROL Advanced parameters]**。
 
    ![使用進階引數連結開啟目標識別標籤](assets/offer_inbound_fallback_example_044.png)的Web最佳選件識別空間
 

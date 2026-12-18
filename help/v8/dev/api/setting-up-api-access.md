@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '448'
-ht-degree: 3%
+source-wordcount: '494'
+ht-degree: 2%
 ---
 # 設定 API 存取 {#setting-up-api-access}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何檢查您是否有數位憑證、建立整合和OAuth伺服器對伺服器認證，以及收集ORGANIZATION、ACCESS_TOKEN和API_KEY值，以便您可以建立安全的服務對服務Adobe I/O API工作階段。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standard API存取權是透過下列步驟設定。 [Adobe Developer檔案](https://developer.adobe.com/developer-console/docs/guides/#!AdobeDocs/adobeio-auth/master/AuthenticationOverview/ServiceAccountIntegration.md)中會詳細說明這些步驟。
 

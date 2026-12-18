@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '303'
+source-wordcount: '343'
 ht-degree: 1%
 ---
 # 傳送簡訊傳遞的證明 {#sms-proof}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何傳送具有特定證明目標、地址替代或種子地址的SMS傳遞證明，並執行分析以確保您的內容在傳送給對象之前獲得核准。
+
+>[!ENDSHADEBOX]
 
 Adobe強烈建議您設定傳遞驗證週期。 將內容傳送給對象之前，請確定內容已核准。
 

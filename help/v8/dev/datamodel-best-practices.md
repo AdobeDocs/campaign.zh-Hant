@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2783'
+source-wordcount: '2822'
 ht-degree: 4%
 ---
 # 資料模型最佳實務 {#data-model-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何決定要傳送給Adobe Campaign的資料、管理識別碼和連結，以及套用效能和大型資料表建議，以便在設計Adobe Campaign資料模型時奠定堅實的基礎。
+
+>[!ENDSHADEBOX]
 
 本檔案概述設計Adobe Campaign資料模型時的主要建議。
 
@@ -217,7 +223,7 @@ Adobe Campaign既不是Data Warehouse也不是報表工具。 因此，為了確
 
 您可以在結構描述中宣告「deleteStatus」屬性。 將記錄標籤為已刪除，然後在清理任務中延遲刪除會更有效率。
 
-身為受管理的Cloud Services使用者，請聯絡Adobe顧問或技術管理員，以進一步瞭解保留，或您是否需要設定自訂表格的保留。
+身為Managed Cloud Services使用者，請洽詢Adobe顧問或技術管理員，以進一步瞭解保留，或者如果您需要設定自訂表格的保留。
 
 ## 績效 {#performance}
 

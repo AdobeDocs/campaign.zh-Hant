@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '497'
 ht-degree: 1%
 ---
 # 元素版面{#element-layout}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何定義每個頁面的選項、新增頁首和頁尾，以及使用「文字」子標籤，以便您可以集中報告中使用的文字並管理其翻譯。
+
+>[!ENDSHADEBOX]
 
 除了詳細的[這裡](creating-a-chart.md#chart-types-and-variants)的各種圖表之外，您還可以調整顯示方式，並將元素新增至報告頁面。
 

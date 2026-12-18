@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Targeting Activity
   - id: 2454f09c-f028-5647-8fef-1e986ec2d4e5
     internal-label: Subscription Services Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '430'
+source-wordcount: '468'
 ht-degree: 1%
 ---
 # 訂閱服務{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定訂閱服務活動、選取訂閱或取消訂閱動作，並傳送確認訊息，以便通知收件者他們已訂閱或取消訂閱服務。
+
+>[!ENDSHADEBOX]
 
 **訂閱服務**&#x200B;型別活動可讓您為轉換中指定的母體建立或刪除資訊服務的訂閱。
 

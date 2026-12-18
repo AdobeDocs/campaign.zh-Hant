@@ -35,14 +35,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '533'
+source-wordcount: '566'
 ht-degree: 2%
 ---
 # 匯入和匯出最佳實務 {#import-export-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用工作流程範本、一般檔案格式、壓縮和差異模式，以及維持一致性，讓資料在資料庫中保持一致，並避免常見錯誤。
+
+>[!ENDSHADEBOX]
 
 請謹慎行事，並遵循下面詳述的幾個簡單規則，有助於確保資料庫內的資料一致性，以及避免在資料庫更新或資料匯出期間發生常見錯誤。
 

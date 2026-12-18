@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1187'
+source-wordcount: '1219'
 ht-degree: 0%
 ---
 # 設定週期性匯入工作流程 {#setting-up-a-recurring-import}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定包含資料載入、擴充、分割、重複資料刪除及更新資料活動的工作流程範本，以便您可以定期匯入具有相同結構的檔案。
+
+>[!ENDSHADEBOX]
 
 如果您需要定期匯入具有相同結構的檔案，最佳做法是使用工作流程範本。
 

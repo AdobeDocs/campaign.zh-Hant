@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '983'
+source-wordcount: '1018'
 ht-degree: 1%
 ---
 # 建立新報吿{#creating-a-new-report}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何從範本建立報告、使用活動建立其圖表模型，以及建立頁面，以便您可以插入表格、圖表、輸入欄位，並設定頁面顯示的條件。
+
+>[!ENDSHADEBOX]
 
 若要建立報表，請套用下列步驟：
 

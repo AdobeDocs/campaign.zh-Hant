@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '733'
 ht-degree: 0%
 ---
 # 簡報規則{#presentation-rules}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何建立並套用優惠方案簡報型別規則，讓收件者拒絕的優惠方案不再提供給該收件者。
+
+>[!ENDSHADEBOX]
 
 ## 建立簡報規則 {#creating-a-presentation-rule}
 
@@ -72,11 +76,11 @@ ht-degree: 0%
 
    ![主張數量上限欄位設為1](assets/offer_typology_example_008.png)的優惠方案簡報標籤
 
-1. 選取&#x200B;**[!UICONTROL Offers for the same category]**&#x200B;篩選器，以從&#x200B;**加拿大**&#x200B;類別中排除所有優惠方案。
+1. Select **[!UICONTROL Offers for the same category]**&#x200B;篩選器，以從&#x200B;**加拿大**&#x200B;類別中排除所有選件。
 
    建議中的![優惠方案下拉式清單，與選取之相同類別的優惠方案一起計算](assets/offer_typology_example_020.png)
 
-1. 選取&#x200B;**[!UICONTROL Rejected propositions]**&#x200B;篩選器，僅考慮收件者拒絕的主張。
+1. 將&#x200B;**[!UICONTROL Rejected propositions]**&#x200B;篩選器Select，以便僅考慮收件者拒絕的主張。
 
    建議中的![主張狀態下拉式清單，以選取已拒絕的建議來計數](assets/offer_typology_example_021.png)
 
@@ -107,7 +111,7 @@ ht-degree: 0%
    ![收件者主張標籤，預覽子標籤，列出適用於美洲類別的合格優惠方案](assets/offer_typology_example_015.png)
 
 1. 首先，建立電子郵件傳遞，以您的&#x200B;**經常旅行者**&#x200B;位收件者為目標，並提供優惠。
-1. 選取優惠方案引擎呼叫引數。
+1. Select優惠方案引擎呼叫引數。
 
    在我們的範例中，已選取&#x200B;**Travel in America**&#x200B;類別，其中包含&#x200B;**Canada**&#x200B;和&#x200B;**United States**&#x200B;子類別。
 

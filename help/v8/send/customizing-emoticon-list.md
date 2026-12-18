@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '568'
 ht-degree: 1%
 ---
 # 自訂表情符號清單 {#customize-emoticons}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在表情符號清單列舉中新增表情符號，並選擇其顯示順序，以便在傳遞內容的[插入表情符號]視窗中提供其他表情符號。
+
+>[!ENDSHADEBOX]
 
 在快顯視窗中顯示的表情符號清單由列舉來排程，可讓您在清單中顯示值，以限制使用者在指定欄位中的選擇。
 表情符號清單順序可以自訂，您也可以將其他表情符號新增到清單中。

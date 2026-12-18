@@ -21,14 +21,18 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '848'
+source-wordcount: '878'
 ht-degree: 0%
 ---
 # 核准和啟用優惠方案{#approving-and-activating-an-offer}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何核准優惠方案內容和資格、追蹤核准及發佈優惠方案，以便將其複製到即時環境中並傳送。
+
+>[!ENDSHADEBOX]
 
 選件內容完成後，您需要核准它以複製到即時環境中並傳送。 核准與優惠方案內容及其資格有關。
 

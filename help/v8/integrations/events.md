@@ -38,14 +38,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1204'
+source-wordcount: '1241'
 ht-degree: 1%
 ---
 # 設定自訂實施的事件 {#events}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何在JavaScript中處理事件、將其儲存在管道事件表格中，以及將其與收件者調解，以便您可以啟用行銷活動來鎖定客戶，並使用觸發器擴充電子郵件。
+
+>[!ENDSHADEBOX]
 
 此設定的部分是自訂開發，需要以下專案：
 

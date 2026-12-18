@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '689'
-ht-degree: 16%
+source-wordcount: '718'
+ht-degree: 15%
 ---
 # 使用個人化區塊{#personalization-blocks}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何插入內建的個人化區塊並建立自訂區塊，以便您將具有特定演算的動態內容新增到傳遞中。
+
+>[!ENDSHADEBOX]
 
 個人化區塊是動態內容，包含您可以插入傳送中的特定轉譯。 例如，您可以新增標誌、問候語訊息或映象頁面的連結。
 
@@ -42,7 +48,7 @@ ht-degree: 16%
 若要在訊息中插入個人化區塊，請遵循下列步驟：
 
 1. 在傳遞精靈的內容編輯器中，按一下個人化圖示並選取&#x200B;**[!UICONTROL Include]**&#x200B;功能表。
-1. 從清單中選取個人化區塊，或按一下&#x200B;**[!UICONTROL Other...]**&#x200B;功能表以存取完整清單。
+1. 從清單中Select個人化區塊，或按一下&#x200B;**[!UICONTROL Other...]**&#x200B;功能表以存取完整清單。
 
    ![在個人化功能表中包含子功能表，列出區塊，例如映象頁面的連結，末尾的[其他……]](assets/perso-content-block.png)
 
@@ -89,7 +95,7 @@ ht-degree: 16%
    ![新的個人化區塊表單，包含選擇退出連結的標籤、內部名稱、內容型別和指令碼內容](assets/perso-custom-block.png)
 
    * 輸入區塊的標籤。 此標籤會顯示在個人化欄位插入視窗中。
-   * 選取&#x200B;**傳遞**&#x200B;內容型別。
+   * Select a **傳遞**&#x200B;內容型別。
    * 啟用&#x200B;**[!UICONTROL Visible in the customization menus]**&#x200B;選項，讓此區塊可從個人化欄位插入圖示存取。
    * 如有必要，請啟用&#x200B;**[!UICONTROL The content of the personalization block depends upon the format]**&#x200B;選項，為HTML和文字電子郵件定義兩個不同的區塊。
    * 輸入內容（在HTML、文字、JavaScript等） 個人化區塊的，然後按一下&#x200B;**[!UICONTROL Save]**。

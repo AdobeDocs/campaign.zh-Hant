@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '777'
+source-wordcount: '819'
 ht-degree: 2%
 ---
 # 設定報告存取權{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定顯示內容與存取授權、建立報告的連結、預覽及發佈，以便與其他操作者共用並在可用報告清單中顯示它。
+
+>[!ENDSHADEBOX]
 
 ## 報表顯示內容 {#report-display-context}
 

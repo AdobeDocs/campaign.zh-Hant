@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1314'
 ht-degree: 3%
 ---
 # 在Campaign UI中監視您的傳遞 {#delivery-dashboard}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何存取傳遞清單、使用傳遞儀表板標籤，以及疑難排解傳遞緩慢的問題，以便您可以監視傳遞內容，以及在傳送訊息期間所遇到的問題。
+
+>[!ENDSHADEBOX]
 
 監控您的傳送至關重要，以確保您的行銷活動有效並觸及客戶。 Adobe Campaign提供您存取傳遞的工具，並透過傳遞清單和傳遞控制面板監控其效能。
 
@@ -163,7 +169,7 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->身為Campaign v8受管理的Cloud Services使用者，基礎架構會由Adobe監控和管理。 如果您遇到傳送指標或控制面板同步化的持續問題，請聯絡Adobe客戶服務。
+>身為Campaign v8 Managed Cloud Services使用者，基礎架構由Adobe監控及管理。 如果您遇到傳送指標或控制面板同步化的持續問題，請聯絡Adobe客戶服務。
 
 ## 疑難排解緩慢的傳送 {#troubleshooting-slow-deliveries}
 
@@ -189,4 +195,4 @@ ht-degree: 3%
 
 >[!NOTE]
 >
->身為Campaign v8受管理的Cloud Services使用者，伺服器基礎架構監控由Adobe管理。 如果您在傳送傳遞時遇到持續的效能問題，請聯絡Adobe客戶服務，並提供您的傳送記錄檔。
+>身為Campaign v8 Managed Cloud Services使用者，伺服器基礎架構監控由Adobe管理。 如果您在傳送傳遞時遇到持續的效能問題，請聯絡Adobe客戶服務，並提供您的傳送記錄檔。

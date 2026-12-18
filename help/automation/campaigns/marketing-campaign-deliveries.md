@@ -27,12 +27,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '861'
+source-wordcount: '894'
 ht-degree: 0%
 ---
 # 行銷活動傳遞 {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何新增傳遞至行銷活動、開始電子郵件或行動裝置傳遞，以及開始直接郵件傳遞，以便在核准核准後即可傳送。
+
+>[!ENDSHADEBOX]
 
 在行銷活動中協調跨通道傳遞：透過個人化電子郵件、簡訊、推播通知和應用程式內訊息，簡化您與Adobe Campaign的通訊。 您可以使用影片、表情符號或GIF等豐富媒體，並直接加以整合。
 

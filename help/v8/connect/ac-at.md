@@ -5,6 +5,7 @@ feature: Target Integration
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: 891a9a87-f3a4-405a-87ed-a7703be90a67
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/d5k2eJVXkyK0buudvJfqokZ5q9dPJhcDyiNcKImz-KE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1285'
 ht-degree: 0%
 ---
 # 合作使用Campaign與Adobe Target
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從Adobe Target插入動態影像、建立重新導向選件和對象，以及建置體驗鎖定目標活動，以便在收件者開啟電子郵件時顯示內容的動態版本。
+
+>[!ENDSHADEBOX]
 
 連結Campaign和Target，在Adobe Campaign電子郵件傳遞中加入Adobe Target的選件。
 
@@ -99,7 +106,7 @@ Adobe Target可使用下列型別的資料：
 * **[!UICONTROL Landing Page]**&#x200B;可讓您將預設影像重新導向至預設登陸頁面。 此URL只適用於最終電子郵件中顯示預設影像時。 這是選擇性的。
 * **[!UICONTROL Additional decision parameters]**&#x200B;定義Adobe Target區段中所定義欄位與Adobe Campaign欄位之間的對應。 使用的Adobe Campaign欄位必須在rawbox中指定。 在我們的範例中，已新增「國家/地區」欄位。
 
-如果您在Adobe Target的設定中使用企業許可權，請在此欄位中新增對應的屬性。 在[Adobe Target檔案](https://experienceleague.adobe.com/zh-hant/docs/target/using/administer/manage-users/enterprise/properties-overview#administer){target="_blank"}中進一步瞭解Target企業許可權。
+如果您在Adobe Target的設定中使用企業許可權，請在此欄位中新增對應的屬性。 在[Adobe Target檔案](https://experienceleague.adobe.com/en/docs/target/using/administer/manage-users/enterprise/properties-overview#administer){target="_blank"}中進一步瞭解Target企業許可權。
 
 ![插入由Adobe Target對話方塊提供的影像，其中包含預設影像、目標位置、登陸頁面和決定引數](assets/target_13.png)
 
@@ -147,13 +154,13 @@ Adobe Target可使用下列型別的資料：
 
    ![Adobe Target活動索引標籤，其中的「建立活動」功能表已開啟，且體驗鎖定目標已反白顯示](assets/target_10.png)
 
-1. 選取&#x200B;**[!UICONTROL Form]**&#x200B;作為&#x200B;**[!UICONTROL Experience Composer]**。
+1. Select **[!UICONTROL Form]**&#x200B;為&#x200B;**[!UICONTROL Experience Composer]**。
 
 1. 按一下&#x200B;**[!UICONTROL Change audience]**&#x200B;按鈕以選擇對象。
 
    ![在「所有訪客」對象選單中選取了「變更對象」的新活動體驗步驟](assets/target_10_2.png)
 
-1. 選取在先前步驟中建立的對象。
+1. Select在先前步驟中建立的對象。
 
    ![選擇對象對話方塊列出包含所有訪客和其他對象的對象庫](assets/target_10_3.png)
 
@@ -161,7 +168,7 @@ Adobe Target可使用下列型別的資料：
 
 然後為每個對象新增內容：
 
-1. 選取您在Adobe Campaign中插入動態選件時選擇的位置名稱。
+1. Select是您在Adobe Campaign中插入動態選件時選擇的位置名稱。
 
    在Select位置清單中選取v_rawbox位置的![體驗鎖定目標活動](assets/target_15.png)
 
@@ -169,7 +176,7 @@ Adobe Target可使用下列型別的資料：
 
    ![醒目提示變更重新導向選件之活動的內容功能表](assets/target_content.png)
 
-1. 選取您先前建立的重新導向選件。
+1. Select是您先前建立的重新導向選件。
 
    ![Select重新導向選件對話方塊，其中包含已選取的法國受眾選件以及[儲存]按鈕](assets/target_content_2.png)
 

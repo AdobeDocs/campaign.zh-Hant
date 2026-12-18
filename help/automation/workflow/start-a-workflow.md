@@ -27,12 +27,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
+source-wordcount: '1214'
 ht-degree: 0%
 ---
 # 開始、暫停、停止工作流程 {#starting-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從[動作]工具列啟動、暫停、停止和重新啟動工作流程，遵循工作流程執行最佳實務來改善執行個體的穩定性，並使用滑鼠右鍵功能表。
+
+>[!ENDSHADEBOX]
 
 工作流程一律以手動方式啟動。 但是，啟動後，它會根據透過排程器（請參閱[排程器](scheduler.md)）或活動排程指定的資訊，保持非使用中。
 

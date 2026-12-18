@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '884'
-ht-degree: 6%
+source-wordcount: '919'
+ht-degree: 5%
 ---
 # 使用工作流程資料{#how-to-use-workflow-data}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何顯示和分析工作流程暫存工作表、在傳遞中使用targetData欄位，以及更新清單和資料庫，以便您可以使用工作流程資料個人化訊息。
+
+>[!ENDSHADEBOX]
 
 您可以使用工作流程活動來執行多項工作。 尋找以下使用範例，說明如何透過建立清單、管理訂閱、透過工作流程傳送訊息，或豐富您的傳送內容及其閱聽眾，來更新資料庫。
 

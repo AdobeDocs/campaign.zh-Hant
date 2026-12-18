@@ -15,12 +15,18 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '996'
+source-wordcount: '1033'
 ht-degree: 2%
 ---
 # 設計調查{#building-a-survey}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立調查、新增欄位，以及設定多選控制項和問題容器，讓使用者可以使用調查，並在資料庫中收集並封存答案。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -34,7 +40,7 @@ ht-degree: 2%
 
 網路表單可透過樹狀結構的&#x200B;**[!UICONTROL Resources > Online > Web applications]**&#x200B;節點存取。 若要建立意見調查，請按一下應用程式清單上方的&#x200B;**[!UICONTROL New]**&#x200B;按鈕，或用滑鼠右鍵按一下清單，然後選擇&#x200B;**[!UICONTROL New]**。
 
-選取問卷範本（預設為&#x200B;**[!UICONTROL newSurvey]**）。
+Select問卷範本（預設為&#x200B;**[!UICONTROL newSurvey]**）。
 
 ![開啟範本清單的新增Web應用程式對話方塊，以選擇意見調查或網頁表單範本。](assets/s_ncs_admin_survey_select_template.png)
 
@@ -116,7 +122,7 @@ ht-degree: 2%
 
 ![已勾選「以HTML格式輸入標題」選項並顯示HTML編輯器的「問題容器：一般」標籤。](assets/s_ncs_admin_question_label.png)
 
-在標籤欄位中輸入問題的標籤。 在這種情況下，將會套用表單樣式表中的樣式。 選取&#x200B;**[!UICONTROL Enter the title in HTML format]**&#x200B;選項加以個人化。 這可讓您存取HTML編輯器。
+在標籤欄位中輸入問題的標籤。 在這種情況下，將會套用表單樣式表中的樣式。 Select **[!UICONTROL Enter the title in HTML format]**&#x200B;選項可加以個人化。 這可讓您存取HTML編輯器。
 
 >[!NOTE]
 >

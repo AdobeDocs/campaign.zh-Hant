@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1068'
-ht-degree: 25%
+source-wordcount: '1106'
+ht-degree: 24%
 ---
 # SFTP 伺服器最佳實務及疑難排解 {#sftp-server-usage}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何套用SFTP伺服器建議、遵循儲存最佳實務來避免檔案在後續上傳時被截斷、指定外部SFTP伺服器的路徑，以及針對Adobe代管SFTP伺服器的連線問題進行疑難排解。
+
+>[!ENDSHADEBOX]
 
 ## SFTP伺服器全域建議 {#global-recommendations}
 

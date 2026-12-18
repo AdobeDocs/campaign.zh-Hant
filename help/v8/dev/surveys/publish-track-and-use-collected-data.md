@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1137'
-ht-degree: 1%
+source-wordcount: '1172'
+ht-degree: 2%
 ---
 # 發佈、追蹤及使用收集的資料{#publish-track-and-use-collected-data}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用調查儀表板、追蹤記錄與報告中的回應，以及匯出答案，以便您稍後處理這些內容，並在目標定位工作流程中復原收集的資料。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

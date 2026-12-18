@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '225'
+source-wordcount: '267'
 ht-degree: 0%
 ---
 # 移至新的SMS聯結器v2
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解為何移至新的SMS聯結器v2，以受益於較低的延遲、較高的輸送量，以及簡化疑難排解的簡訊程式，以及如何使用Managed Cloud Services請求從Adobe進行移轉。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign v8推出全新的&#x200B;**專用SMS流程聯結器** (v2)，相較於舊版MTA型SMS聯結器，此聯結器提供更優異的效能和可靠性。
 

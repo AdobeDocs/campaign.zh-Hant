@@ -49,12 +49,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3478'
+source-wordcount: '3512'
 ht-degree: 6%
 ---
 # 瞭解傳遞失敗 {#delivery-failures}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何區分硬退信和軟退信、讀取同步和非同步錯誤、管理重試和疑難排解失敗的傳送，以便您能夠診斷並解決常見的傳送失敗問題。
+
+>[!ENDSHADEBOX]
 
 跳出是ISP提供返回失敗通知的傳送嘗試和失敗的結果。 跳出處理是清單衛生的重要部分。 在指定的電子郵件連續多次跳出後，此程式會將其標示為需要抑制。
 

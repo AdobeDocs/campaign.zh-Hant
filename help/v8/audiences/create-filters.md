@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2392'
+source-wordcount: '2431'
 ht-degree: 1%
 ---
 # 使用篩選器{#create-filters}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用預先定義的篩選器、快速篩選器和進階篩選器，讓您能夠快速存取定義的子集、在特定欄位上建立自訂篩選器，以及儲存並與其他Campaign使用者共用進階篩選器。
+
+>[!ENDSHADEBOX]
 
 資料篩選是將資料集縮小至符合特定條件的那些記錄的程式。 然後可將此子集用於目標動作（例如更新或建立對象）或分析。
 
@@ -121,7 +127,7 @@ Adobe Campaign中有以下型別的篩選器：
 >
 >對於所有其他資料清單，預先定義的篩選器會儲存在&#x200B;**[!UICONTROL Administration > Configuration > Predefined filters]**&#x200B;節點中。
 
-選取要顯示其定義的篩選器。
+Select篩選器以顯示其定義。
 
 ![總管中的預先定義篩選器節點已選取[已開啟]篩選器，且已顯示其篩選器條件](assets/predefined-filter-list.png)
 
@@ -287,7 +293,7 @@ Adobe Campaign中有以下型別的篩選器：
 
    ![語言等於英文篩選器的收件者清單已新增至清單上方](assets/quick-filter-above-list.png)
 
-1. 選取篩選選項。
+1. Select篩選器選項。
 1. 如有需要，請使用篩選器右側的灰色圖示將其移除。
 1. 您可以結合篩選器來調整篩選器。
 
@@ -300,7 +306,7 @@ Adobe Campaign中有以下型別的篩選器：
 
    ![收件者清單，在清單右下角有[設定清單]圖示](assets/configure-list.png)
 
-1. 選取要顯示的欄，例如收件者的年齡，然後按一下[確定]。**&#x200B;**
+1. Select要顯示的欄，例如收件者的年齡，然後按一下&#x200B;**確定**。
 
    ![列出設定對話方塊，其中的Age欄位已新增至輸出資料行](assets/add-age-column.png)
 

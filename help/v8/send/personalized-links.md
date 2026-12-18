@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: d0e00b40-e7dd-4484-b37c-fd3f3ac70fda
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/db52FJQfk-8DNGpeaGfqvs-SSXNbgngxpqUNzWqNfrc'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '642'
+source-wordcount: '676'
 ht-degree: 2%
 ---
 # 追蹤個人化連結 {#tracking-personalized-links}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何撰寫前置處理指示、瞭解URL偵測、編碼URL引數，以及使用foreach的回圈，以便您可以追蹤電子郵件內容中包含個人化的連結。
+
+>[!ENDSHADEBOX]
 
 電子郵件內容中包含個人化的連結需要追蹤特定語法。
 

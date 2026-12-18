@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '744'
+source-wordcount: '784'
 ht-degree: 0%
 ---
 # 管理異動訊息 {#managing-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用REST異動訊息API傳送異動事件、設定請求標頭與內文，以及檢查事件狀態，以便將事件的觸發整合至您的網站。
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

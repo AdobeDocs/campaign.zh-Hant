@@ -28,12 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '200'
-ht-degree: 4%
+source-wordcount: '233'
+ht-degree: 3%
 ---
 # 什麼是描述性分析 {#about-descriptive-analysis}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用助理建立量化或質化描述性分析報告，然後共用或匯出這些報告，以便產生資料庫中資料的統計資料。
+
+>[!ENDSHADEBOX]
 
 為了針對資料庫中的資料產生統計資料，請使用專用助理員建立描述性分析報告，並根據您的需求調整其內容和簡報。
 

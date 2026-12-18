@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '570'
 ht-degree: 3%
 ---
 # 收集資料以進行分析{#collecting-data-to-analyze}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何從資料庫結構描述、匯入的清單或Cube收集報告資料，並篩選您的查詢，以避免在整個資料庫上執行查詢。
+
+>[!ENDSHADEBOX]
 
 可直接在報表頁面中選取要用來建置報表的資料（如需詳細資訊，請參閱[使用內容](using-the-context.md)），或透過一或多個查詢來收集。
 

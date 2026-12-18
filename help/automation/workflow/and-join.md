@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '212'
-ht-degree: 16%
+source-wordcount: '250'
+ht-degree: 14%
 ---
 # 合併連結{#and-join}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解AND-join如何在啟動所有入站轉變時觸發其出站轉變，以及如何選擇其主集，以便在工作流程繼續之前確認特定活動已完成。
+
+>[!ENDSHADEBOX]
 
 只有當所有入站轉變啟動時（即所有先前的活動都完成時），聯結才會觸發其出站轉變。 這讓您可以在確保特定活動已完成後再繼續執行工作流程。
 

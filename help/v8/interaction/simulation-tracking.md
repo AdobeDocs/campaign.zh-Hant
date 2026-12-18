@@ -29,14 +29,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '171'
-ht-degree: 8%
+source-wordcount: '206'
+ht-degree: 6%
 ---
 # 模擬追蹤{#simulation-tracking}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何在[結果]索引標籤中分析模擬結果，以及依排名劃分優惠方案報告，並匯出這些結果，以取得依排名和依收件者的主張劃分。
+
+>[!ENDSHADEBOX]
 
 模擬完成後，您可以透過新增到模擬視窗的&#x200B;**[!UICONTROL Results]**&#x200B;索引標籤和&#x200B;**[!UICONTROL Breakdown of offers by rank]**&#x200B;報告（可透過模擬儀表板取得）來分析其結果。
 

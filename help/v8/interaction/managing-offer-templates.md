@@ -23,14 +23,18 @@ feature_v2:
     internal-label: Offers
   - id: baf8e746-117b-5e73-b179-0a83edc0295f
     internal-label: Templates
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '211'
+source-wordcount: '237'
 ht-degree: 1%
 ---
 # 管理優惠方案範本{#managing-offer-templates}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何建立優惠方案範本並複製現有範本，以便在您建立優惠方案時提供範本。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign中提供立即可用的優惠範本。 您可以在建立優惠方案、複製優惠方案或調整其設定以符合您的需求後，使用這些優惠方案。 您也可以建立自己的範本。 範本優惠方案儲存在資料夾&#x200B;**資源** > **範本** > **優惠方案範本**&#x200B;中。
 

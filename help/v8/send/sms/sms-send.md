@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '143'
+source-wordcount: '181'
 ht-degree: 2%
 ---
 # 傳送簡訊給對象 {#sms-send-audience}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何傳送已驗證的SMS傳送給其對象、選擇傳送動作並執行分析，以便在傳送確認前檢視對象的實際數量。
+
+>[!ENDSHADEBOX]
 
 您的SMS通過驗證後，您現在可以將其傳送給對象。
 

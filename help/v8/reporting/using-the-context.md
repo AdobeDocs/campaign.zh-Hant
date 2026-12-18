@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '549'
 ht-degree: 1%
 ---
 # 在報表中使用內容{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何直接篩選表格和圖表中的資料，並使用報表內容中的資料，以便您能夠選取要在報表中顯示的資料，而無需預先使用其他查詢。
+
+>[!ENDSHADEBOX]
 
 當您想要以&#x200B;**[!UICONTROL tables]**&#x200B;或&#x200B;**[!UICONTROL charts]**&#x200B;的格式呈現資料時，可以從兩個來源取得：新查詢（請參閱[定義資料](#defining-a-direct-filter-on-data)的直接篩選）或報告內容（請參閱[使用內容資料](#using-context-data)）。
 

@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1529'
+source-wordcount: '1558'
 ht-degree: 3%
 ---
 # 建立方案和行銷活動{#create-programs-and-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立計畫和方案階層、建立行銷活動，以及使用行銷活動儀表板，以便您可以管理和協調行銷動作。
+
+>[!ENDSHADEBOX]
 
 行銷活動協調元件可在&#x200B;**[!UICONTROL Campaigns]**&#x200B;標籤中找到：您可在此處檢視行銷方案與行銷活動及其相關元素的概觀。
 

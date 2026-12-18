@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '294'
+source-wordcount: '326'
 ht-degree: 4%
 ---
 # 使用增量查詢更新每季清單 {#quarterly-list-update}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何設定增量查詢的歷史記錄、排程其週期性執行，以及更新清單，以便您能取消收件者的資格頻率。
+
+>[!ENDSHADEBOX]
 
 在下列範例中，[增量查詢](incremental-query.md)用於自動更新收件者清單。 這些收件者是季節性行銷活動中的目標收件者。
 

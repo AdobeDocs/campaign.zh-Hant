@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '258'
+source-wordcount: '300'
 ht-degree: 4%
 ---
 # AB測試： A/B測試此使用案例 {#ab-testing-use-case}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將兩個電子郵件傳遞內容與定位工作流程及5天等待進行比較，以便您可以將分數最高的內容傳送給未作為測試群組的母體。
+
+>[!ENDSHADEBOX]
 
 在此使用案例中，我們將透過定位工作流程比較兩個電子郵件傳遞內容。 訊息和文字在兩個傳送中均相同：只有版面配置會變更。
 

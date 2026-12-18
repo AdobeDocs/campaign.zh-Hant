@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3051'
+source-wordcount: '3088'
 ht-degree: 0%
 ---
 # 控制成本{#controlling-costs}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立預算、新增費用類別，以及瞭解如何認列、計算及收取成本，以便您從相同檢視中監控分配、預留、確認及支出的金額。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您控制已排程、已確認及已開立商業發票的行銷成本，並使用行銷資源管理模組依類別細分。
 

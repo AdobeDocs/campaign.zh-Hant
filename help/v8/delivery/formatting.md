@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1473'
+source-wordcount: '1504'
 ht-degree: 0%
 ---
 # 格式{#formatting}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立JavaScript範本和XSL樣式表、參考影像和格式化日期，以便您隨時可以產生輸出檔案的預覽。
+
+>[!ENDSHADEBOX]
 
 ## JavaScript 範本 {#javascript-templates}
 

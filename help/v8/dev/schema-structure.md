@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1524'
+source-wordcount: '1558'
 ht-degree: 0%
 ---
 # 方案結構{#schema-structure}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何描述元素和屬性、設定資料型別、標籤和預設值，以及使用列舉，讓您提供下拉式清單，以更輕鬆輸入和一致的資料。
+
+>[!ENDSHADEBOX]
 
 `<srcschema>`的基本結構如下：
 

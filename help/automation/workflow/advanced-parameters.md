@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '566'
 ht-degree: 4%
 ---
 # 進階參數{#advanced-parameters}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用[進階]索引標籤來控制執行，設定任務耗時過長而不影響工作流程作業的警告，以及定義活動發生錯誤時要執行的動作。
+
+>[!ENDSHADEBOX]
 
 活動的屬性畫面有&#x200B;**[!UICONTROL Advanced]**&#x200B;標籤，可讓您定義發生錯誤時的行為、活動的執行期間，以及輸入初始化指令碼。 此標籤有兩個版本：
 

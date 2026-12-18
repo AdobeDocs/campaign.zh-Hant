@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3322'
+source-wordcount: '3354'
 ht-degree: 41%
 ---
 # Campaign安全性最佳做法 {#ac-security}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用安全性檢查清單、處理隱私權和追蹤，以及套用存取管理和編碼准則，讓您的設定與建議的安全預設值保持一致。
+
+>[!ENDSHADEBOX]
 
 Adobe非常重視您數位體驗的安全性。 安全性實務已深深植入我們的內部軟體開發和作業流程及工具，我們的跨職能團隊也嚴格遵循這些實務准則，以迅速預防、偵測和回應事件。
 

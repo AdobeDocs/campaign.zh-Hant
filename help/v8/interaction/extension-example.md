@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 3%
+source-wordcount: '228'
+ht-degree: 2%
 ---
 # 擴充功能範例{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用新屬性擴充nms:interaction結構描述，在適用性條件中使用它們，並在SOAP呼叫中參照它們，以便您可以擴充優惠方案的適用性條件。
+
+>[!ENDSHADEBOX]
 
 如果是傳入連絡人（客服中心或網站），系統會使用一組適用性規則，向指定連絡人建議最相關的優惠方案。 若要擴充優惠方案的資格條件，請擴充&#x200B;**nms:interaction**&#x200B;結構描述。
 

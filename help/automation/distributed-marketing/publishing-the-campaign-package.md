@@ -18,12 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '563'
+source-wordcount: '600'
 ht-degree: 2%
 ---
 # 發佈行銷活動套件{#publishing-the-campaign-package}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何指派稽核者、新增其他稽核者、設定含提醒的核准時間表，以及透過使用者端主控台進行核准，以便您可以發佈要提供給本機實體的行銷活動。
+
+>[!ENDSHADEBOX]
 
 中央實體運運算元發佈他們想要提供給&#x200B;**[!UICONTROL list of campaign packages]**&#x200B;中本機實體的行銷活動。
 

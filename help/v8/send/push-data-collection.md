@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1651'
+source-wordcount: '1694'
 ht-degree: 2%
 ---
 # 已修訂推播通知設定 {#push-notifications-config}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立應用程式介面、在Adobe Campaign中設定應用程式設定，以及在資料收集中設定行動屬性，以便使用Campaign v8.5服務傳送推播通知，並獲得更高的規模和可靠性。
+
+>[!ENDSHADEBOX]
 
 Campaign v8.5推出我們最新的推播通知服務，並以現代尖端技術為基礎，提供強大的架構。 此服務旨在解鎖全新等級的擴充能力，確保您的通知能夠以順暢的效率觸及更廣泛的對象。 透過我們增強的基礎架構和最佳化程式，您可以期待更大規模且更可靠的服務，讓您以前所未有的方式與行動應用程式使用者互動和交流。
 
@@ -209,7 +215,7 @@ Campaign v8.5推出我們最新的推播通知服務，並以現代尖端技術�
 
    ![Android的一般引數，包含整合索引鍵、應用程式圖示和應用程式變數](assets/push-config-12.png)
 
-1. 從&#x200B;**[!UICONTROL Application icon]**&#x200B;欄位中選取圖示，以個人化您服務中的行動應用程式。
+1. 從&#x200B;**[!UICONTROL Application icon]**&#x200B;欄位Select圖示，以個人化您服務中的行動應用程式。
 
 1. （選擇性）如有需要，您可以使用約&#x200B;**[!UICONTROL Application variables]**&#x200B;擴充推送訊息內容。 這些都是可完全自訂的專案，而且是傳送至行動裝置的訊息裝載的一部分。
 

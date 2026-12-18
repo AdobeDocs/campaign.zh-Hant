@@ -28,14 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '885'
+source-wordcount: '922'
 ht-degree: 2%
 ---
 # 定義核准 {#defining-approvals}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何透過電子郵件或主控台回應核准、指派操作員群組，以及設定有效期，讓操作員決定管理工作流程或確認其繼續執行。
+
+>[!ENDSHADEBOX]
 
 透過核准，操作人員可以決定管理工作流程決策，或確認繼續執行。
 

@@ -28,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '348'
 ht-degree: 0%
 ---
 # 監視和追蹤簡訊
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何閱讀SMS傳送控制面板的摘要、傳送、排除、追蹤和稽核標籤，並瞭解SMS失敗，以便您瞭解傳送傳遞後會發生什麼情況。
+
+>[!ENDSHADEBOX]
 
 請務必監視您的SMS傳送，以確保您的行銷活動有效率。
 

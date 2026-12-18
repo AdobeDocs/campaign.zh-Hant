@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: Developer
 level: Beginner
 exl-id: 7a710960-7e41-4462-bd5e-18e874aa46f8
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KikEyxXS3iB2EJUMm7D4XOxXRzflBGVlewWTvuu5LzA'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1417'
+source-wordcount: '1459'
 ht-degree: 0%
 ---
 # 瞭解Campaign互動環境和架構
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解設計和即時環境以及輸入和輸出互動如何運作，以及如何使用控制和執行執行個體的分散式架構，讓您能夠支援擴充能力，並在輸入頻道上提供全年無休的服務。
+
+>[!ENDSHADEBOX]
 
 ## 環境 {#environments}
 

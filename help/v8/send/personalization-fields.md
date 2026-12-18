@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '364'
 ht-degree: 4%
 ---
 # 新增個人化欄位{#personalization-fields}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何撰寫個人化標籤語法、插入個人化欄位，以及個人化電子郵件主旨與內文，讓您能夠一對一地提供個人化內容。
+
+>[!ENDSHADEBOX]
 
 使用個人化欄位，根據您為每個收件者設定的規則，以一對一的方式提供個人化內容。
 
@@ -72,7 +78,7 @@ ht-degree: 4%
 1. 按一下&#x200B;**[!UICONTROL OK]**&#x200B;進行驗證。
 1. 在訊息本文中插入個人化。 若要這麼做，請按一下訊息內容中的，然後按一下欄位插入按鈕。
 1. 選取 **[!UICONTROL Recipient>Other...]**。
-1. 選取包含要顯示之資訊的欄位，然後按一下&#x200B;**[!UICONTROL OK]**。
+1. Select包含要顯示之資訊的欄位，然後按一下&#x200B;**[!UICONTROL OK]**。
 1. 按一下&#x200B;**[!UICONTROL Preview]**&#x200B;標籤以檢視個人化結果。 您必須選取收件者以顯示該收件者的訊息。
 
 

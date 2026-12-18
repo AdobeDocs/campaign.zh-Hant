@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 5%
+source-wordcount: '546'
+ht-degree: 4%
 ---
 # 監視技術工作流程 {#monitoring-technical-workflows}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用執行個體監視儀表板、檢查技術工作流程、設定工作流程監督，以及計畫和自動化監視，以便您可以提高效率並降低資源負荷。
+
+>[!ENDSHADEBOX]
 
 技術工作流程需要監控，並在失敗時採取行動。
 

@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '881'
+source-wordcount: '917'
 ht-degree: 0%
 ---
 # 管理資產和檔案 {#manage-assets-documents}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將檔案與行銷活動建立關聯，並建立直接郵件的傳遞大綱，以便您能夠將檔案和促銷優惠券等元素分組，並將它們附加至傳遞。
+
+>[!ENDSHADEBOX]
 
 您可以將各種檔案與行銷活動建立關聯：報表、像片、網頁、圖表等。這些檔案可以是任何格式。
 

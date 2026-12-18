@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '153'
-ht-degree: 11%
+source-wordcount: '187'
+ht-degree: 9%
 ---
 # 跳至 (起點和終點){#jump-start-point-and-end-point}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何配對起點和終點跳躍，並依數字識別它們，以便您可以改善複雜圖表的可讀性，尤其是交叉轉換的圖表。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Jump]** — 型別圖形物件可用來改善複雜圖表的可讀性，尤其是交叉轉換的圖表。
 

@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1240'
+source-wordcount: '1281'
 ht-degree: 7%
 ---
 
 # 壓縮及加密檔案 {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何在匯出前壓縮或加密檔案，並在匯入前解壓縮或解密，以便您可以將加密檔案中的資料匯出至SFTP伺服器，並匯入外部系統中加密的資料。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您匯出壓縮或加密的檔案，以及匯入壓縮或加密的檔案。 匯出檔案時，您可以套用後續處理至檔案，或在載入檔案之前進行前置處理。
 

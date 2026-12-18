@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '740'
-ht-degree: 2%
+source-wordcount: '781'
+ht-degree: 1%
 ---
 # 網站應用程式追蹤選擇退出{#web-application-tracking-opt-out}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何使用API設定選擇退出橫幅和設定選擇退出Cookie，如此一來，您就可以停止追蹤一般使用者透過Cookie或網路信標選擇退出行為追蹤的網路行為。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您停止追蹤使用者的網路行為，這些使用者選擇退出透過Cookie或網路信標的行為追蹤功能。 此功能包括顯示橫幅以向使用者呈現該選項的功能；您可以將這些橫幅新增到網頁應用程式或登入頁面中。
 

@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1823'
+source-wordcount: '1856'
 ht-degree: 0%
 ---
 # 翻譯網路表單{#translating-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何選擇語言、在編輯器中收集和翻譯字串，以及匯出和匯入字串，以便您可以使用Adobe Campaign以外的工具來翻譯它們。
+
+>[!ENDSHADEBOX]
 
 您可以將網頁應用程式當地化為數種語言。
 
@@ -123,11 +127,11 @@ Adobe Campaign會收集在所有靜態元素的&#x200B;**[!UICONTROL Texts]**&#x
 
 ### 匯出檔案 {#exporting-files}
 
-1. 選取您要匯出其字串的Web應用程式，按一下滑鼠右鍵，然後選取&#x200B;**[!UICONTROL Actions > Export strings for translation...]**
+1. Select您要匯出其字串的Web應用程式，按一下滑鼠右鍵，然後選取&#x200B;**[!UICONTROL Actions > Export strings for translation...]**
 
    ![網頁應用程式清單右鍵[動作]功能表，其中反白顯示翻譯的[匯出]字串](assets/s_ncs_admin_survey_trad_export.png)
 
-1. 選取&#x200B;**[!UICONTROL Export strategy]** ：
+1. Select與&#x200B;**[!UICONTROL Export strategy]** ：
 
    * **[!UICONTROL One file per language]**：匯出將會針對每種翻譯語言產生一個檔案。 每個檔案對於所有選取的Web應用程式都是通用的。
    * **[!UICONTROL One file per Web application]**：匯出將會為每個選取的Web應用程式產生一個檔案。 每個檔案都會包含所有翻譯語言。
@@ -144,7 +148,7 @@ Adobe Campaign會收集在所有靜態元素的&#x200B;**[!UICONTROL Texts]**&#x
      >此型別的匯出不適用於XLIFF匯出。
 
 1. 然後選擇將記錄檔案的&#x200B;**[!UICONTROL Target folder]**。
-1. 選取檔案格式（ **[!UICONTROL CSV]**&#x200B;或&#x200B;**[!UICONTROL XLIFF]** ）並按一下&#x200B;**[!UICONTROL Start]**。
+1. Select檔案格式（ **[!UICONTROL CSV]**&#x200B;或&#x200B;**[!UICONTROL XLIFF]** ）並按一下&#x200B;**[!UICONTROL Start]**。
 
 ![匯出翻譯精靈的字串，每個語言一個檔案、目標資料夾、CSV或XLIFF格式並開始](assets/s_ncs_admin_survey_trad_export_start.png)
 

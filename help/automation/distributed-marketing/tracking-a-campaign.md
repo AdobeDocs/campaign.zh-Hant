@@ -18,14 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '581'
-ht-degree: 1%
+source-wordcount: '610'
+ht-degree: 0%
 ---
 # 追蹤行銷活動{#tracking-a-campaign}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何篩選套件、編輯套件、取消套件並重新初始化套件，以便您可以依據本機實體和狀態追蹤促銷活動訂單。
+
+>[!ENDSHADEBOX]
 
 中央實體運運算元可追蹤行銷活動套件清單中的行銷活動訂單。
 

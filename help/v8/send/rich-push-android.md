@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2484'
+source-wordcount: '2521'
 ht-degree: 3%
 ---
 # 設計 Android 豐富的推播傳遞 {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用範本（如「轉盤」、「輸入方塊」和「計時器」）定義Android豐富推送內容，以及設定「通知」選項和HTTPv1其他選項，以便您進一步個人化推送通知。
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -120,7 +126,7 @@ ht-degree: 3%
 
    您可以選擇在推播通知中包含最多三個按鈕。 如果您選擇&#x200B;**[!UICONTROL Remind later button]**，則最多只能包含兩個按鈕。
 
-1. 選取按鈕連結URL的&#x200B;**[!UICONTROL Link type]**：
+1. Select按鈕連結URL的&#x200B;**[!UICONTROL Link type]**：
 
    * **[!UICONTROL Web URL]**：網頁URL會將使用者導向至線上內容。 按一下後，它們會提示裝置的預設網頁瀏覽器開啟並導覽至指定的URL。
 

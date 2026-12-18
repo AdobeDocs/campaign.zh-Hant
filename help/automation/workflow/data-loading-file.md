@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1287'
-ht-degree: 12%
+source-wordcount: '1325'
+ht-degree: 11%
 ---
 # 資料載入 (檔案){#data-loading-file}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何預先處理檔案、定義檔案格式，以及從收集的檔案更新資料庫，以便您可以直接存取外部資料來源並在Adobe Campaign中使用它。
+
+>[!ENDSHADEBOX]
 
 ## 使用 {#use}
 

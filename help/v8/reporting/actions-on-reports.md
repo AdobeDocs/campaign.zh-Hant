@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '572'
+source-wordcount: '606'
 ht-degree: 2%
 ---
 # 針對報吿的動作{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何以Excel、PDF或OpenOffice格式匯出報表、列印報表，以及建立報表封存檔，以便您在不同期間都能檢視報表。
+
+>[!ENDSHADEBOX]
 
 檢視報表時，工具列可讓您執行特定數量的動作。 下文將詳述這些內容。
 

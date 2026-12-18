@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4448'
+source-wordcount: '4484'
 ht-degree: 0%
 ---
 # 驗證SMPP連線 {#validate-smpp-connection}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何檢查外部帳戶是否有衝突、執行真實環境和PDU測試，以及疑難排解連線、編碼和效能問題，以便在您上線之前驗證SMPP設定。
+
+>[!ENDSHADEBOX]
 
 以下是一些檢查，以確定您的SMPP連線是否正常。
 

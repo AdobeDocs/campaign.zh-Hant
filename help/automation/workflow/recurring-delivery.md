@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '292'
-ht-degree: 10%
+source-wordcount: '333'
+ht-degree: 9%
 ---
 # 週期性傳遞{#recurring-delivery}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何從傳遞範本設定Recurring傳遞活動、瞭解它每次執行時都會建立新的傳遞執行個體，以及取消行銷活動或停止工作流程以避免進一步建立執行個體。
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Recurring delivery]**&#x200B;活動可讓您設定行銷活動特定的傳遞範本發生次數。
 

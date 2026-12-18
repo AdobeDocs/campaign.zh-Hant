@@ -33,12 +33,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1158'
+source-wordcount: '1192'
 ht-degree: 6%
 ---
 # 建立和傳送推播通知{#push-notifications-create}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何從傳遞範本建立iOS和Android推播通知，並輸入應用程式變數值，以便定義通知行為，然後測試、傳送和監視您的傳遞。
+
+>[!ENDSHADEBOX]
 
 行動應用程式傳送功能可讓您傳送通知至iOS和Android裝置。
 
@@ -158,7 +164,7 @@ ht-degree: 6%
 
 若要在Android裝置上傳送通知，請執行下列步驟：
 
-1. 選取&#x200B;**[!UICONTROL Deliver on Android (android)]**&#x200B;傳遞範本。
+1. Select **[!UICONTROL Deliver on Android (android)]**&#x200B;傳遞範本。
 
    ![傳遞範本清單，在按一下[繼續]之前已選取Android (android)上的傳遞](assets/push-template-android.png)
 
@@ -171,7 +177,7 @@ ht-degree: 6%
 
    ![Select目標對話方塊，其中包含訂閱者應用程式對應以及Android傳遞的[新增]按鈕](assets/push-android-select-target.png)
 
-1. 選取&#x200B;**[!UICONTROL Subscribers of an Android mobile application]**，選擇與您的行動應用程式相關的服務（在此案例中為Neotrips），然後選取應用程式的Android版本。
+1. Select **[!UICONTROL Subscribers of an Android mobile application]**，選擇與您的行動應用程式相關的服務（在此案例中為Neotrips），然後選取應用程式的Android版本。
 
    ![已選取Android行動應用程式訂閱者的目標型別步驟](assets/push-android-subscribers.png)
 

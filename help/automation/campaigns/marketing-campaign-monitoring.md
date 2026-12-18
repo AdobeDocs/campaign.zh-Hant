@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '271'
+source-wordcount: '308'
 ht-degree: 1%
 ---
 # 監視行銷活動 {#monitor-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用[追蹤]索引標籤和傳遞清單，以便您可以檢視所有工作及其狀態，並存取關鍵指標，例如狀態和已鎖定目標的收件者數目。
+
+>[!ENDSHADEBOX]
 
 ## 追蹤行銷活動 {#tracking-a-campaign}
 

@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '373'
+source-wordcount: '414'
 ht-degree: 2%
 ---
 # 載入傳遞內容{#loading-delivery-content}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何定義外部帳戶、從S3、FTP或SFTP伺服器下載HTML檔案，以及載入傳遞活動指令碼，以便您可以輕鬆將此內容載入到Adobe Campaign傳遞中。
+
+>[!ENDSHADEBOX]
 
 如果您的傳送內容位於Amazon S3、FTP或SFTP伺服器上的HTML檔案中，可以輕鬆將此內容載入到Adobe Campaign傳送中。
 

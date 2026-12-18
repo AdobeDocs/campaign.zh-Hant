@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '666'
 ht-degree: 0%
 ---
 # 與Adobe Experience Platform共用和同步受眾 {#gs-ac-aep}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何將Adobe Experience Platform對象傳送至Campaign、將傳遞和追蹤記錄傳送回Adobe Experience Platform進行分析，以及同步設定檔屬性，以便定期更新。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Managed Cloud Service Destination和Source聯結器可緊密整合Adobe Campaign和Adobe Experience Platform。 透過這項整合，您可以：
 
@@ -46,7 +52,7 @@ Adobe Campaign Managed Cloud Service Destination和Source聯結器可緊密整�
 
      ![在Experience Platform中設定新的目的地頁面，並將Select同步型別設定為Audience sync](assets/aep-audience-sync.png){width="800" align="center"}
 
-  1. 選取要傳送至Adobe Campaign的區段。
+  1. Select要傳送至Adobe Campaign的區段。
   1. 設定您要在對象中匯出的屬性。
   1. 設定好流量後，即可在Adobe Campaign中啟用選取的對象。
 
@@ -77,7 +83,7 @@ Adobe Campaign Managed Cloud Service Destination和Source聯結器可緊密整�
 
    ![在Experience Platform中設定新的目的地頁面，並將Select同步型別設定為設定檔同步（僅限更新）](assets/aep-profile-sync.png){width="800" align="center"}
 
-1. 選取以設定檔為目標的區段，以更新至Adobe Campaign資料庫。
+1. Select區段鎖定要更新至Adobe Campaign資料庫的設定檔。
 1. 設定您要更新至Adobe Campaign的設定檔屬性。
 1. 設定流量後，選取的設定檔屬性將與Adobe Campaign同步，並針對目的地中設定的區段定位的所有設定檔進行更新。
 

@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1067'
+source-wordcount: '1101'
 ht-degree: 0%
 ---
 # 豐富資料{#enriching-data}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何鎖定收件者、透過「擴充」活動新增其最高競爭分數，以及依分數將其分割，以便您可以根據其最高分數傳送個人化傳遞。
+
+>[!ENDSHADEBOX]
 
 ## 關於豐富資料 {#about-enriching-data}
 

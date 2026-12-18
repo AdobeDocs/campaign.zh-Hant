@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2646'
+source-wordcount: '2681'
 ht-degree: 3%
 ---
 # 建立目標定位工作流程{#target-data}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定目標定位和篩選維度、使用其他資料建立查詢、使用Union、Intersection、Exclusion和Split區段資料，以及管理資料，以便您可以建置數個傳遞目標。
+
+>[!ENDSHADEBOX]
 
 工作流程可用於查詢資料庫及劃分資料。 行銷活動工作流程模組是一個強大的工具，可執行資料管理活動、擷取、擴充和轉換資料、管理對象和調整母體。
 

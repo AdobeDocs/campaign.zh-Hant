@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '105'
-ht-degree: 42%
+source-wordcount: '142'
+ht-degree: 31%
 ---
 # 存取外部資料庫(FDA){#accessing-an-external-database-fda}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何使用同盟資料存取選項來處理儲存在一或多個外部資料庫中的資訊，以及哪些活動與該資料互動，而不變更Adobe Campaign資料的結構。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign 提供同盟資料存取 (FDA) 選項，以處理儲存在一或多個外部資料庫中的資訊：您不需要變更 Adobe Campaign 資料的結構就可以存取外部資料。
 

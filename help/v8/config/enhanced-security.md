@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '801'
-ht-degree: 3%
+source-wordcount: '837'
+ht-degree: 2%
 ---
 # Campaign增強式安全性附加元件 {#enhanced-security}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何設定「安全客戶管理的金鑰整合」和「安全虛擬私人網路通道」，讓您的網路連線更安全，並為您的資源提供更好的安全性。
+
+>[!ENDSHADEBOX]
 
 此頁面是Adobe針對Campaign v8公開提供的[建議安全設定指引](security.md#public-guidance)的一部分。
 

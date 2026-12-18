@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 82ae202007873dab2324bfa4b13a6014efd19887
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1314'
 ht-degree: 1%
 ---
 # 使用 cubes 來探索資料{#use-cubes-to-create-reports}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何根據Cube建立報表、從報表儲存格建立目標母體，以及插入樞紐分析表，以便識別及選取資料庫中的資料。
+
+>[!ENDSHADEBOX]
 
 使用立方結構來建立報表，以及識別及選取資料庫中的資料。 您可以：
 
@@ -66,7 +72,7 @@ ht-degree: 1%
 
    這些操作詳見下文。
 
-### 步驟2 — 選取行和欄 {#step-2---select-lines-and-columns}
+### 步驟2 - Select行和欄 {#step-2---select-lines-and-columns}
 
 預設顯示會顯示立方結構的前兩個維度（在此例中是年齡和城市）。
 
@@ -74,8 +80,8 @@ ht-degree: 1%
 
 在新使用者端設定檔報告的線軸上![新增按鈕，用於新增維度](assets/cube-switch.png)
 
-1. 選取要在表格的行和欄中顯示的尺寸。 若要這麼做，請拖放可用的維度。
-1. 從清單中選取要新增至表格的維度：
+1. Select要在表格的行和欄中顯示的維度。 若要這麼做，請拖放可用的維度。
+1. Select您要從清單新增至表格的維度：
    ![將維度新增至列示城市、國家/地區、上次購買日期與購買金額的欄對話方塊](assets/cube-select-dimension.png)
 
 1. 然後選取此尺寸的引數。

@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1553'
+source-wordcount: '1588'
 ht-degree: 3%
 ---
 # 定義互動式內容{#defining-interactive-content}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何建立AMP以供電子郵件內容使用、符合傳遞需求、鎖定目標及傳送AMP電子郵件，以便使用豐富且可行的內容來改善電子郵件體驗。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign可讓您使用互動式[AMP for Email](https://amp.dev/about/email/)格式，讓您在特定條件下傳送動態電子郵件。
 

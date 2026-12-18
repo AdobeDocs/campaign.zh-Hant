@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1417'
+source-wordcount: '1456'
 ht-degree: 4%
 ---
 # 隔離 {#quarantine-management}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解隔離與封鎖清單有何不同、為何會隔離電子郵件、電話或裝置，以及如何存取及移除隔離的地址，以避免網際網路存取提供者將您新增至封鎖清單。
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign會管理線上頻道（電子郵件、簡訊、推播通知）的隔離地址清單。 如果無效地址的比率過高，某些網際網路存取提供者會自動將電子郵件視為垃圾郵件。 因此，隔離可讓您避免被這些提供者新增到封鎖清單中。 此外，隔離有助於減少簡訊傳送成本，因為將錯誤的電話號碼排除在遞送服務之外。
 

@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '737'
 ht-degree: 1%
 ---
 # 定義網路表單版面{#defining-web-forms-layout}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何建立容器、在欄和儲存格中定位欄位，以及定義標籤的位置，以便您可以結合頁面的欄位並設定其版面。
+
+>[!ENDSHADEBOX]
 
 ## 建立容器 {#creating-containers}
 

@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '938'
+source-wordcount: '977'
 ht-degree: 0%
 ---
 # 定義網路表單頁面順序{#defining-web-forms-page-sequencing}
 
+>[!BEGINSHADEBOX]
 
+**在此頁面上：**&#x200B;瞭解如何插入跳至其他頁面或表單、使用[測試]方塊，以及新增指令碼，以便您根據使用者提供的回答來排序表單並顯示不同的頁面。
+
+>[!ENDSHADEBOX]
 
 表單可包含一或多個頁面。 它是透過圖表建置，可讓您排列頁面、測試、指令碼執行、頁面跳轉和錄製步驟。 全域圖表設計模式與Campaign工作流程相同。
 
@@ -114,7 +118,7 @@ ht-degree: 0%
 
 ![測試對話方塊，其中包含分支訂單+10和訂單1—>9，以及定義其條件的「編輯分支」對話方塊。](assets/s_ncs_admin_survey_test_ex2.png)
 
-選取&#x200B;**[!UICONTROL Activate the default branching]**&#x200B;選項，針對沒有任何條件為true的情況新增轉變。 如果定義的條件涵蓋了每個可能的情況，就不需要這個選項。
+Select **[!UICONTROL Activate the default branching]**&#x200B;選項，針對沒有任何條件為true的情況新增轉變。 如果定義的條件涵蓋了每個可能的情況，就不需要這個選項。
 
 接著，在條件中有一個為true時定義頁面順序，例如：
 

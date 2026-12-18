@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1128'
+source-wordcount: '1162'
 ht-degree: 1%
 ---
 # 傳遞{#delivery}
+
+>[!BEGINSHADEBOX]
+
+**在此頁面上：**&#x200B;瞭解如何選擇要執行的傳遞、收件者、內容和動作，以建立、準備、開始或傳送傳遞證明，藉此設定傳遞活動。
+
+>[!ENDSHADEBOX]
 
 **傳遞**&#x200B;型別的活動可讓您建立傳遞動作。 可使用輸入元素來建構。
 
