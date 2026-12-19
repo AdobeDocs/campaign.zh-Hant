@@ -73,7 +73,7 @@ Web應用程式型別是在建立期間選取的。
 
 1. Facebook應用程式
 
-   有了&#x200B;**社交行銷**&#x200B;選項，Adobe Campaign可讓您在Facebook應用程式中發佈個人化內容。 如需詳細資訊，請參閱[本章節](https://experienceleague.adobe.com/en/docs/campaign-classic/using/about-social-marketing){target="_blank"}。
+   有了&#x200B;**社交行銷**&#x200B;選項，Adobe Campaign可讓您在Facebook應用程式中發佈個人化內容。 如需詳細資訊，請參閱[本章節](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/about-social-marketing){target="_blank"}。
 
    >[!CAUTION]
    >
